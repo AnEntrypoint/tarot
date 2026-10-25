@@ -67,3 +67,5 @@
 .gm/witness-out/
 crates/**/.gm/
 # <<< plugkit managed
+/.gm/
+/.agentplug*/
