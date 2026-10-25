@@ -44,18 +44,22 @@ const wallClock = (draws) => {
   return `${h}h ${String(m).padStart(2, '0')}m`
 }
 
+const parseRecord = (line) => {
+  try {
+    const record = JSON.parse(line)
+    return record?.key ? record : null
+  } catch {
+    return null
+  }
+}
+
 const readCompleted = async (path) => {
   const done = new Map()
   try {
     const lines = createInterface({ input: createReadStream(path), crlfDelay: Infinity })
     for await (const line of lines) {
-      if (!line.trim()) continue
-      try {
-        const record = JSON.parse(line)
-        if (record?.key) done.set(record.key, record)
-      } catch {
-        // a torn final line from an interrupted run is not a record
-      }
+      const record = parseRecord(line)
+      if (record) done.set(record.key, record)
     }
   } catch (error) {
     if (error.code !== 'ENOENT') throw error

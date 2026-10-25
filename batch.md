@@ -70,6 +70,8 @@ already present is skipped. Interrupting is therefore free — a half-written fi
 discarded on the next read rather than corrupting the file, and the in-flight request is
 allowed to finish before the loop stops.
 
+`runs/batch/` is gitignored: hundreds of MB of records that `batch.mjs` regenerates.
+
 ## What it does not do
 
 - It does not judge the replies. It records the `assess` verdict and the raw reply; grading
