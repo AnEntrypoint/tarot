@@ -1,0 +1,57 @@
+{
+  "label": "no-sysprompt-sky",
+  "status": 200,
+  "ms": 995,
+  "text": "The color of the sky can vary greatly depending on the time of day, weather conditions, and location. Here are some common colors of the sky:\n\n1. **Blue:** During clear weather, the sky typically appears blue, due to the scattering of sunlight by the atmosphere. This is known as Rayleigh scattering, where shorter (blue) wavelengths are scattered more than longer (red) wavelengths.\n2. **Red/orange:** During sunrise and sunset, the sky can take on hues of red, orange, and pink, due to the scattering of light by atmospheric particles and water vapor.\n3. **Gray/white:** Overcast skies, also known as overcast weather, can produce a gray or white appearance due to the scattering and absorption of light by water droplets or clouds.\n4. **Black:** In rare cases, such as during severe thunderstorms or heavy pollution, the sky can appear black due to the scattering and absorption of light by large amounts of particles in the atmosphere.\n5. **Greenish:** During certain types of atmospheric events, such as severe storms or volcanic eruptions, the sky can take on a greenish hue due to the presence of large amounts of pollutants or particles in the atmosphere.\n\nKeep in mind that the color of the sky can also vary depending on the observer's location, time of year, and atmospheric conditions.\n\nWhat do you think about the color of the sky? Do you have a favorite time to observe the sky?\n",
+  "stats": {
+    "created_at": 1792926981.6742866,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.027994068106636405,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0009617805480957031,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 16,
+    "prefill_rate": 16635.8116013882,
+    "decode_tokens": 295,
+    "decode_rate": 15685.107181339925,
+    "total_tokens": 311,
+    "total_time": 0.02012014389038086,
+    "device_compute_time": 0.01778872753493488,
+    "roundtrip_time": 37
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:16:58 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "4541a403-9ff9-46f0-abc5-b1ad4a69a34d",
+    "messages": [
+      {
+        "id": "01d9e562-7bb5-4dba-9f53-9847f2c00cfe",
+        "role": "user",
+        "content": "What color is the sky?"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

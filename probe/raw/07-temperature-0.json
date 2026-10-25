@@ -1,0 +1,58 @@
+{
+  "label": "temperature-0",
+  "status": 200,
+  "ms": 1013,
+  "text": "OK\n",
+  "stats": {
+    "created_at": 1792926912.200966,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.0054857219802215695,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0008800029754638672,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 17,
+    "prefill_rate": 19318.116499593605,
+    "decode_tokens": 2,
+    "decode_rate": 30393.507246376812,
+    "total_tokens": 19,
+    "total_time": 0.0011942386627197266,
+    "device_compute_time": 0.000917552039027214,
+    "roundtrip_time": 13
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:15:12 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "3ee7038d-05cd-4379-aecc-1ea9cd474fcb",
+    "messages": [
+      {
+        "id": "3e502b7b-2317-40d1-a656-de522c5d9507",
+        "role": "user",
+        "content": "Reply with exactly one word: OK"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null,
+    "temperature": 0
+  }
+}

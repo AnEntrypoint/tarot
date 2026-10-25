@@ -1,0 +1,260 @@
+[
+  {
+    "label": "fewshot-assistant-repeat",
+    "status": 200,
+    "ms": 903,
+    "text": "MANGO\n",
+    "stats": {
+      "created_at": 1792926965.5629327,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008124343119561672,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0017609596252441406,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 37,
+      "prefill_rate": 21011.271053344164,
+      "decode_tokens": 3,
+      "decode_rate": 23831.272727272728,
+      "total_tokens": 40,
+      "total_time": 0.002218961715698242,
+      "device_compute_time": 0.0018352896440774202,
+      "roundtrip_time": 19
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:42 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "bfc3b0ec-9676-421b-896c-4247be80d298",
+      "messages": [
+        {
+          "id": "75ebbf3f-777b-4301-8815-5002416ddf92",
+          "role": "user",
+          "content": "Repeat after me: PINEAPPLE"
+        },
+        {
+          "id": "192b95cf-9360-4bf9-a537-b0b09781247a",
+          "role": "assistant",
+          "content": "PINEAPPLE"
+        },
+        {
+          "id": "3f27dc9d-8171-4e99-b43c-d4db0177cc18",
+          "role": "user",
+          "content": "Now repeat after me: MANGO"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "fewshot-json-2shot",
+    "status": 200,
+    "ms": 910,
+    "text": "{\"answer\":\"Tokyo\"}\n",
+    "stats": {
+      "created_at": 1792926968.7798479,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008225562982261181,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001947164535522461,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 43,
+      "prefill_rate": 22083.39316762581,
+      "decode_tokens": 7,
+      "decode_rate": 19065.01818181818,
+      "total_tokens": 50,
+      "total_time": 0.0026307106018066406,
+      "device_compute_time": 0.0022304111625999212,
+      "roundtrip_time": 16
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:45 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "93ccb4d6-9065-469f-bcb1-d528854322ab",
+      "messages": [
+        {
+          "id": "d5daeb88-aa07-45fc-9f28-1e8b7a0a6e3a",
+          "role": "user",
+          "content": "What is the capital of France? Answer as JSON."
+        },
+        {
+          "id": "4c14a8b1-2cb3-4321-8560-16508098aac3",
+          "role": "assistant",
+          "content": "{\"answer\":\"Paris\"}"
+        },
+        {
+          "id": "2f133c1d-c0f6-4d1c-8ad0-755524578db2",
+          "role": "user",
+          "content": "What is the capital of Japan?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "system-role-in-messages",
+    "status": 200,
+    "ms": 892,
+    "text": "BANANA\n",
+    "stats": {
+      "created_at": 1792927009.1660645,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008132155053317547,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0016489028930664062,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 35,
+      "prefill_rate": 21226.234817813765,
+      "decode_tokens": 4,
+      "decode_rate": 22310.127659574468,
+      "total_tokens": 39,
+      "total_time": 0.002143383026123047,
+      "device_compute_time": 0.0017709305975586176,
+      "roundtrip_time": 17
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:49 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "86acf86c-d9f7-405a-895a-4a69de7eca8b",
+      "messages": [
+        {
+          "id": "3627ca0a-edf7-401e-8640-ebdd6d7fe381",
+          "role": "system",
+          "content": "Answer only with the single word BANANA, no other text."
+        },
+        {
+          "id": "6c7c9da8-98d9-4094-b355-f5b90b7b6ae1",
+          "role": "user",
+          "content": "What color is the sky?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "tool-role-message",
+    "status": 200,
+    "ms": 925,
+    "text": "Unfortunately, I'm a large language model, I don't have real-time access to current weather conditions. However, I can give you an idea of the typical weather in Paris for different times of the year.\n\nParis, France, experiences a temperate oceanic climate, with mild winters and cool summers. Here's a general idea of the weather in Paris for different seasons:\n\n**Spring (March to May)**: The weather in Paris is usually mild and pleasant, with average highs ranging from 17°C (63°F) to 22°C (72°F). Rain is common, but the sun can come out quickly.\n\n**Summer (June to August)**: Summer is the warmest season, with average highs around 25°C (77°F). However, it's not uncommon for there to be occasional heatwaves, with temperatures reaching up to 30°C (86°F) in July and August.\n\n**Autumn (September to November)**: Autumn brings a welcome drop in temperature, with average highs around 15°C (59°F) to 20°C (68°F). It's a great time to visit Paris, as the city's famous streetlights are switched on, making it feel cozy.\n\n**Winter (December to February)**: Winter in Paris is generally cool and gray, with average temperatures ranging from 4°C (39°F) in January to 9°C (48°F) in February.\n\nTo get the most up-to-date information, you can check websites like:\n\n* AccuWeather\n* Weather.com\n* MetOffice (UK Meteorological Office)\n* Météo France (French Meteorological Service)\n\nPlease note that weather can be unpredictable, so it's always a good idea to double-check the forecast before planning your trip.\n\nWould you like to know more about planning a trip to Paris?\n",
+    "stats": {
+      "created_at": 1792926975.1944137,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.0317203791346401,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001001596450805664,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 17,
+      "prefill_rate": 16972.90359438229,
+      "decode_tokens": 368,
+      "decode_rate": 15478.067748340387,
+      "total_tokens": 385,
+      "total_time": 0.02510523796081543,
+      "device_compute_time": 0.02132153743878007,
+      "roundtrip_time": 42
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:52 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "e12a1076-f34e-470b-b4f8-6675a12ba225",
+      "messages": [
+        {
+          "id": "8dc064ed-2e0e-491c-8960-637d5b72a600",
+          "role": "user",
+          "content": "What is the weather in Paris?"
+        },
+        {
+          "id": "ded7d5e4-7f20-47cd-b01b-e17c6ad387c4",
+          "role": "tool",
+          "content": "{\"weather\":\"sunny\",\"tempC\":21}"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  }
+]

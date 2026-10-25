@@ -1,0 +1,66 @@
+{
+  "ranAt": "2026-10-25T11:47:34.209Z",
+  "notices": [],
+  "results": [
+    {
+      "id": "p1",
+      "hypothesis": "with no relation asked for, the model gives grounded per-card prose and cannot invent a correlation",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished",
+      "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "latencyMs": 3259,
+      "reply": "S: The Eight of Cups indicates a decline of a matter or abandoning a felicity.\nA: The Hermit represents prudence and circumspection in navigating life's decisions.\nO: The Six of Cups is associated with memories and things that have vanished previously.\n\nREAD: The draw suggests a narrative of abandoning pleasures or comforts to seek wisdom and insight.\n",
+      "chars": 354,
+      "tokens": 281,
+      "decodeRate": 15911.791348332368,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "p2",
+      "hypothesis": "with no relation asked for, the model gives grounded per-card prose and cannot invent a correlation",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished",
+      "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "latencyMs": 1309,
+      "reply": "S: Success has been abandoned; deserting the cups of one's felicity.\nA: The Prophet of the Eternal is a guide with prudence, circumspection.\nO: Memories of past pleasures, looking back, things that have vanished, the cups remain.\n\nREAD: This draw suggests an introspective and melancholic mood, looking back at lost joys and opportunities.\n",
+      "chars": 340,
+      "tokens": 285,
+      "decodeRate": 15915.278046832094,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "p3",
+      "hypothesis": "with no relation asked for, the model gives grounded per-card prose and cannot invent a correlation",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Five of Wands | Wands | rank 5 | Fire\nA Three of Swords | Swords | rank 3 | Air\nO Seven of Pentacles | Pentacles | rank 7 | Earth",
+      "prompt": "Draw: Five of Wands (S), Three of Swords (A), Seven of Pentacles (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "latencyMs": 5841,
+      "reply": "Here are the sentences for each card:\n\nS: Five of Wands suggests a period of tension and conflict in a creative or ambitious endeavor.\nA: Three of Swords indicates heartbreak, sorrow, or emotional pain is being felt deeply.\nO: Seven of Pentacles suggests a period of patience, persistence, and careful planning is required.\n\nREAD: The draw appears to be a complex mix of tension, sorrow, and careful planning, requiring patience and persistence.\n",
+      "chars": 446,
+      "tokens": 234,
+      "decodeRate": 15850.317026083385,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "p4",
+      "hypothesis": "with no relation asked for, the model gives grounded per-card prose and cannot invent a correlation",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Five of Wands | Wands | rank 5 | Fire\nA Three of Swords | Swords | rank 3 | Air\nO Seven of Pentacles | Pentacles | rank 7 | Earth",
+      "prompt": "Draw: Five of Wands (S), Three of Swords (A), Seven of Pentacles (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "latencyMs": 4422,
+      "reply": "S: Struggling with conflicts and challenges that bring frustration and chaos to life.\nA: Attending to one's heart and emotions is crucial for mental clarity and peace.\nO: Opportunity presents itself, and a chance to learn from past mistakes and failures.\n",
+      "chars": 255,
+      "tokens": 194,
+      "decodeRate": 15907.213769965721,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    }
+  ]
+}

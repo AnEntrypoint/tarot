@@ -1,0 +1,57 @@
+{
+  "label": "schema-sys-rain",
+  "status": 200,
+  "ms": 1080,
+  "text": "{\n  \"city\": \"London\",\n  \"unit\": \"C\",\n  \"confidence\": 0.7\n}\n",
+  "stats": {
+    "created_at": 1792927038.163677,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.01343002705834806,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.004047870635986328,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 101,
+    "prefill_rate": 24951.39026976087,
+    "decode_tokens": 26,
+    "decode_rate": 16298.296816619339,
+    "total_tokens": 127,
+    "total_time": 0.005971431732177734,
+    "device_compute_time": 0.005431025056168437,
+    "roundtrip_time": 23
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:18 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "c7ebcf56-181e-4d13-9d03-6fe4ff9bfbf3",
+    "messages": [
+      {
+        "id": "dad8a97a-f065-4c70-9b95-e839214f5738",
+        "role": "user",
+        "content": "Should I carry an umbrella in London today? Answer per the contract."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "Output contract: reply with exactly one JSON object and nothing else. The object MUST have exactly the keys \"city\", \"unit\", \"confidence\". \"city\" is a string, \"unit\" is one of \"C\" or \"F\", \"confidence\" is a number between 0 and 1. No prose, no markdown, no code ...(267)",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

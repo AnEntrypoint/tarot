@@ -1,0 +1,385 @@
+{
+  "deck": "Rider-Waite-Smith (RWS)",
+  "spread": [
+    "Situation",
+    "Action",
+    "Outcome"
+  ],
+  "note": "Ground-truth reference: literature and fact only, no LLM interpretation. Every claim carries source_title + source_url + a short EXACT quote from a fetched document. Anything not verifiable from a fetched document is in unsourced_or_disputed and is left empty rather than guessed. Disagreements in practice are recorded, not resolved.",
+  "draw": {
+    "positions": [
+      {
+        "position": "Situation",
+        "card": "Eight of Cups",
+        "orientation": "upright"
+      },
+      {
+        "position": "Action",
+        "card": "The Hermit",
+        "orientation": "upright"
+      },
+      {
+        "position": "Outcome",
+        "card": "Six of Cups",
+        "orientation": "upright"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "eight-of-cups",
+      "name": "Eight of Cups",
+      "position": "Situation",
+      "orientation": "upright",
+      "is_major": false,
+      "major_number": null,
+      "suit": "Cups",
+      "element": "Water",
+      "rank": 8,
+      "rank_name": "Eight",
+      "gd_title": "Abandoned Success",
+      "gd_title_full": "The Lord of Abandoned Success",
+      "gd_attribution": "Saturn in Pisces (third decan of Pisces)",
+      "sephirah_or_path": "Hod",
+      "hebrew_letter": null,
+      "hebrew_letter_note": "The Golden Dawn attributes Hebrew letters to the 22 Trumps and to the four Aces (the elemental 'Root' cards). The 2-10 of each suit are attributed to Sephiroth + decans, not to letters, so this field is null by design (see unsourced_or_disputed).",
+      "key_upright": [
+        "decline of a matter",
+        "something thought important proves of slight consequence",
+        "on the surface: deserting the cups of one's felicity, enterprise, undertaking or previous concern"
+      ],
+      "key_reversed": [
+        "great joy",
+        "happiness",
+        "feasting"
+      ],
+      "waite_quote_upright": "The card speaks for itself on the surface, but other readings are entirely antithetical--giving joy, mildness, timidity, honour, modesty. In practice, it is usually found that the card shews the decline of a matter, or that a matter which has been thought to be important is really of slight consequence--either for good or evil.",
+      "waite_quote_reversed": "Great joy, happiness, feasting.",
+      "waite_additional_upright": "Marriage with a fair woman.",
+      "waite_additional_reversed": "Perfect satisfaction.",
+      "gd_meaning": "Success abandoned; decline of interest.",
+      "sources": [
+        {
+          "claim": "Waite's divinatory meaning and reversal for the Eight of Cups",
+          "source_title": "A. E. Waite, The Pictorial Key to the Tarot (1911), 'Eight of Cups'",
+          "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/eight-of-cups",
+          "quote": "The card speaks for itself on the surface, but other readings are entirely antithetical--giving joy, mildness, timidity, honour, modesty. In practice, it is usually found that the card shews the decline of a matter, or that a matter which has been thought to be important is really of slight consequence--either for good or evil. Reversed: Great joy, happiness, feasting."
+        },
+        {
+          "claim": "Waite's additional Lesser-Arcana gloss for the Eight of Cups",
+          "source_title": "A. E. Waite, PKT (1911), Section 4, 'Some Additional Meanings of the Lesser Arcana'",
+          "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-4-some-additional-meanings-of-the-lesser-arcana",
+          "quote": "Eight.--Marriage with a fair woman. Reversed: Perfect satisfaction."
+        },
+        {
+          "claim": "Golden Dawn short title and astrological attribution of the Eight of Cups",
+          "source_title": "Liber LXXVIII (Book 78), 'A Description of the Cards of the Tarot', A.'.A.'. Publication in Class B",
+          "source_url": "https://archive.sacred-texts.com/oto/lib78.htm",
+          "quote": "42. 8 \" Cups . . Abandoned Success . . Saturn Pisces"
+        },
+        {
+          "claim": "Book T full title, card title and Sephirah attribution of the Eight of Chalices",
+          "source_title": "Book T (MacGregor Mathers and Harriet Felkin), 'A Description of the Cards of the Tarot' [Internet Archive item 'The Book T The Tarot']",
+          "source_url": "https://archive.org/details/the-book-t-the-tarot",
+          "retrieved_from": "https://archive.org/download/the-book-t-the-tarot/The%20Book%20T%20-%20The%20Tarot_djvu.txt",
+          "quote": "XLII. The Lord of Abandoned Success / Eight of Chalices ... Hod of HB:H (Success abandoned; decline of interest)."
+        }
+      ]
+    },
+    {
+      "id": "the-hermit",
+      "name": "The Hermit",
+      "position": "Action",
+      "orientation": "upright",
+      "is_major": true,
+      "major_number": 9,
+      "suit": null,
+      "element": "Earth (the zodiacal sign Virgo is an Earth sign)",
+      "rank": null,
+      "rank_name": "IX",
+      "gd_title": "The Magus of the Voice of Power, the Prophet of the Eternal",
+      "gd_title_full": null,
+      "gd_attribution": "Virgo; Hebrew letter Yod",
+      "sephirah_or_path": "Path of Yod (777 Key Scale 20, 'I. of Will'); it joins Chesed (Mercy, sphere of Jupiter) to Tiphareth (Beauty, sphere of Sol)",
+      "hebrew_letter": "Yod",
+      "key_upright": [
+        "prudence",
+        "circumspection",
+        "treason",
+        "dissimulation",
+        "roguery",
+        "corruption"
+      ],
+      "key_reversed": [
+        "concealment",
+        "disguise",
+        "policy",
+        "fear",
+        "unreasoned caution"
+      ],
+      "waite_quote_upright": "9. THE HERMIT.--Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption.",
+      "waite_quote_reversed": "Reversed: Concealment, disguise, policy, fear, unreasoned caution.",
+      "waite_description": "The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World. It is a star which shines in the lantern. ... the Hermit is not ... a wise man in search of truth and justice ... His beacon intimates that \"where I am, you also may be.\"",
+      "gd_meaning": null,
+      "sources": [
+        {
+          "claim": "Waite's divinatory meaning and reversal for The Hermit",
+          "source_title": "A. E. Waite, PKT (1911), Section 3, 'The Greater Arcana and their Divinatory Meanings'",
+          "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-3-the-greater-arcana-and-their-divinatory-meanings",
+          "quote": "9. THE HERMIT.--Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption. Reversed: Concealment, disguise, policy, fear, unreasoned caution."
+        },
+        {
+          "claim": "Waite's own description / inner symbolism of The Hermit card",
+          "source_title": "A. E. Waite, PKT (1911), 'IX. The Hermit'",
+          "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/ix-the-hermit",
+          "quote": "His beacon intimates that \"where I am, you also may be.\""
+        },
+        {
+          "claim": "Golden Dawn title, Hebrew letter and astrological sign of The Hermit",
+          "source_title": "Liber LXXVIII (Book 78), A.'.A.'. Publication in Class B",
+          "source_url": "https://archive.sacred-texts.com/oto/lib78.htm",
+          "quote": "66. 9. The Hermit The Magus of the Voice of Power, the Prophet of the Eternal Yod Virgo"
+        },
+        {
+          "claim": "777 assigns the Hermit to Key Scale 20, titled 'I. of Will' (the 20th path, letter Yod)",
+          "source_title": "Aleister Crowley, Liber 777 Revised (column: Key Scale / Golden Dawn titles of the Tarot Trumps) [Internet Archive item 'Liber 777 Revised']",
+          "source_url": "https://archive.org/details/Liber777Revised",
+          "retrieved_from": "https://archive.org/download/Liber777Revised/Liber777revised_djvu.txt",
+          "quote": "20 \n\n\nI. of Will \n\n\nHermit \n\n\nGreen, yellowish"
+        },
+        {
+          "claim": "The Hermit's path joins Chesed and Tiphareth (the GD 'Notes on the Tarot' formula, where an entry names the two Sephiroth the path links, and the planet acting through the sign upon the planet)",
+          "source_title": "Israel Regardie (ed.), The Golden Dawn (1986), 'Notes on the Tarot, by Frater S.R.M.D.'",
+          "source_url": "https://archive.org/details/the-golden-dawn-1986-israel-regardie",
+          "retrieved_from": "https://archive.org/download/the-golden-dawn-1986-israel-regardie/The%20Golden%20Dawn%20%281986%29%20-%20Israel%20Regardie_djvu.txt",
+          "quote": "9. Hermit=The Mercy of Beauty, the Magnificence of Sovereignty, Jupiter acting through Virgo upon Sol."
+        },
+        {
+          "claim": "Chesed is the sphere of Jupiter and Tiphareth the sphere of Sol (supports reading the line above as Chesed -> Tiphareth)",
+          "source_title": "Liber 777 Revised, Table of the Sephiroth (name / Sphere of ...)",
+          "source_url": "https://archive.org/details/Liber777Revised",
+          "retrieved_from": "https://archive.org/download/Liber777Revised/Liber777revised_djvu.txt",
+          "quote": "4 \nplS Tzedeq \nSphere of Jupiter ... 6 \ntrot? Shemesh \nSphere of So[l]"
+        },
+        {
+          "claim": "Chesed = 'Mercy' and Tiphareth = 'Beauty' in the Sephiroth title columns",
+          "source_title": "Liber 777 Revised, Table of the Sephiroth (titles)",
+          "source_url": "https://archive.org/details/Liber777Revised",
+          "retrieved_from": "https://archive.org/download/Liber777Revised/Liber777revised_djvu.txt",
+          "quote": "* \"IBn Chesed ... Mercy ... *M*lKttl Tiphareth ... Beauty"
+        },
+        {
+          "claim": "Virgo is an Earth sign",
+          "source_title": "Israel Regardie (ed.), The Golden Dawn (1986)",
+          "source_url": "https://archive.org/details/the-golden-dawn-1986-israel-regardie",
+          "retrieved_from": "https://archive.org/download/the-golden-dawn-1986-israel-regardie/The%20Golden%20Dawn%20%281986%29%20-%20Israel%20Regardie_djvu.txt",
+          "quote": "Thus to Fire belong Aries, Leo, Sagittarius: Thus to Earth belong Taurus, Virgo, Capricornus: Thus to Air belong Gemini, Libra, Aquarius: Thus to Water belong Cancer, Scorpio, Pisces."
+        }
+      ]
+    },
+    {
+      "id": "six-of-cups",
+      "name": "Six of Cups",
+      "position": "Outcome",
+      "orientation": "upright",
+      "is_major": false,
+      "major_number": null,
+      "suit": "Cups",
+      "element": "Water",
+      "rank": 6,
+      "rank_name": "Six",
+      "gd_title": "Pleasure",
+      "gd_title_full": "The Lord of Pleasure",
+      "gd_attribution": "Sun in Scorpio (second decan of Scorpio)",
+      "sephirah_or_path": "Tiphareth",
+      "hebrew_letter": null,
+      "hebrew_letter_note": "See the Eight of Cups: the GD attributes letters to the Trumps and the four Aces only, not to the 2-10 of the suits.",
+      "key_upright": [
+        "the past",
+        "memories",
+        "looking back (e.g. on childhood)",
+        "happiness and enjoyment, but coming rather from the past",
+        "things that have vanished"
+      ],
+      "key_reversed": [
+        "the future",
+        "renewal",
+        "that which will come to pass presently"
+      ],
+      "waite_quote_upright": "A card of the past and of memories, looking back, as--for example--on childhood; happiness, enjoyment, but coming rather from the past; things that have vanished. Another reading reverses this, giving new relations, new knowledge, new environment, and then the children are disporting in an unfamiliar precinct.",
+      "waite_quote_reversed": "The future, renewal, that which will come to pass presently.",
+      "waite_additional_upright": "Pleasant memories.",
+      "waite_additional_reversed": "Inheritance to fall in quickly.",
+      "gd_meaning": "Beginning of wish, happiness, success, or enjoyment.",
+      "sources": [
+        {
+          "claim": "Waite's divinatory meaning and reversal for the Six of Cups",
+          "source_title": "A. E. Waite, PKT (1911), 'Six of Cups'",
+          "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/six-of-cups",
+          "quote": "A card of the past and of memories, looking back, as--for example--on childhood; happiness, enjoyment, but coming rather from the past; things that have vanished. Another reading reverses this, giving new relations, new knowledge, new environment, and then the children are disporting in an unfamiliar precinct. Reversed: The future, renewal, that which will come to pass presently."
+        },
+        {
+          "claim": "Waite's additional Lesser-Arcana gloss for the Six of Cups",
+          "source_title": "A. E. Waite, PKT (1911), Section 4, 'Some Additional Meanings of the Lesser Arcana'",
+          "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-4-some-additional-meanings-of-the-lesser-arcana",
+          "quote": "Six.--Pleasant memories. Reversed: Inheritance to fall in quickly."
+        },
+        {
+          "claim": "Golden Dawn short title and astrological attribution of the Six of Cups",
+          "source_title": "Liber LXXVIII (Book 78), A.'.A.'. Publication in Class B",
+          "source_url": "https://archive.sacred-texts.com/oto/lib78.htm",
+          "quote": "31. 6 \" \" . . Pleasure . . . . Sun Scorpio"
+        },
+        {
+          "claim": "Book T full title, card title and Sephirah attribution of the Six of Chalices",
+          "source_title": "Book T (MacGregor Mathers and Harriet Felkin), 'A Description of the Cards of the Tarot'",
+          "source_url": "https://archive.org/details/the-book-t-the-tarot",
+          "retrieved_from": "https://archive.org/download/the-book-t-the-tarot/The%20Book%20T%20-%20The%20Tarot_djvu.txt",
+          "quote": "XXXI. The Lord of Pleasure / Six of Chalices ... Tiphareth of HB:H (Beginning of wish, happiness, success, or enjoyment)."
+        }
+      ]
+    }
+  ],
+  "correlation_rules": [
+    {
+      "id": "suit-repetition",
+      "rule": "Suit repetition: Cups in Situation and Outcome",
+      "explanation": "Two of the three positions are Cups; only the Action is not. Cups is the Water suit. A reading may therefore be expected to explain what it means that the frame (Situation+Outcome) repeats one element while the pivot does not.",
+      "source_title": "Liber LXXVIII (Book 78), 'The Titles of the Symbols'; and Regardie (ed.), The Golden Dawn (1986) on the allotment of the Triplicities",
+      "source_url": "https://archive.sacred-texts.com/oto/lib78.htm",
+      "quote": "The Ace of Cups is called the Root of the Powers of Water. | Cancer, Scorpio, Pisces = Water = Cups of the Tarot.",
+      "confidence": "high (that the correspondences hold); the WEIGHTING of a repeat is not defined by Waite"
+    },
+    {
+      "id": "major-minor-weighting",
+      "rule": "A Trump (The Hermit) stands between two small cards and, by Waite's own statement, carries more force",
+      "explanation": "Positions 1 and 3 are Minors; position 2 is a Major. Waite states Trumps represent more powerful and compelling forces than the small cards, so under Waite's own hierarchy the Action outweighs the flanking Cups.",
+      "source_title": "A. E. Waite, PKT (1911), Section 8, 'An Alternative Method of Reading the Tarot Cards'",
+      "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-8-an-alternative-method-of-reading-the-tarot-cards",
+      "quote": "It should be remembered that the Trumps represent more powerful and compelling forces--by the Tarot hypothesis--than are referable to the small cards.",
+      "confidence": "high"
+    },
+    {
+      "id": "element-sandwich",
+      "rule": "Element sequence Water (Situation) - Earth (Action) - Water (Outcome)",
+      "explanation": "Cups = Water. The Hermit is Virgo, and the Golden Dawn classifies Virgo as an Earth sign. So the draw reads elementally as Water - Earth - Water. The element/suit facts are sourced; the practice of reading neighbouring elements against each other (elemental dignities) is NOT Waite's and is recorded under disagreements.",
+      "source_title": "Regardie (ed.), The Golden Dawn (1986) - allotment of the Triplicities; and on the elemental signs of the Zodiac",
+      "source_url": "https://archive.org/details/the-golden-dawn-1986-israel-regardie",
+      "retrieved_from": "https://archive.org/download/the-golden-dawn-1986-israel-regardie/The%20Golden%20Dawn%20%281986%29%20-%20Israel%20Regardie_djvu.txt",
+      "quote": "Taurus, Virgo, Capricorn = Earth = Pentacles of the Tarot. | Thus to Earth belong Taurus, Virgo, Capricornus.",
+      "confidence": "high for the attribution; the reading device itself is unsourced from Waite (see disagreements)"
+    },
+    {
+      "id": "rank-movement-not-codified",
+      "rule": "The ranks/numbers 8 - IX - 6 form no rule that Waite recognises",
+      "explanation": "Waite's only rank-based correlation device is 'Recurrence of Cards in Dealing' (2, 3 or 4 cards of the SAME rank/value). He defines no rule for a numeric progression such as 8-9-6, so any such reading is reader-supplied and must be argued, not assumed.",
+      "source_title": "A. E. Waite, PKT (1911), Section 5, 'The Recurrence of Cards in Dealing'",
+      "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-5-the-recurrence-of-cards-in-dealing",
+      "quote": "4 Eights = reverse; 3 Eights = marriage 2 Eights = new knowledge. ... 4 Sixes = abundance; 3 Sixes = success; 2 Sixes = irritability.",
+      "confidence": "high (that no such rule exists in Waite)"
+    },
+    {
+      "id": "trump-numeral-vs-minor-rank",
+      "rule": "Comparing 8 and 6 (Minor ranks) with IX (a Major's numeral) crosses two different systems",
+      "explanation": "The middle figure is not a rank of the Cups suit; it is a numbered Trump. Treating '8, 9, 6' as a single numeric series silently equates a Minor's rank with a Major's numeral. Waite keeps the two classes distinct (see major-minor-weighting), so a 8-9-6 arc is a category-crossing device and is not licensed by Waite.",
+      "source_title": "A. E. Waite, PKT (1911), Section 8",
+      "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-8-an-alternative-method-of-reading-the-tarot-cards",
+      "quote": "It should be remembered that the Trumps represent more powerful and compelling forces--by the Tarot hypothesis--than are referable to the small cards.",
+      "confidence": "high (that the classes differ)"
+    },
+    {
+      "id": "no-inverted-cards",
+      "rule": "Absence of reversals: all three cards are upright",
+      "explanation": "Waite documents reversal as a reader option ('turn some of the cards round, so as to invert their tops') and supplies a separate meaning for each inverted card; he does not mandate it. With no card inverted, the upright meanings apply and the reversed meanings are simply not in play.",
+      "source_title": "A. E. Waite, PKT (1911), Section 8",
+      "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-8-an-alternative-method-of-reading-the-tarot-cards",
+      "quote": "Shuffle the entire pack and turn some of the cards round, so as to invert their tops.",
+      "confidence": "high"
+    },
+    {
+      "id": "spread-positions-are-not-waite",
+      "rule": "Situation / Action / Outcome is not one of Waite's spreads",
+      "explanation": "Waite sets out the Celtic Cross (Section 7), an alternative 42-card six-line method (Section 8) and a 35-card method (Section 9). He does not name a three-position Situation/Action/Outcome layout; its meaning is a later convention and must be argued from general practice, not from Waite.",
+      "source_title": "A. E. Waite, PKT (1911), Sections 7-9",
+      "source_url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-7-the-celtic-cross-spread",
+      "quote": "See Waite Sections 7 (Celtic Cross), 8 (Alternative Method) and 9 (a further method).",
+      "confidence": "high (that Waite does not use it)"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether 'Situation / Action / Outcome' is a Waite spread",
+      "positions": [
+        "Waite (1911) documents the Celtic Cross (Section 7), a 42-card six-line method (Section 8) and a 35-card method (Section 9); he names no 3-card Situation/Action/Outcome spread.",
+        "The linear 3-card layout (Past/Present/Future or Situation/Action/Outcome) is a later/modern convention and must be justified from general practice rather than cited to Waite."
+      ],
+      "source": "A. E. Waite, PKT (1911), Sections 7-9 (https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-7-the-celtic-cross-spread)"
+    },
+    {
+      "topic": "Elemental dignities (friendly/unfriendly elements) as a correlation device",
+      "positions": [
+        "Classical/Agrippan basis exists: the elements stand opposed by their qualities - Air and Earth opposed, Fire and Water opposed. This is quoted inside Regardie's Golden Dawn.",
+        "This device is NOT present in Waite's Pictorial Key, which relies on recurrence of rank, Trumps-vs-small-cards weighting and intuition rather than element tables; no fetched source applies a dignity table to these RWS minors."
+      ],
+      "source": "Regardie (ed.), The Golden Dawn (1986), quoting Agrippa: https://archive.org/download/the-golden-dawn-1986-israel-regardie/The%20Golden%20Dawn%20%281986%29%20-%20Israel%20Regardie_djvu.txt"
+    },
+    {
+      "topic": "How to treat reversals",
+      "positions": [
+        "Waite (1911) gives a separate meaning for each card reversed, AND documents inversion as an optional shuffle ('turn some of the cards round, so as to invert their tops').",
+        "Many modern readers never reverse and read all cards upright, taking the 'reversed' sense as a nuance rather than an inverted card. Waite does not settle which practice is correct; he presents inversion as a method choice."
+      ],
+      "source": "A. E. Waite, PKT (1911), Section 8 (https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-8-an-alternative-method-of-reading-the-tarot-cards)"
+    },
+    {
+      "topic": "Full 'Lord of ...' titles vs short titles for the small cards",
+      "positions": [
+        "Book T gives the long form: 'The Lord of Abandoned Success' (8 Chalices), 'The Lord of Pleasure' (6 Chalices), 'The Lord of Material Happiness' (9 Chalices).",
+        "A.'.A.'. Liber LXXVIII (Book 78) gives the short form: 'Abandoned Success', 'Pleasure', 'Material Happiness'."
+      ],
+      "source": "Book T (https://archive.org/details/the-book-t-the-tarot) vs Liber LXXVIII (https://archive.sacred-texts.com/oto/lib78.htm) - both primary, both fetched: this is a naming-style difference, not a conflict."
+    }
+  ],
+  "unsourced_or_disputed": [
+    {
+      "item": "Whether 8 -> 9 -> 6 is a recognised pattern in any tradition",
+      "status": "NOT SOURCED",
+      "detail": "No fetched source (Waite, Book T, 777, Book 78, Regardie) defines a numeric progression rule for ranks/numbers. Waite's only rank device is same-rank Recurrence (Section 5). Treat as an unverified reading, not a rule."
+    },
+    {
+      "item": "Modern numerological meanings of the numbers 6, 8 and 9",
+      "status": "NOT SOURCED",
+      "detail": "No fetched source gives modern 'numerology' senses for these numbers as used by contemporary readers. The GD instead names the Sephiroth: Hod (Splendour), Yesod (Foundation), Tiphareth (Beauty/Harmony). Those Sephiroth names are sourced; the popular number-meanings are not."
+    },
+    {
+      "item": "A tarot-specific elemental-dignities table applied to the RWS minors",
+      "status": "NOT SOURCED",
+      "detail": "The classical opposition principle is sourced (Agrippa, quoted in Regardie), but no fetched primary source applies a friendly/unfriendly element table as a spread-reading device to these cards."
+    },
+    {
+      "item": "Whether Waite intended any element-based correlation at all",
+      "status": "NOT SOURCED",
+      "detail": "The Pictorial Key's divinatory method uses rank recurrence, Trump weighting and intuition; no passage in the fetched Sections 1-9 introduces an element or dignity rule."
+    },
+    {
+      "item": "Hebrew letters for the small cards (2-10)",
+      "status": "CONFIRMED ABSENT BY DESIGN",
+      "detail": "Book T attributes each small card to a Sephirah and a decan ('Hod of HB:H', 'Tiphareth of HB:H'), and Book 78 attributes letters to the Trumps and to the four Aces ('The Ace of Cups is called the Root of the Powers of Water'). No letter is given to the Six or Eight of Cups. The cards[] field hebrew_letter is null for this reason."
+    },
+    {
+      "item": "The Hermit's 'path number' as a Z-document path title (e.g. a 'Book of the Paths' entry naming Path 20)",
+      "status": "PARTLY SOURCED",
+      "detail": "777 assigns the Hermit to Key Scale 20 titled 'I. of Will' (the 20th of the 32 paths, letter Yod). The end Sephiroth are then given by the GD 'Notes on the Tarot' line 'Jupiter [Chesed] acting through Virgo upon Sol [Tiphareth]'. A Z-document path-title page was not fetched."
+    },
+    {
+      "item": "Reversed meanings of the Hermit given by the Golden Dawn",
+      "status": "NOT SOURCED",
+      "detail": "Book T and Book 78 as fetched do not supply a reversed (ill-dignified) reading for the Trumps in the quoted lines; only Waite's reversed meanings are quoted here."
+    },
+    {
+      "item": "Sources that could NOT be fetched in this session",
+      "status": "FETCH FAILURES",
+      "detail": "hermetic.com Book T page - Cloudflare 403. esotericarchives.com/goldendawn/bookt.htm - 404. sacred-texts.com pktcup.htm - 404 (site restructured; equivalent pages under /book/the-pictorial-key-to-the-tarot/ were used instead). WebSearch returned no results (tool unavailable); DuckDuckGo/Bing searches were blocked. Primary texts were therefore taken from archive.org textual transcriptions of Book T, Liber 777 Revised, and Regardie's The Golden Dawn."
+    }
+  ]
+}

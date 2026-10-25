@@ -1,0 +1,67 @@
+{
+  "label": "fewshot-assistant-repeat",
+  "status": 200,
+  "ms": 903,
+  "text": "MANGO\n",
+  "stats": {
+    "created_at": 1792926965.5629327,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.008124343119561672,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0017609596252441406,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 37,
+    "prefill_rate": 21011.271053344164,
+    "decode_tokens": 3,
+    "decode_rate": 23831.272727272728,
+    "total_tokens": 40,
+    "total_time": 0.002218961715698242,
+    "device_compute_time": 0.0018352896440774202,
+    "roundtrip_time": 19
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:16:42 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "bfc3b0ec-9676-421b-896c-4247be80d298",
+    "messages": [
+      {
+        "id": "75ebbf3f-777b-4301-8815-5002416ddf92",
+        "role": "user",
+        "content": "Repeat after me: PINEAPPLE"
+      },
+      {
+        "id": "192b95cf-9360-4bf9-a537-b0b09781247a",
+        "role": "assistant",
+        "content": "PINEAPPLE"
+      },
+      {
+        "id": "3f27dc9d-8171-4e99-b43c-d4db0177cc18",
+        "role": "user",
+        "content": "Now repeat after me: MANGO"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

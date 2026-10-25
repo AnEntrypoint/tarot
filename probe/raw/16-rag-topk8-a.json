@@ -1,0 +1,57 @@
+{
+  "label": "rag-topk8-a",
+  "status": 200,
+  "ms": 914,
+  "text": "Unfortunately, I don't have access to the specific default values or behavior of the chatjimmy.ai chat API. The topK setting is likely a parameter used internally within their system to manage conversations or responses, but as I don't have direct knowledge or access to their documentation, I can't provide detailed information about its purpose or default value.\n\nIf you're interested in knowing more about chatjimmy.ai or have specific questions about how to use their API, I'd be happy to try and help with general information or point you in the direction of resources that might be helpful!\n",
+  "stats": {
+    "created_at": 1792927050.7953858,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.018945250019896775,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.002063751220703125,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 48,
+    "prefill_rate": 23258.617375231053,
+    "decode_tokens": 119,
+    "decode_rate": 15661.68301484201,
+    "total_tokens": 167,
+    "total_time": 0.010055303573608398,
+    "device_compute_time": 0.009100241819396615,
+    "roundtrip_time": 29
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:30 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "ddbfa43a-922e-4b22-8b8e-ef7cf35af6cb",
+    "messages": [
+      {
+        "id": "48dec2fc-65dd-4dc6-9c38-04a71f0b2208",
+        "role": "user",
+        "content": "What is the exact default value of the topK setting used by the chatjimmy.ai chat API, and what does it do? If you do not know, say so briefly."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

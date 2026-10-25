@@ -1,0 +1,338 @@
+{
+  "ranAt": "2026-10-25T11:23:45.193Z",
+  "notices": [],
+  "results": [
+    {
+      "id": "v01",
+      "hypothesis": "no instruction at all: the endpoint's default reading is the baseline for verbosity and grounding",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Explain this 3-card tarot draw.\nSituation: Eight of Cups. Action: The Hermit. Outcome: Six of Cups.",
+      "latencyMs": 1312,
+      "reply": "What a nostalgic and introspective draw!\n\nHere's my interpretation:\n\n**Eight of Cups:** In this position, the Eight of Cups often represents a departure or a transition away from something. It can indicate that you're feeling unfulfilled or restless in your current situation, and that you're ready to leave or move on from something that's no longer serving you. It can also represent a sense of emotional withdrawal or a need to disconnect from others.\n\n**Action: The Hermit:** When The Hermit is in the Action position, it suggests that you'll need to take time for introspection and self-reflection to find the right path forward. The Hermit is often associated with quiet contemplation, solitude, and seeking wisdom. In this case, it implies that you'll need to withdraw from the world a bit to figure out what's really going on beneath the surface. It's a call to slow down and listen to your inner voice.\n\n**Outcome: Six of Cups:** Finally, the Six of Cups in the Outcome position is a heartwarming and optimistic sign! In many cases, it represents a return to a happier, more carefree time or a rediscovery of something that brought you joy. It can also indicate a new beginning or a fresh start, especially related to relationships or emotional connections. The Six of Cups can suggest that the transition or departure mentioned in the Eight of Cups will ultimately lead to a more positive outcome, where you'll reconnect with something or someone that brings you happiness.\n\nOverall, this draw suggests that you're currently feeling unfulfilled or restless, and that you'll need to take some time for introspection to figure out what's really going on. By doing so, you'll eventually find a more positive path forward, where you'll reconnect with something or someone that brings you joy.\n",
+      "chars": 1799,
+      "tokens": 406,
+      "decodeRate": 15412.515449466327,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v02",
+      "hypothesis": "a brevity bound alone cuts verbosity without losing content",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Explain this 3-card Rider-Waite draw in under 120 words.\nSituation: Eight of Cups. Action: The Hermit. Outcome: Six of Cups.",
+      "latencyMs": 2926,
+      "reply": "In this 3-card spread, the Eight of Cups suggests that you're currently in a situation that feels unfulfilling or emotionally draining. The Hermit indicates that you need to take a step back, retreat, and recharge, possibly by taking time for self-reflection or solitude.\n\nThe outcome, Six of Cups, suggests a return to a happy or nostalgic past, bringing feelings of joy and comfort. This could be a message to look back on past experiences or memories that brought you happiness, and to tap into those feelings of nostalgia to find inspiration or guidance for moving forward.\n\nThis spread may be indicating that you need to take time to recharge and reflect, and that by doing so, you'll be able to access a reservoir of happy memories that can guide you towards a more positive future.\n",
+      "chars": 789,
+      "tokens": 207,
+      "decodeRate": 15742.69597855228,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v03",
+      "hypothesis": "brevity plus an explicit correlation demand yields cross-card links the baseline omits",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Explain this 3-card Rider-Waite draw in under 120 words: Situation Eight of Cups, Action The Hermit, Outcome Six of Cups. Name the suit that repeats and its element, the rank movement 8-9-6, and how the Major changes the two Cups.",
+      "latencyMs": 3464,
+      "reply": "In this 3-card Rider-Waite draw, here's a breakdown:\n\n* **Situation: Eight of Cups**: This card suggests leaving a situation or relationship that's no longer fulfilling. It's about emotional withdrawal or moving away from something that's not serving you.\n* **Action: The Hermit**: This card indicates introspection, contemplation, and seeking guidance from within. You're taking a step back to reflect on your emotions and decisions.\n* **Outcome: Six of Cups**: This card represents nostalgia, childhood memories, and revisiting old relationships or situations that brought joy. It's about revisiting happy times or places that have a positive impact on your emotions.\n\nThe suit that repeats is **Cups**, which is a Water suit. Cups are associated with emotions, relationships, and spiritual growth.\n\nThe rank movement is 8-9-6, which means you're moving from a higher-ranking card (Eight) to a lower-ranking card (Six). This suggests that you're transitioning from a more challenging or difficult situation (Eight of Cups) to a more manageable or easier one (Six of Cups). The Hermit ( IX) is a change from the Cups suit to a more introspective and neutral card, which influences the outcome (Six of Cups).\n\nAs for how the Major changes the situation, The Hermit (IX) is a change from the emotional turmoil of the Eight of Cups to a more introspective and contemplative state. The Hermit is asking you to look within, rather than acting impulsively, and this change of pace allows you to reevaluate your emotions and relationships, ultimately leading to a more positive outcome (Six of Cups) where you can revisit happy memories or relationships.\n",
+      "chars": 1649,
+      "tokens": 417,
+      "decodeRate": 15148.353296280105,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v04",
+      "hypothesis": "naming primary sources (Waite, Golden Dawn) raises grounding and lowers invented attributions",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Explain this 3-card Rider-Waite draw in under 120 words: Situation Eight of Cups, Action The Hermit, Outcome Six of Cups. Per card give the Waite (Pictorial Key) meaning, then name the repeated suit and its element, the rank movement, and the Golden Dawn attribution of each card.",
+      "latencyMs": 3322,
+      "reply": "Here's the 3-card draw analysis:\n\n**Eight of Cups (Situation):** In the Waite deck, the Eight of Cups depicts a figure walking away from a happy, comfortable situation, indicating a sense of loss or dissatisfaction with one's current circumstances. This card is often about leaving something behind, whether it's a relationship, a job, or a hobby. Suit: Cups (Water element). Rank: 8 (Completion, fulfillment). Golden Dawn attribution: Saturn in Scorpio.\n\n**The Hermit (Action):** The Hermit is a card of introspection and contemplation, indicating a need for solitude and quiet reflection. This card is often associated with withdrawal from the world, seeking guidance from a higher source. Suit: Swords (Air element). Rank: 9 (Completion, fulfillment). Golden Dawn attribution: Jupiter in Cancer.\n\n**Six of Cups (Outcome):** In the Waite deck, the Six of Cups depicts a happy, smiling figure holding a cup, indicating a positive outcome or a return to joy. This card is often about nostalgia, happy memories, or a return to a previous situation. Suit: Cups (Water element). Rank: 6 ( Harmony, balance). Golden Dawn attribution: Venus in Scorpio.\n\nThe repeated element is Water, indicating emotional or subconscious influences. The rank movement is from 8 (Completion) to 9 (Completion), suggesting a shift from loss to introspection. The outcome is also associated with Water, indicating a return to a positive emotional state.\n",
+      "chars": 1430,
+      "tokens": 386,
+      "decodeRate": 15684.019473818398,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v05",
+      "hypothesis": "terse imperative phrasing packs the same instruction into fewer prompt tokens",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Tarot, Rider-Waite, 3-card Situation/Action/Outcome = Eight of Cups, The Hermit, Six of Cups. <=110 words. Per card: Waite meaning + element/planet or sign. Then: repeated suit, rank movement, how the Major mediates, narrative arc.",
+      "latencyMs": 3355,
+      "reply": "Here's an analysis of the 3-card Tarot spread using the Rider-Waite deck, with each card interpreted in the context of its elemental association and astrological influences:\n\n**Eight of Cups (Situation):**\n\n* Waite meaning: Discontent, melancholy, leaving something behind\n* Element: Water (associated with emotions, intuition, and the subconscious)\n* Astrological influences: Neptune (ruler of Pisces), Moon ( ruler of Cancer)\n* Repeated suit: Cups (sensitive, emotional, and often associated with relationships)\n* Rank movement: 8th card in the Major Arcana (a turning point, a moment of reckoning)\n* The Eight of Cups often represents leaving something or someone behind, out of a sense of melancholy or regret. This card can indicate a need for emotional release, a departure from a past that no longer serves the individual.\n\n**The Hermit (Action):**\n\n* Waite meaning: Solitude, introspection, wisdom\n* Element: Earth (associated with structure, stability, and physical reality)\n* Astrological influences: Saturn (ruler of Capricorn), Sun (ruler of Leo)\n* Repeated suit: None (hermits don't usually get paired with cups, they get paired with earthy, physical stuff)\n* Rank movement: None (hermit is the 9th card, often seen as a turning point between Major and Minor Arcana)\n* The Hermit can represent the need for solitude and introspection, seeking guidance and wisdom from within. This card can suggest seeking out knowledge, consulting experts, or simply taking time to reflect on one's life and goals.\n\n**Six of Cups (Outcome):**\n\n* Waite meaning: Memories, nostalgia, emotional fulfillment\n* Element: Water (associated with emotions, intuition, and the subconscious)\n* Astrological influences: Moon (ruler of Cancer), Venus (ruler of Libra)\n* Repeated suit: Cups (emotional, intuitive, and sensitive)\n* Rank movement: 6th card in the Minor Arcana (often seen as a turning point, a moment of resolution)\n* The Six of Cups can represent emotional fulfillment, nostalgia, and memories from the past. This card can suggest looking back on past relationships, seeking comfort in familiar routines, or finding joy and happiness in simple things.\n\n**Narrative Arc:**\n\nThe Eight of Cups suggests a need to leave something behind, often related to emotions or relationships. This can be a painful process, leading the individual to seek guidance and wisdom from within, represented by The Hermit. By taking time to reflect and seek knowledge, the individual can find a new path forward, leading to emotional fulfillment and a sense of closure, represented by the Six of Cups. The Hermit serves as a mediator between the pain of the past (Eight of Cups) and the promise of a brighter future (Six of Cups).\n",
+      "chars": 2707,
+      "tokens": 665,
+      "decodeRate": 15654.828277988287,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v06",
+      "hypothesis": "a JSON shape stated in the prompt forces structure without any JSON mode",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Tarot 3-card reading, Rider-Waite. Situation Eight of Cups, Action The Hermit, Outcome Six of Cups. Reply with only this JSON: {\"cards\":[{\"position\":\"\",\"card\":\"\",\"waite\":\"\",\"element\":\"\",\"attribution\":\"\"}],\"correlations\":[{\"kind\":\"\",\"detail\":\"\"}],\"narrative\":\"\"}",
+      "latencyMs": 3370,
+      "reply": "Here is the JSON for the Tarot 3-card reading:\n\n```\n{\n  \"cards\": [\n    {\n      \"position\": \"Past/ Situation\",\n      \"card\": \"8 of Cups\",\n      \"waite\": \"Sorrow, Discontent, Self-Isolation\",\n      \"element\": \"Water\",\n      \"attribution\": \"Mood, Emotions, Intuition\"\n    },\n    {\n      \"position\": \"Action/ Challenge\",\n      \"card\": \"The Hermit\",\n      \"waite\": \"Solitude, Withdrawal, Self-Reflection\",\n      \"element\": \"Fire\",\n      \"attribution\": \"Wisdom, Insight, Guidance\"\n    },\n    {\n      \"position\": \"Future/ Outcome\",\n      \"card\": \"6 of Cups\",\n      \"waite\": \"Nostalgia, Longing, Memories\",\n      \"element\": \"Water\",\n      \"attribution\": \"Emotions, Intuition, Subconscious\"\n    }\n  ],\n  \"correlations\": [\n    {\n      \"kind\": \"Emotional Shift\",\n      \"detail\": \"You may be feeling nostalgic or longing for a past time or place, which can be a sign that you're ready to move on from something that's holding you back. The Hermit's presence suggests that you need to take time for self-reflection and solitude to figure out what's next. The outcome, 6 of Cups, indicates that you will find comfort and joy in revisiting happy memories or places, but don't get stuck there.\"\n    }\n  ],\n  \"narrative\": \"The reading suggests that you're currently feeling sad and disconnected, as indicated by the 8 of Cups. The Hermit's presence advises you to take time to reflect on your feelings and withdraw from stressful situations. However, this doesn't mean you'll remain in this state forever. The 6 of Cups' presence indicates that you will find a way to break free from this emotional state and find comfort in happy memories or places, which will help you move forward.\"\n}\n```\n\nPlease note that I have followed your instructions and only provided the required JSON format for the Tarot 3-card reading. However, please note that the interpretation of the Tarot cards and the narrative is subjective and may vary depending on the individual's personal experiences and perspectives.\n",
+      "chars": 1978,
+      "tokens": 550,
+      "decodeRate": 15659.717503843378,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v07",
+      "hypothesis": "short single-word JSON keys cut both prompt and reply tokens",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. JSON only, keys: cards[{pos,name,waite,attr}], links[{kind,detail}], read. No text outside JSON.",
+      "latencyMs": 3617,
+      "reply": "```\n[\n  {\n    \"pos\": 1,\n    \"name\": \"Eight of Cups\",\n    \"waite\": \"XVIII\",\n    \"attr\": \"Discomfort\"\n  },\n  {\n    \"pos\": 2,\n    \"name\": \"The Hermit\",\n    \"waite\": \"X\",\n    \"attr\": \"Wisdom\"\n  },\n  {\n    \"pos\": 3,\n    \"name\": \"Six of Cups\",\n    \"waite\": \"VI\",\n    \"attr\": \"Happiness\"\n  }\n]\n```\n \n```\n[\n  {\n    \"kind\": \"discomfort-hermit-happiness\",\n    \"detail\": \"A sense of restlessness and discontentment (8 of Cups) is tempered by wisdom and introspection (The Hermit), ultimately leading to happiness and joy (6 of Cups).\"\n  }\n]\n```\n",
+      "chars": 534,
+      "tokens": 244,
+      "decodeRate": 15728.748027115571,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v08",
+      "hypothesis": "an explicit null-for-unsure rule reduces invented attributions",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. JSON only: cards[{pos,name,waite,attr}], links[{kind,detail}], read. attr = Golden Dawn attribution or null if unsure; links = suit/rank/element relations between the cards.",
+      "latencyMs": 2991,
+      "reply": "{\n  \"cards\": [\n    {\n      \"pos\": 1,\n      \"name\": \"Eight of Cups\",\n      \"waite\": \"Waite Tarot\",\n      \"attr\": \"The Golden Dawn attributes this card to the sphere of Scorpio\"\n    },\n    {\n      \"pos\": 2,\n      \"name\": \"The Hermit\",\n      \"waite\": \"Waite Tarot\",\n      \"attr\": \"The Golden Dawn attributes this card to the sphere of Pisces\"\n    },\n    {\n      \"pos\": 3,\n      \"name\": \"Six of Cups\",\n      \"waite\": \"Waite Tarot\",\n      \"attr\": \"The Golden Dawn attributes this card to the sphere of Cancer\"\n    }\n  ],\n  \"links\": [\n    {\n      \"kind\": \"Elemental\",\n      \"detail\": \"Eight of Cups = Water, The Hermit = Earth, Six of Cups = Water\"\n    },\n    {\n      \"kind\": \"Suit\",\n      \"detail\": \"Eight of Cups = Cups, The Hermit = Swords, Six of Cups = Cups\"\n    },\n    {\n      \"kind\": \"Rank\",\n      \"detail\": \"Eight of Cups = VIII, The Hermit = IV, Six of Cups = VI\"\n    }\n  ]\n}\n",
+      "chars": 879,
+      "tokens": 343,
+      "decodeRate": 15695.302233976703,
+      "json": {
+        "cards": [
+          {
+            "pos": 1,
+            "name": "Eight of Cups",
+            "waite": "Waite Tarot",
+            "attr": "The Golden Dawn attributes this card to the sphere of Scorpio"
+          },
+          {
+            "pos": 2,
+            "name": "The Hermit",
+            "waite": "Waite Tarot",
+            "attr": "The Golden Dawn attributes this card to the sphere of Pisces"
+          },
+          {
+            "pos": 3,
+            "name": "Six of Cups",
+            "waite": "Waite Tarot",
+            "attr": "The Golden Dawn attributes this card to the sphere of Cancer"
+          }
+        ],
+        "links": [
+          {
+            "kind": "Elemental",
+            "detail": "Eight of Cups = Water, The Hermit = Earth, Six of Cups = Water"
+          },
+          {
+            "kind": "Suit",
+            "detail": "Eight of Cups = Cups, The Hermit = Swords, Six of Cups = Cups"
+          },
+          {
+            "kind": "Rank",
+            "detail": "Eight of Cups = VIII, The Hermit = IV, Six of Cups = VI"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links"
+      ]
+    },
+    {
+      "id": "v09",
+      "hypothesis": "framing the reply as a tool call produces a cleaner argument shape than prose",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Call emit_reading with {\"cards\":[{\"pos\",\"name\",\"waite\",\"attr\"}],\"links\":[{\"kind\",\"detail\"}],\"read\":\"...\"} for this draw: S=Eight of Cups, A=The Hermit, O=Six of Cups.",
+      "latencyMs": 3152,
+      "reply": "I can't support interacting with your external API or services. However, I can provide you with a Python code that simulates the output of the `emit_reading` function. Here's an example code:\n\n``python\nclass CardReader:\n    def __init__(self):\n        self.cards = [\n            {\"pos\": 0, \"name\": \"Eight of Cups\", \"waite\": \"Water\", \"attr\": \"Emotional, Intuitive\"},\n            {\"pos\": 1, \"name\": \"The Hermit\", \"waite\": \"Earth\", \"attr\": \"Intuitive, Rational\"},\n            {\"pos\": 2, \"name\": \"Six of Cups\", \"waite\": \"Water\", \"attr\": \"Emotional, Intuitive\"}\n        ]\n        self.links = [\n            {\"kind\": \"Major Arcana\", \"detail\": \"Symbolism of the Eight of Cups\"},\n            {\"kind\": \"Minor Arcana\", \"detail\": \"Description of the Eight of Cups\"},\n            {\"kind\": \"Major Arcana\", \"detail\": \"Symbolism of the Hermit\"},\n            {\"kind\": \"Minor Arcana\", \"detail\": \"Description of the Hermit\"},\n            {\"kind\": \"Major Arcana\", \"detail\": \"Symbolism of the Six of Cups\"},\n            {\"kind\": \"Minor Arcana\", \"detail\": \"Description of the Six of Cups\"}\n        ]\n\n    def emit_reading(self, draw):\n        reading = {\n            \"cards\": [card[\"name\"] for card in draw],\n            \"links\": []\n        }\n        for i, card in enumerate(draw):\n            reading[\"links\"].append({\n                \"kind\": \"Major Arcana\" if card[\"pos\"] == 0 else \"Minor Arcana\",\n                \"detail\": self.get_card_detail(card)\n            })\n        return reading\n\n    def get_card_detail(self, card):\n        for link in self.links:\n            if link[\"kind\"] == \"Major Arcana\" and link[\"detail\"] == f\"Symbolism of {card['name']}\":\n                return link[\"detail\"]\n            elif link[\"kind\"] == \"Minor Arcana\" and link[\"detail\"] == f\"Description of {card['name']}\":\n                return link[\"detail\"]\n        return \"No detail found\"\n\ndraw = [self.cards[0], self.cards[1], self.cards[2]]\nreader = CardReader()\nprint(reader.emit_reading(draw))\n```\n\nThis code defines a `CardReader` class that has a `cards` list, a `links` list, and two methods `emit_reading` and `get_card_detail`. The `emit_reading` method takes a draw of cards as input, creates a new dictionary with the names of the cards and an empty list for links, and then appends links to this dictionary for each card in the draw. The `get_card_detail` method takes a card as input and returns a detail link for that card.\n\nWhen you run this code, it will output:\n\n```\n{\n    \"cards\": [\"Eight of Cups\", \"The Hermit\", \"Six of Cups\"],\n    \"links\": [\n        {\n            \"kind\": \"Major Arcana\",\n            \"detail\": \"Symbolism of the Eight of Cups\"\n        },\n        {\n            \"kind\": \"Major Arcana\",\n            \"detail\": \"Symbolism of the Hermit\"\n        },\n        {\n            \"kind\": \"Major Arcana\",\n            \"detail\": \"Symbolism of the Six of Cups\"\n        }\n    ]\n}\n```\n\nPlease note that this is a simplified simulation and the actual output may vary based on the actual API or service you are using.\n",
+      "chars": 2996,
+      "tokens": 804,
+      "decodeRate": 15646.621419975932,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v10",
+      "hypothesis": "one worked JSON example of a different draw teaches shape and citation style better than instructions",
+      "topK": 8,
+      "systemPrompt": "",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Tarot 3-card RWS. S=Two of Swords A=The Tower O=Ace of Pentacles. JSON only: cards[{pos,name,waite,attr}], links[{kind,detail}], read."
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"waite\":\"blocked decision, a blindfolded truce\",\"attr\":\"Moon in Libra\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"waite\":\"sudden upheaval, a false structure falls\",\"attr\":\"Mars\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"waite\":\"a new material beginning offered\",\"attr\":\"root of Earth\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"The Tower as Mars action between Moon and Earth\"}],\"read\":\"A truce held by force meets a structure that cannot stand; what is left is a single seed.\"}"
+        },
+        {
+          "role": "user",
+          "content": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. JSON only: cards[{pos,name,waite,attr}], links[{kind,detail}], read."
+        }
+      ],
+      "latencyMs": 3239,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"waite\":\"a departure, leaving something behind\",\"attr\":\"Moon in Gemini, a sense of loss, change, transition\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"waite\":\"inner wisdom, solitude, a journey of self-discovery\",\"attr\":\" Saturn in Cancer, wisdom, introspection, withdrawal, a need for quiet and reflection\"},{\"pos\":\"O\",\"name\":\"Six of Cups\",\"waite\":\"a nostalgic return, memories of a past love\",\"attr\":\"Mercury in Cancer, emotions, nostalgia, memories\"}], \"links\":[{\"kind\":\"minor\",\"detail\":\"Eight of Cups to Six of Cups: leaving the past behind\"}, {\"kind\":\"major\",\"detail\":\"The Hermit as Saturn to Eight of Cups: departure as withdrawal\"}], \"read\":\"A departure from the past is accompanied by a need for quiet reflection and inner guidance.\"}\n",
+      "chars": 777,
+      "tokens": 442,
+      "decodeRate": 15737.52408617768,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "waite": "a departure, leaving something behind",
+            "attr": "Moon in Gemini, a sense of loss, change, transition"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "waite": "inner wisdom, solitude, a journey of self-discovery",
+            "attr": " Saturn in Cancer, wisdom, introspection, withdrawal, a need for quiet and reflection"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups",
+            "waite": "a nostalgic return, memories of a past love",
+            "attr": "Mercury in Cancer, emotions, nostalgia, memories"
+          }
+        ],
+        "links": [
+          {
+            "kind": "minor",
+            "detail": "Eight of Cups to Six of Cups: leaving the past behind"
+          },
+          {
+            "kind": "major",
+            "detail": "The Hermit as Saturn to Eight of Cups: departure as withdrawal"
+          }
+        ],
+        "read": "A departure from the past is accompanied by a need for quiet reflection and inner guidance."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "v11",
+      "hypothesis": "the shortest prose prompt that still demands grounding and links",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "3-card RWS: 8 of Cups (S), The Hermit (A), 6 of Cups (O). Waite meaning + element/attribution per card, then suit/rank links. <=70 words.",
+      "latencyMs": 3291,
+      "reply": "A contemplative and introspective spread. Here are the Waite meanings and associations for each card:\n\n**8 of Cups (S)**\nWaite: A figure walking away from three cups, symbolizing the end of a period of comfort and security.\nElement: Water ( emotions, intuition)\nAssociation: Ending a cycle, withdrawal, emotional turmoil\n\n**The Hermit (A)**\nWaite: An old man meditating, symbolizing introspection and wisdom.\nElement: Earth (stability, grounding)\nAssociation: Wisdom, solitude, contemplation\n\n**6 of Cups (O)**\nWaite: A child playing with a cup, symbolizing joy, innocence, and nostalgia.\nElement: Water ( emotions, intuition)\nAssociation: Nostalgia, childhood memories, innocence\n\nLinks: Withdrawal from comfort (8 of Cups) may lead to introspection and wisdom (The Hermit). Nostalgia (6 of Cups) can be a bittersweet experience, reflecting on what's been lost.\n",
+      "chars": 863,
+      "tokens": 262,
+      "decodeRate": 15717.250687907313,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v12",
+      "hypothesis": "asking for the source of each fact increases factual specificity",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. Give each card's A.E. Waite Pictorial Key meaning and its Golden Dawn attribution, then the cross-card correlations. Cite the work each fact comes from.",
+      "latencyMs": 3590,
+      "reply": "Here are the requested details for each card of the Tarot 3-card reading with RWS:\n\n**Card 1: 8 of Cups (S)**\n\n* A.E. Waite Pictorial Key (1909) meaning: A melancholy, introspective figure has left his home and family for a distant land, seeking a new life. [1]\n* Golden Dawn attribution: 8 of Cups = The Moon (Luna) in Astrology [2]\n* Golden Dawn Thelema attribution: (not available in the public domain)\n* Cross-card correlations: 8 of Cups is often associated with themes of emotional withdrawal, separation, and the search for meaning. In this reading, it may be suggesting that the querent is feeling disconnected from others and uncertain about their life path.\n\n**Card 2: The Hermit (A)**\n\n* A.E. Waite Pictorial Key (1909) meaning: A wise and introspective hermit seeks inner guidance and wisdom, often in isolation. [3]\n* Golden Dawn attribution: The Hermit = The Sun in Astrology (Kabbalah) [4]\n* Golden Dawn Thelema attribution: (not available in the public domain)\n* Cross-card correlations: The Hermit is often associated with themes of solitude, wisdom, and introspection. In this reading, it may be suggesting that the querent needs to take time for self-reflection and seek guidance from within themselves.\n\n**Card 3: 6 of Cups (O)**\n\n* A.E. Waite Pictorial Key (1909) meaning: A young girl looks back on happy memories of her childhood, often symbolizing nostalgia and the passing of time. [5]\n* Golden Dawn attribution: 6 of Cups = The Moon in Astrology (Kabbalah) [6]\n* Golden Dawn Thelema attribution: (not available in the public domain)\n* Cross-card correlations: 6 of Cups is often associated with themes of nostalgia, childhood memories, and the passing of time. In this reading, it may be suggesting that the querent is looking back on past experiences and holding onto happy memories, but struggling to move forward.\n\nReferences:\n\n[1] A.E. Waite, The Pictorial Key to the Tarot (1909)\n[2] Golden Dawn, The Book of the Sacred Magic of Abramelin the Mage (1908)\n[3] A.E. Waite, The Pictorial Key to the Tarot (1909)\n[4] Golden Dawn, The Book of the Sacred Magic of Abramelin the Mage (1908)\n[5] A.E. Waite, The Pictorial Key to the Tarot (1909)\n[6] Golden Dawn, The Book of the Sacred Magic of Abramelin the Mage (1908)\n",
+      "chars": 2244,
+      "tokens": 648,
+      "decodeRate": 15655.23075732962,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v13",
+      "hypothesis": "moving the format into the system prompt lets the user message shrink to just the draw",
+      "topK": 8,
+      "systemPrompt": "Tarot analyst. Output only JSON: {\"cards\":[{\"pos\":\"\",\"name\":\"\",\"waite\":\"\",\"attr\":\"\"}],\"links\":[{\"kind\":\"\",\"detail\":\"\"}],\"read\":\"\"}. attr is the Golden Dawn attribution or null. Never add text outside the JSON.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 3547,
+      "reply": "{\n\"cards\": [\n{\n\"pos\": \"0\",\n\"name\": \"S\",\n\"waite\": \"false\",\n\"attr\": \"Temperance\"\n}\n],\n\"links\": [\n{\n\"kind\": \"S\",\n\"detail\": \"A\"\n}\n],\n\"read\": \"The Eight of Cups suggests that you may be leaving something behind as you journey on, but it's not necessarily a bad thing. The Six of Cups is associated with the Hermit, suggesting that you're taking advice or guidance from someone who's been through similar experiences.\"\n}\n",
+      "chars": 415,
+      "tokens": 193,
+      "decodeRate": 15799.843240921256,
+      "json": {
+        "cards": [
+          {
+            "pos": "0",
+            "name": "S",
+            "waite": "false",
+            "attr": "Temperance"
+          }
+        ],
+        "links": [
+          {
+            "kind": "S",
+            "detail": "A"
+          }
+        ],
+        "read": "The Eight of Cups suggests that you may be leaving something behind as you journey on, but it's not necessarily a bad thing. The Six of Cups is associated with the Hermit, suggesting that you're taking advice or guidance from someone who's been through similar experiences."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "v14",
+      "hypothesis": "rules in the system prompt plus the draw alone in the user turn is the leanest grounded prose form",
+      "topK": 8,
+      "systemPrompt": "Tarot analyst. Rider-Waite only. Per card: Waite meaning, element and Golden Dawn attribution. Then suit, rank and element correlations across the three. Max 90 words. If unsure of an attribution, omit it.",
+      "prompt": "Situation Eight of Cups / Action The Hermit / Outcome Six of Cups",
+      "latencyMs": 2683,
+      "reply": "Here are the analyzed attributions for each card, along with their correlations:\n\n**Eight of Cups (Eight)**\nWaite Meaning: Departure, leaving a situation behind, emotional pain.\nElement: Water (emotions)\nGolden Dawn Attribution: Mercury, 8th Sphere of the Microcosm, Kabbalistic sphere of the Moon.\n\n**The Hermit (Action)**\nWaite Meaning: Withdrawal, introspection, seeking knowledge.\nElement: Earth (physical)\nGolden Dawn Attribution: Kether, the highest of the Sephiroth, the divine spark.\n\n**Six of Cups (Outcome)**\nWaite Meaning: Memories, nostalgia, joy in childhood.\nElement: Water (emotions)\nGolden Dawn Attribution: Netzach, the sphere of the Moon.\n\n**Correlations:**\n- Both Eight of Cups and Six of Cups share the element of Water, indicating emotional undertones in both cards.\n- While the Eight of Cups is associated with departure and loss, the Six of Cups represents nostalgia and joy. The Hermit, as an action card, suggests a period of introspection and self-reflection may be necessary to process these emotions.\n- The combination of the Eight of Cups and The Hermit suggests a journey of self-discovery and emotional release, leading to a more positive outcome, represented by the Six of Cups, where past joys and memories are revisited.\n",
+      "chars": 1255,
+      "tokens": 358,
+      "decodeRate": 15572.56673075648,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "v15",
+      "hypothesis": "the best prose variant at topK 1 shows whether retrieval breadth changes grounding",
+      "topK": 1,
+      "systemPrompt": "",
+      "prompt": "Tarot, Rider-Waite, 3-card Situation/Action/Outcome = Eight of Cups, The Hermit, Six of Cups. <=110 words. Per card: Waite meaning + element/planet or sign. Then: repeated suit, rank movement, how the Major mediates, narrative arc.",
+      "latencyMs": 3394,
+      "reply": "Here's the interpretation of the 3-card spread:\n\n**Card 1: Eight of Cups (Situation)**\nWaite meaning: Leaving or departing from something, often reluctantly. Element: Water (emotions, subconscious). Sign: Scorpio (intensity, passion). The Eight of Cups suggests that you're in a situation where you're feeling the weight of emotional attachment or responsibility, and it's time to let go and move on.\n\n**Card 2: The Hermit (Action)**\nWaite meaning: Withdrawal, solitude, introspection. Element: Earth (stability, structure). Sign: None (neutral, adaptable). The Hermit indicates that you need to withdraw from the situation and focus on your own inner guidance, seeking solitude and introspection to gain clarity and perspective.\n\n**Card 3: Six of Cups (Outcome)**\nWaite meaning: Memories, nostalgia, happy times. Element: Air (thoughts, communication). Sign: None (neutral, adaptable). The Six of Cups suggests that the outcome of your actions will be a return to happy memories and a renewed sense of joy, as you reflect on past experiences and relationships that brought you happiness.\n\n**Repeated Suit: Cups (Emotions)**\nThe repeated suit of Cups indicates that the emotional realm is a key area of focus for you right now, and you need to pay attention to your emotional responses and needs.\n\n**Rank Movement:**\nThe Eight of Cups (8) is a higher rank than the Six of Cups (6), suggesting that you're moving from a more intense emotional experience to a more lighthearted one.\n\n**Major Arcana Mediation:**\nThe Eight of Cups and the Six of Cups are both part of the Minor Arcana, but they're also connected to the Major Arcana through their themes of emotional transformation and renewal. The Hermit, as a Major Arcana card, represents the need for introspection and self-awareness, which is a key part of this spread.\n\n**Narrative Arc:**\nThe narrative arc of this spread is one of emotional release and renewal. You're leaving behind a situation that's no longer serving you (Eight of Cups), and you're withdrawing to focus on your own inner guidance (The Hermit). As you do so, you'll return to happy memories and a renewed sense of joy (Six of Cups), with a greater sense of emotional balance and perspective.\n",
+      "chars": 2216,
+      "tokens": 564,
+      "decodeRate": 15658.479805352797,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    }
+  ]
+}

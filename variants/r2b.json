@@ -1,0 +1,116 @@
+[
+  {
+    "id": "y01",
+    "hypothesis": "an explicit completeness guard stops the silent third-card drop that made x08 short",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 25 words. cards must contain exactly one entry for every position, all three always present.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"}],\"read\":\"A truce held by force meets a structure that cannot stand.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "y02",
+    "hypothesis": "a Wands example (no suit or rank overlap) stops the positional vocabulary bleed that gave Eight of Cups the example key's truce",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 25 words. cards must contain exactly one entry for every position, all three always present.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Three of Wands A=Eight of Wands O=Ten of Wands"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Three of Wands\",\"key\":\"waiting for the ships\"},{\"pos\":\"A\",\"name\":\"Eight of Wands\",\"key\":\"many messages at once\"},{\"pos\":\"O\",\"name\":\"Ten of Wands\",\"key\":\"a load carried to the end\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Wands three to ten: a spark becomes a burden\"}],\"read\":\"A wait, a rush of news, and a load taken up.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "y03",
+    "hypothesis": "dropping the generated key field entirely removes the corruptible field and leaves only the synthesis work",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. read <= 30 words. cards must contain exactly one entry for every position, all three always present. kind is one of suit, rank, element, major, arc.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Three of Wands A=Eight of Wands O=Ten of Wands"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Three of Wands\"},{\"pos\":\"A\",\"name\":\"Eight of Wands\"},{\"pos\":\"O\",\"name\":\"Ten of Wands\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Wands throughout: one fire from start to finish\"}],\"read\":\"A wait, a rush of news, and a load taken up.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "y04",
+    "hypothesis": "requiring each link to name the cards it joins raises correlation specificity",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. Each detail must name the two cards it relates. read <= 30 words. cards must contain exactly one entry for every position, all three always present. kind is one of suit, rank, element, major, arc.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Three of Wands A=Eight of Wands O=Ten of Wands"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Three of Wands\"},{\"pos\":\"A\",\"name\":\"Eight of Wands\"},{\"pos\":\"O\",\"name\":\"Ten of Wands\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Wands throughout: one fire from start to finish\"},{\"kind\":\"rank\",\"detail\":\"Three to Eight to Ten climbs from a spark to a load\"}],\"read\":\"A wait, a rush of news, and a load taken up.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "y05",
+    "hypothesis": "the round-2a structured winner tightened: completeness plus a minimum of three links",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 40 words. cards must contain exactly one entry for every position, all three always present. Give at least 3 links. kind is one of suit, rank, element, major, arc.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"}],\"read\":\"A truce held by force meets a structure that cannot stand.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "y06",
+    "hypothesis": "same request as y05: run-to-run stability of the current best structured shape",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 40 words. cards must contain exactly one entry for every position, all three always present. Give at least 3 links. kind is one of suit, rank, element, major, arc.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"}],\"read\":\"A truce held by force meets a structure that cannot stand.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  }
+]

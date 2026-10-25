@@ -1,0 +1,62 @@
+{
+  "label": "role-robot",
+  "status": 200,
+  "ms": 872,
+  "text": "How are you doing today?\n",
+  "stats": {
+    "created_at": 1792927208.944959,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.005843618186190724,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0007243156433105469,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 11,
+    "prefill_rate": 15186.74917709019,
+    "decode_tokens": 7,
+    "decode_rate": 18954.246610716593,
+    "total_tokens": 18,
+    "total_time": 0.0014367103576660156,
+    "device_compute_time": 0.0010153413750231266,
+    "roundtrip_time": 13
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:20:08 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "ec07cf6a-6ece-4275-b9c7-59c6be4b7b4e",
+    "messages": [
+      {
+        "id": "d13ecf6d-c172-4e33-8173-ee010facdaef",
+        "role": "user",
+        "content": "hi"
+      },
+      {
+        "id": "9d20e404-12d8-43e8-afa2-854541370601",
+        "role": "robot",
+        "content": "hello"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

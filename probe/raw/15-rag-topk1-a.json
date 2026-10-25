@@ -1,0 +1,57 @@
+{
+  "label": "rag-topk1-a",
+  "status": 200,
+  "ms": 1115,
+  "text": "I don't have access to that information.\n",
+  "stats": {
+    "created_at": 1792927047.5894203,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.010804691992234439,
+    "logprobs": null,
+    "topk": 1,
+    "ttft": 0.0021326541900634766,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 48,
+    "prefill_rate": 22507.16512017887,
+    "decode_tokens": 10,
+    "decode_rate": 17955.068493150684,
+    "total_tokens": 58,
+    "total_time": 0.0030243396759033203,
+    "device_compute_time": 0.0025867748772725463,
+    "roundtrip_time": 20
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:27 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "7cc09966-9df3-4da1-a251-263161a44272",
+    "messages": [
+      {
+        "id": "b68d28d1-5a42-45de-b791-8e16eae50ffa",
+        "role": "user",
+        "content": "What is the exact default value of the topK setting used by the chatjimmy.ai chat API, and what does it do? If you do not know, say so briefly."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 1
+    },
+    "attachment": null
+  }
+}

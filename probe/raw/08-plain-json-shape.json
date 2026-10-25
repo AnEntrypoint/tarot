@@ -1,0 +1,57 @@
+{
+  "label": "plain-json-shape",
+  "status": 200,
+  "ms": 985,
+  "text": "{\"a\":\"red\",\"b\":\"blue\"}\n",
+  "stats": {
+    "created_at": 1792927025.2619305,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.0074324270244687796,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0019268989562988281,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 45,
+    "prefill_rate": 23353.58574610245,
+    "decode_tokens": 10,
+    "decode_rate": 17878.5336743393,
+    "total_tokens": 55,
+    "total_time": 0.0026695728302001953,
+    "device_compute_time": 0.0023880291264504194,
+    "roundtrip_time": 15
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:05 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "50a3821b-821f-4f40-acb1-1117d60a5eda",
+    "messages": [
+      {
+        "id": "d64da46f-2c77-4813-afba-c41f43dfef94",
+        "role": "user",
+        "content": "Reply with exactly one JSON object with keys a and b and nothing else. Example: {\"a\":\"red\",\"b\":\"blue\"}. Do not use markdown or code fences."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

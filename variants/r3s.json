@@ -1,0 +1,38 @@
+[
+  {
+    "id": "z01",
+    "hypothesis": "facts injected in the system prompt with links as card pairs stops the fabricated suit correlations seen in y06",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. detail <= 15 words. read <= 30 words.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "z02",
+    "hypothesis": "requiring exactly three links, one per kind, raises correlation count without inviting fabrication",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. Give exactly 3 links, each a different kind. detail <= 15 words. read <= 30 words.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "z03",
+    "hypothesis": "facts in the user turn beside the draw work as well as facts in the system prompt",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. detail <= 15 words. read <= 30 words.",
+    "prompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nDraw: S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "z04",
+    "hypothesis": "an explicit ban on naming anything not given is what actually suppresses fabrication",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. NEVER name a suit, card, planet, sign or number that is not in the facts above. detail <= 15 words. read <= 30 words.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "z05",
+    "hypothesis": "with the facts given, terse prose works as well as JSON",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nUse only the facts given above. Do not name any other suit, card, planet or sign.",
+    "prompt": "Draw: S=Eight of Cups A=The Hermit O=Six of Cups\nExplain in <=80 words. Name the suit relation, the rank relation and the element relation explicitly."
+  },
+  {
+    "id": "z06",
+    "hypothesis": "same request as z01: determinism of the facts-injected shape",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. detail <= 15 words. read <= 30 words.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  }
+]

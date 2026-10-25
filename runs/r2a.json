@@ -1,0 +1,251 @@
+{
+  "ranAt": "2026-10-25T11:26:33.504Z",
+  "notices": [],
+  "results": [
+    {
+      "id": "x01",
+      "hypothesis": "a filled example plus a null-guard removes the fabricated attributions that v08 and v10 produced",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\",\"attr\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. attr = Golden Dawn attribution or null. Omit any link you cannot support.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"the Tower sits between a truce and a beginning\"}],\"read\":\"A truce held by force meets a structure that cannot stand, leaving one seed.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 1223,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"a truce is lost, or the heart is torn\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"key\":\"one who holds the light of the ages\"},{\"pos\":\"O\",\"name\":\"Six of Cups\",\"key\":\"joy and love are received from the outside\"}],\"links\":[{\"kind\":\"minor\",\"detail\":\"Six of Cups is above Eight of Cups, the latter is lost, the former is found, and The Hermit is between them\"}],\"read\":\"one who has lost a truce holds the light of the ages, finding joy and love in the outside world.\"}\n",
+      "chars": 505,
+      "tokens": 342,
+      "decodeRate": 15776.53304674906,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "key": "a truce is lost, or the heart is torn"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "key": "one who holds the light of the ages"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups",
+            "key": "joy and love are received from the outside"
+          }
+        ],
+        "links": [
+          {
+            "kind": "minor",
+            "detail": "Six of Cups is above Eight of Cups, the latter is lost, the former is found, and The Hermit is between them"
+          }
+        ],
+        "read": "one who has lost a truce holds the light of the ages, finding joy and love in the outside world."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "x02",
+      "hypothesis": "dropping the attribution field entirely is the leanest useful shape, but an empty template may still be copied verbatim as v13 was",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key = core meaning, <=8 words. read <= 40 words.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 2989,
+      "reply": "It seems like you want to create a deck of tarot cards with specific meanings and details. Here's a possible JSON structure to represent the cards, links, and read information:\n\n```\n{\n  \"cards\": [\n    {\n      \"pos\": 1,\n      \"name\": \"Eight of Cups\",\n      \"key\": \"letting go\"\n    },\n    {\n      \"pos\": 2,\n      \"name\": \"The Hermit\",\n      \"key\": \"introspection\"\n    },\n    {\n      \"pos\": 3,\n      \"name\": \"Six of Cups\",\n      \"key\": \"nostalgia\"\n    }\n  ],\n  \"links\": [\n    {\n      \"kind\": \"detail\",\n      \"description\": \"The Eight of Cups represents the need to let go of something that no longer serves you. It can indicate a desire to leave a situation or relationship behind.\"\n    },\n    {\n      \"kind\": \"detail\",\n      \"description\": \"The Hermit is the card of introspection and self-reflection. It suggests that you need to withdraw from the world and focus on your own thoughts and feelings.\"\n    },\n    {\n      \"kind\": \"detail\",\n      \"description\": \"The Six of Cups is a nostalgic card that represents memories and past experiences. It can indicate a need to revisit old memories or to learn from past experiences.\"\n    }\n  ],\n  \"read\": \"To read these cards, consider the theme of change and transformation. The Eight of Cups suggests that you need to let go of something that no longer serves you, while the Hermit indicates the need for introspection and self-reflection. The Six of Cups suggests a need to revisit old memories or learn from past experiences.\"\n}\n```\n\nPlease note that this is just a possible structure and you can adjust it according to your needs.\n",
+      "chars": 1576,
+      "tokens": 442,
+      "decodeRate": 15601.202371006882,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "x03",
+      "hypothesis": "same request as x02: measures run-to-run stability of the shape",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key = core meaning, <=8 words. read <= 40 words.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 3451,
+      "reply": "**Eight of Cups (S) - The Hermit (A) Relationship Analysis**\n\nThe Eight of Cups is a card often associated with emotional withdrawal or retreat, while The Hermit suggests introspection, wisdom, and solitude. This pair may indicate a tendency to pull away from people or situations due to emotional fatigue. The individual with this relationship may be more inclined to focus on internal reflection and self-discovery, valuing the quiet moments of contemplation. This pairing can also suggest a need for self-care and setting boundaries, as the individual may be trying to find balance between their emotional needs and the demands of others.\n",
+      "chars": 642,
+      "tokens": 193,
+      "decodeRate": 15778.500060190201,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "x04",
+      "hypothesis": "enumerated link kinds force correlation diversity that free-form links miss",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\":\"suit|rank|element|major|arc\",\"detail\"}],\"read\"}. key <=8 words. read <= 40 words.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"the Tower sits between a truce and a beginning\"}],\"read\":\"A truce held by force meets a structure that cannot stand, leaving one seed.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 3234,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"a truce that has ended in sorrow\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"key\":\"a wise soul in the darkness\"},{\"pos\":\"O\",\"name\":\"Six of Cups\",\"key\":\"a collection of happy memories\"}],\"links\":[{\"kind\":\"major\",\"detail\":\"the Hermit watches over a truce that has come to an end\"},{\"kind\":\"suit\",\"detail\":\"Cups to Cups: emotions become memories\"}],\"read\":\"A truce that has ended in sorrow, is watched over by a wise soul, who is mindful of happy memories.\"}\n",
+      "chars": 497,
+      "tokens": 341,
+      "decodeRate": 15647.672392850945,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "key": "a truce that has ended in sorrow"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "key": "a wise soul in the darkness"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups",
+            "key": "a collection of happy memories"
+          }
+        ],
+        "links": [
+          {
+            "kind": "major",
+            "detail": "the Hermit watches over a truce that has come to an end"
+          },
+          {
+            "kind": "suit",
+            "detail": "Cups to Cups: emotions become memories"
+          }
+        ],
+        "read": "A truce that has ended in sorrow, is watched over by a wise soul, who is mindful of happy memories."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "x05",
+      "hypothesis": "an explicit line structure beats a word count for terse prose",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "3-card RWS, Situation/Action/Outcome: Eight of Cups, The Hermit, Six of Cups. Output exactly 3 lines 'card - meaning', then 3 lines 'link: ...' naming the suit, the rank movement and the element relation. <=90 words.",
+      "latencyMs": 3544,
+      "reply": "**Eight of Cups - Meaning**\nThe Eight of Cups suggests a sense of abandonment or leaving something behind. There is a feeling of melancholy and a need to move on from something that is no longer serving one's needs or desires.\n\n**The Hermit - Meaning**\nThe Hermit represents introspection, solitude, and wisdom. It suggests a need for self-reflection and contemplation, often indicating a period of quiet and solitude before making a new move.\n\n**Six of Cups - Meaning**\nThe Six of Cups signifies nostalgia, childhood memories, and old connections. It often indicates a reconnection with something from the past, whether people or places, and a desire for a simpler, more innocent time.\n",
+      "chars": 687,
+      "tokens": 210,
+      "decodeRate": 15758.464558804075,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "x06",
+      "hypothesis": "the same line structure with a tighter bound",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "3-card RWS S/A/O: Eight of Cups, The Hermit, Six of Cups. Exactly 3 lines 'card - meaning', then 3 'link: ...' lines (suit, rank movement, element). <=60 words.",
+      "latencyMs": 3187,
+      "reply": "**Eight of Cups**\n Card meaning: Melancholy and nostalgia for a past time or place that no longer exists.\n\n Link: Cups, Eight, Water\n Link: Cups, Cups, Water\n Link: Cups, Cups, Air ( reversed )\n",
+      "chars": 194,
+      "tokens": 111,
+      "decodeRate": 15893.417341555836,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "x07",
+      "hypothesis": "repeating the round-1 prose winner measures prose determinism",
+      "topK": 8,
+      "systemPrompt": "",
+      "prompt": "3-card RWS: 8 of Cups (S), The Hermit (A), 6 of Cups (O). Waite meaning + element/attribution per card, then suit/rank links. <=70 words.",
+      "latencyMs": 3138,
+      "reply": "**8 of Cups (S) - Waite meaning: Emotional retreat, letting go. Element: Water. Attribution: Moon.**\nThe Hermit (A) - Waite meaning: Solitude, introspection, wisdom. Element: Earth. Attribution: Saturn/Cronus.\n**6 of Cups (O)** - Waite meaning: Joy, memory, childhood. Element: Air. Attribution: Jupiter.\n",
+      "chars": 305,
+      "tokens": 139,
+      "decodeRate": 15822.586607984911,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "x08",
+      "hypothesis": "the filled-example JSON shape with no attribution field is the leanest structured form",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\":\"suit|rank|element|major|arc\",\"detail\"}],\"read\"}. key <=8 words. read <= 25 words.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"the Tower sits between a truce and a beginning\"}],\"read\":\"A truce held by force meets a structure that cannot stand, leaving one seed.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 3507,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"a journey ends, leaving something to grieve\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"key\":\"wisdom sought, but still afar\"}],\"links\":[{\"kind\":\"element\",\"detail\":\"water meets wisdom, but still far away from matter\"}],\"read\":\"A journey ends, leaving sorrow, while the seeker stays far away.\"}\n",
+      "chars": 334,
+      "tokens": 296,
+      "decodeRate": 15868.195108769085,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "key": "a journey ends, leaving something to grieve"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "key": "wisdom sought, but still afar"
+          }
+        ],
+        "links": [
+          {
+            "kind": "element",
+            "detail": "water meets wisdom, but still far away from matter"
+          }
+        ],
+        "read": "A journey ends, leaving sorrow, while the seeker stays far away."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    }
+  ]
+}

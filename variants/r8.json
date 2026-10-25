@@ -1,0 +1,26 @@
+[
+  {
+    "id": "q11",
+    "hypothesis": "baseline fact line (repeat 1)",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards."
+  },
+  {
+    "id": "q12",
+    "hypothesis": "baseline fact line (repeat 2)",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards."
+  },
+  {
+    "id": "q21",
+    "hypothesis": "richer fact line with GD titles, sephirah and path (repeat 1)",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups rank 8 | Water | GD: The Lord of Abandoned Success, Saturn in Pisces, Sephirah Hod | Waite: the decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo (Earth) | GD: The Magus of the Voice of Power, the Prophet of the Eternal, path Chesed to Tiphareth, letter Yod | Waite: prudence, circumspection\nO Six of Cups | Cups rank 6 | Water | GD: The Lord of Pleasure, Sun in Scorpio, Sephirah Tiphareth | Waite: the past and of memories, looking back, happiness coming rather from the past, things that have vanished",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards."
+  },
+  {
+    "id": "q22",
+    "hypothesis": "richer fact line with GD titles, sephirah and path (repeat 2)",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups rank 8 | Water | GD: The Lord of Abandoned Success, Saturn in Pisces, Sephirah Hod | Waite: the decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo (Earth) | GD: The Magus of the Voice of Power, the Prophet of the Eternal, path Chesed to Tiphareth, letter Yod | Waite: prudence, circumspection\nO Six of Cups | Cups rank 6 | Water | GD: The Lord of Pleasure, Sun in Scorpio, Sephirah Tiphareth | Waite: the past and of memories, looking back, happiness coming rather from the past, things that have vanished",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards."
+  }
+]

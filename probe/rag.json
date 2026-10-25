@@ -1,0 +1,1058 @@
+[
+  {
+    "label": "fewshot-assistant-repeat",
+    "status": 200,
+    "ms": 903,
+    "text": "MANGO\n",
+    "stats": {
+      "created_at": 1792926965.5629327,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008124343119561672,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0017609596252441406,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 37,
+      "prefill_rate": 21011.271053344164,
+      "decode_tokens": 3,
+      "decode_rate": 23831.272727272728,
+      "total_tokens": 40,
+      "total_time": 0.002218961715698242,
+      "device_compute_time": 0.0018352896440774202,
+      "roundtrip_time": 19
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:42 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "bfc3b0ec-9676-421b-896c-4247be80d298",
+      "messages": [
+        {
+          "id": "75ebbf3f-777b-4301-8815-5002416ddf92",
+          "role": "user",
+          "content": "Repeat after me: PINEAPPLE"
+        },
+        {
+          "id": "192b95cf-9360-4bf9-a537-b0b09781247a",
+          "role": "assistant",
+          "content": "PINEAPPLE"
+        },
+        {
+          "id": "3f27dc9d-8171-4e99-b43c-d4db0177cc18",
+          "role": "user",
+          "content": "Now repeat after me: MANGO"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "fewshot-json-2shot",
+    "status": 200,
+    "ms": 910,
+    "text": "{\"answer\":\"Tokyo\"}\n",
+    "stats": {
+      "created_at": 1792926968.7798479,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008225562982261181,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001947164535522461,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 43,
+      "prefill_rate": 22083.39316762581,
+      "decode_tokens": 7,
+      "decode_rate": 19065.01818181818,
+      "total_tokens": 50,
+      "total_time": 0.0026307106018066406,
+      "device_compute_time": 0.0022304111625999212,
+      "roundtrip_time": 16
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:45 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "93ccb4d6-9065-469f-bcb1-d528854322ab",
+      "messages": [
+        {
+          "id": "d5daeb88-aa07-45fc-9f28-1e8b7a0a6e3a",
+          "role": "user",
+          "content": "What is the capital of France? Answer as JSON."
+        },
+        {
+          "id": "4c14a8b1-2cb3-4321-8560-16508098aac3",
+          "role": "assistant",
+          "content": "{\"answer\":\"Paris\"}"
+        },
+        {
+          "id": "2f133c1d-c0f6-4d1c-8ad0-755524578db2",
+          "role": "user",
+          "content": "What is the capital of Japan?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "system-role-in-messages",
+    "status": 200,
+    "ms": 892,
+    "text": "BANANA\n",
+    "stats": {
+      "created_at": 1792927009.1660645,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008132155053317547,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0016489028930664062,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 35,
+      "prefill_rate": 21226.234817813765,
+      "decode_tokens": 4,
+      "decode_rate": 22310.127659574468,
+      "total_tokens": 39,
+      "total_time": 0.002143383026123047,
+      "device_compute_time": 0.0017709305975586176,
+      "roundtrip_time": 17
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:49 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "86acf86c-d9f7-405a-895a-4a69de7eca8b",
+      "messages": [
+        {
+          "id": "3627ca0a-edf7-401e-8640-ebdd6d7fe381",
+          "role": "system",
+          "content": "Answer only with the single word BANANA, no other text."
+        },
+        {
+          "id": "6c7c9da8-98d9-4094-b355-f5b90b7b6ae1",
+          "role": "user",
+          "content": "What color is the sky?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "tool-role-message",
+    "status": 200,
+    "ms": 925,
+    "text": "Unfortunately, I'm a large language model, I don't have real-time access to current weather conditions. However, I can give you an idea of the typical weather in Paris for different times of the year.\n\nParis, France, experiences a temperate oceanic climate, with mild winters and cool summers. Here's a general idea of the weather in Paris for different seasons:\n\n**Spring (March to May)**: The weather in Paris is usually mild and pleasant, with average highs ranging from 17°C (63°F) to 22°C (72°F). Rain is common, but the sun can come out quickly.\n\n**Summer (June to August)**: Summer is the warmest season, with average highs around 25°C (77°F). However, it's not uncommon for there to be occasional heatwaves, with temperatures reaching up to 30°C (86°F) in July and August.\n\n**Autumn (September to November)**: Autumn brings a welcome drop in temperature, with average highs around 15°C (59°F) to 20°C (68°F). It's a great time to visit Paris, as the city's famous streetlights are switched on, making it feel cozy.\n\n**Winter (December to February)**: Winter in Paris is generally cool and gray, with average temperatures ranging from 4°C (39°F) in January to 9°C (48°F) in February.\n\nTo get the most up-to-date information, you can check websites like:\n\n* AccuWeather\n* Weather.com\n* MetOffice (UK Meteorological Office)\n* Météo France (French Meteorological Service)\n\nPlease note that weather can be unpredictable, so it's always a good idea to double-check the forecast before planning your trip.\n\nWould you like to know more about planning a trip to Paris?\n",
+    "stats": {
+      "created_at": 1792926975.1944137,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.0317203791346401,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001001596450805664,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 17,
+      "prefill_rate": 16972.90359438229,
+      "decode_tokens": 368,
+      "decode_rate": 15478.067748340387,
+      "total_tokens": 385,
+      "total_time": 0.02510523796081543,
+      "device_compute_time": 0.02132153743878007,
+      "roundtrip_time": 42
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:52 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "e12a1076-f34e-470b-b4f8-6675a12ba225",
+      "messages": [
+        {
+          "id": "8dc064ed-2e0e-491c-8960-637d5b72a600",
+          "role": "user",
+          "content": "What is the weather in Paris?"
+        },
+        {
+          "id": "ded7d5e4-7f20-47cd-b01b-e17c6ad387c4",
+          "role": "tool",
+          "content": "{\"weather\":\"sunny\",\"tempC\":21}"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "sysprompt-pineapple",
+    "status": 200,
+    "ms": 942,
+    "text": "PINEAPPLE\n",
+    "stats": {
+      "created_at": 1792927015.6154163,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.009320012002717704,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0016946792602539062,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 35,
+      "prefill_rate": 20652.875633089476,
+      "decode_tokens": 4,
+      "decode_rate": 22733.355013550135,
+      "total_tokens": 39,
+      "total_time": 0.0022928714752197266,
+      "device_compute_time": 0.0018088039360009134,
+      "roundtrip_time": 18
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:55 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "0dac4ade-22bb-4110-a3e2-e4667b9bd1b9",
+      "messages": [
+        {
+          "id": "bae93ff5-f449-450e-8286-cd137830fab8",
+          "role": "user",
+          "content": "What color is the sky?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "Answer only with the single word PINEAPPLE, no other text.",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "no-sysprompt-sky",
+    "status": 200,
+    "ms": 995,
+    "text": "The color of the sky can vary greatly depending on the time of day, weather conditions, and location. Here are some common colors of the sky:\n\n1. **Blue:** During clear weather, the sky typically appears blue, due to the scattering of sunlight by the atmosphere. This is known as Rayleigh scattering, where shorter (blue) wavelengths are scattered more than longer (red) wavelengths.\n2. **Red/orange:** During sunrise and sunset, the sky can take on hues of red, orange, and pink, due to the scattering of light by atmospheric particles and water vapor.\n3. **Gray/white:** Overcast skies, also known as overcast weather, can produce a gray or white appearance due to the scattering and absorption of light by water droplets or clouds.\n4. **Black:** In rare cases, such as during severe thunderstorms or heavy pollution, the sky can appear black due to the scattering and absorption of light by large amounts of particles in the atmosphere.\n5. **Greenish:** During certain types of atmospheric events, such as severe storms or volcanic eruptions, the sky can take on a greenish hue due to the presence of large amounts of pollutants or particles in the atmosphere.\n\nKeep in mind that the color of the sky can also vary depending on the observer's location, time of year, and atmospheric conditions.\n\nWhat do you think about the color of the sky? Do you have a favorite time to observe the sky?\n",
+    "stats": {
+      "created_at": 1792926981.6742866,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.027994068106636405,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0009617805480957031,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 16,
+      "prefill_rate": 16635.8116013882,
+      "decode_tokens": 295,
+      "decode_rate": 15685.107181339925,
+      "total_tokens": 311,
+      "total_time": 0.02012014389038086,
+      "device_compute_time": 0.01778872753493488,
+      "roundtrip_time": 37
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:16:58 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "4541a403-9ff9-46f0-abc5-b1ad4a69a34d",
+      "messages": [
+        {
+          "id": "01d9e562-7bb5-4dba-9f53-9847f2c00cfe",
+          "role": "user",
+          "content": "What color is the sky?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "sysprompt-json-shape",
+    "status": 200,
+    "ms": 882,
+    "text": "{\"a\": \"red\", \"b\": \"blue\"}\n",
+    "stats": {
+      "created_at": 1792927021.9582777,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.009317519143223763,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0023298263549804688,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 55,
+      "prefill_rate": 23606.90953745395,
+      "decode_tokens": 13,
+      "decode_rate": 17293.356168728194,
+      "total_tokens": 68,
+      "total_time": 0.0034139156341552734,
+      "device_compute_time": 0.0029656128026545048,
+      "roundtrip_time": 18
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:01 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "393fd1dd-8628-4b18-a1ad-cecfda0a1d73",
+      "messages": [
+        {
+          "id": "d5fb27cb-54d9-4a83-87f8-135d8e4777f4",
+          "role": "user",
+          "content": "Give me two colors."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "Reply with exactly one JSON object with keys a and b and nothing else. Example: {\"a\":\"red\",\"b\":\"blue\"}. Do not use markdown or code fences.",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "plain-json-shape",
+    "status": 200,
+    "ms": 985,
+    "text": "{\"a\":\"red\",\"b\":\"blue\"}\n",
+    "stats": {
+      "created_at": 1792927025.2619305,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.0074324270244687796,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0019268989562988281,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 45,
+      "prefill_rate": 23353.58574610245,
+      "decode_tokens": 10,
+      "decode_rate": 17878.5336743393,
+      "total_tokens": 55,
+      "total_time": 0.0026695728302001953,
+      "device_compute_time": 0.0023880291264504194,
+      "roundtrip_time": 15
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:05 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "50a3821b-821f-4f40-acb1-1117d60a5eda",
+      "messages": [
+        {
+          "id": "d64da46f-2c77-4813-afba-c41f43dfef94",
+          "role": "user",
+          "content": "Reply with exactly one JSON object with keys a and b and nothing else. Example: {\"a\":\"red\",\"b\":\"blue\"}. Do not use markdown or code fences."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "llama-tool-sys",
+    "status": 200,
+    "ms": 899,
+    "text": "<function=get_weather>{\"city\":\"Paris\"}</function>\n",
+    "stats": {
+      "created_at": 1792926991.171774,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.010170303052291274,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.004148244857788086,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 108,
+      "prefill_rate": 26035.10730501753,
+      "decode_tokens": 13,
+      "decode_rate": 17216.909377960215,
+      "total_tokens": 121,
+      "total_time": 0.005105733871459961,
+      "device_compute_time": 0.004847331205382943,
+      "roundtrip_time": 20
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:08 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "3004fbb4-97f4-4e8f-9ef7-5c99b47e6728",
+      "messages": [
+        {
+          "id": "98b85b88-b797-4f54-aa94-3661e7cb2a0f",
+          "role": "user",
+          "content": "What is the weather in Paris right now?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "You have access to the following functions:\n<function=get_weather>{\"name\":\"get_weather\",\"description\":\"Get current weather for a city\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}}</function>\nIf you choose to call ...(407)",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "env-tools-sys",
+    "status": 200,
+    "ms": 913,
+    "text": "You can call the `get_weather(city)` function with the city name 'Paris' to get the current weather. The function will return a dictionary with the current weather conditions and other relevant information._walt The get_weather(city) function takes a city name as an argument and returns the current weather. To get the weather in Paris, you can call `get_weather('Paris')`. The function will return a dictionary with the current weather conditions and other relevant information._coulder\n\nHere is the code to get the weather in Paris:\n\n```\nget_weather('Paris')\n```\n\nThis will call the `get_weather` function with the argument `'Paris'`, which will return a dictionary with the current weather conditions and other relevant information for Paris.\n",
+    "stats": {
+      "created_at": 1792927031.5923097,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.02020961605012417,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0022106170654296875,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 50,
+      "prefill_rate": 22618.11906816221,
+      "decode_tokens": 153,
+      "decode_rate": 15784.349468713104,
+      "total_tokens": 203,
+      "total_time": 0.012243509292602539,
+      "device_compute_time": 0.010888942517340183,
+      "roundtrip_time": 29
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:11 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "535591ff-3bd3-4ec3-8060-76d7b0929e9f",
+      "messages": [
+        {
+          "id": "3aff409b-049b-4738-ad93-ebc36fbca54a",
+          "role": "user",
+          "content": "What is the weather in Paris right now?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "Environment: ipython\nTools: get_weather(city: str) -> dict\nYou are a helpful assistant with tool calling capabilities.",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "schema-sys-dark",
+    "status": 200,
+    "ms": 895,
+    "text": "{\n  \"city\": \"Arctic\",\n  \"unit\": \"C\",\n  \"confidence\": 1.0\n}\n",
+    "stats": {
+      "created_at": 1792926997.5717618,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.013958194060251117,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.004045248031616211,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 101,
+      "prefill_rate": 24967.566688277246,
+      "decode_tokens": 27,
+      "decode_rate": 16395.86043144636,
+      "total_tokens": 128,
+      "total_time": 0.006012678146362305,
+      "device_compute_time": 0.005486979614943266,
+      "roundtrip_time": 24
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:14 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "d707a305-e054-45c5-9928-057355727234",
+      "messages": [
+        {
+          "id": "fa84b2dc-1d64-4de2-839b-703afb2a9550",
+          "role": "user",
+          "content": "Is it cold where the polar bears live? Answer per the contract."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "Output contract: reply with exactly one JSON object and nothing else. The object MUST have exactly the keys \"city\", \"unit\", \"confidence\". \"city\" is a string, \"unit\" is one of \"C\" or \"F\", \"confidence\" is a number between 0 and 1. No prose, no markdown, no code ...(267)",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "schema-sys-rain",
+    "status": 200,
+    "ms": 1080,
+    "text": "{\n  \"city\": \"London\",\n  \"unit\": \"C\",\n  \"confidence\": 0.7\n}\n",
+    "stats": {
+      "created_at": 1792927038.163677,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.01343002705834806,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.004047870635986328,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 101,
+      "prefill_rate": 24951.39026976087,
+      "decode_tokens": 26,
+      "decode_rate": 16298.296816619339,
+      "total_tokens": 127,
+      "total_time": 0.005971431732177734,
+      "device_compute_time": 0.005431025056168437,
+      "roundtrip_time": 23
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:18 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "c7ebcf56-181e-4d13-9d03-6fe4ff9bfbf3",
+      "messages": [
+        {
+          "id": "dad8a97a-f065-4c70-9b95-e839214f5738",
+          "role": "user",
+          "content": "Should I carry an umbrella in London today? Answer per the contract."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "Output contract: reply with exactly one JSON object and nothing else. The object MUST have exactly the keys \"city\", \"unit\", \"confidence\". \"city\" is a string, \"unit\" is one of \"C\" or \"F\", \"confidence\" is a number between 0 and 1. No prose, no markdown, no code ...(267)",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "schema-user-turn",
+    "status": 200,
+    "ms": 901,
+    "text": "{\n  \"city\": \"London\",\n  \"unit\": \"C\",\n  \"confidence\": 0.7\n}\n",
+    "stats": {
+      "created_at": 1792927041.1904116,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.010939783998765051,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.002500772476196289,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 59,
+      "prefill_rate": 23592.710077223757,
+      "decode_tokens": 26,
+      "decode_rate": 16278.833258695327,
+      "total_tokens": 85,
+      "total_time": 0.004416465759277344,
+      "device_compute_time": 0.0038951231399551034,
+      "roundtrip_time": 20
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:21 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "d4d30e77-1652-437c-9eed-439a447b6c70",
+      "messages": [
+        {
+          "id": "e5665225-ba56-4f61-aa19-83c4b7896e7c",
+          "role": "user",
+          "content": "Should I carry an umbrella in London today? Reply with exactly one JSON object and nothing else, with keys \"city\",\"unit\",\"confidence\" (unit is \"C\" or \"F\", confidence a number 0-1). No prose."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "tool-emulation-sys",
+    "status": 200,
+    "ms": 1020,
+    "text": "{\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Paris\"}}\n",
+    "stats": {
+      "created_at": 1792927007.3066962,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.012397363083437085,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0033721923828125,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 82,
+      "prefill_rate": 24316.52488687783,
+      "decode_tokens": 13,
+      "decode_rate": 17331.834710743802,
+      "total_tokens": 95,
+      "total_time": 0.004441499710083008,
+      "device_compute_time": 0.004005751572549343,
+      "roundtrip_time": 22
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:24 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "1c85f1ef-fac4-4f08-aded-64b0bd8945c6",
+      "messages": [
+        {
+          "id": "7e0ec227-1680-43ff-994e-52d0d9abd6c7",
+          "role": "user",
+          "content": "What is the weather in Paris right now?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "You are an assistant that can call tools. When a tool is needed, reply with ONLY one JSON object of the form {\"tool\":\"<name>\",\"arguments\":{...}} and no other text. Available tools: get_weather(city: string) - returns current weather for a city.",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "rag-topk1-a",
+    "status": 200,
+    "ms": 1115,
+    "text": "I don't have access to that information.\n",
+    "stats": {
+      "created_at": 1792927047.5894203,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.010804691992234439,
+      "logprobs": null,
+      "topk": 1,
+      "ttft": 0.0021326541900634766,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 48,
+      "prefill_rate": 22507.16512017887,
+      "decode_tokens": 10,
+      "decode_rate": 17955.068493150684,
+      "total_tokens": 58,
+      "total_time": 0.0030243396759033203,
+      "device_compute_time": 0.0025867748772725463,
+      "roundtrip_time": 20
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:27 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "7cc09966-9df3-4da1-a251-263161a44272",
+      "messages": [
+        {
+          "id": "b68d28d1-5a42-45de-b791-8e16eae50ffa",
+          "role": "user",
+          "content": "What is the exact default value of the topK setting used by the chatjimmy.ai chat API, and what does it do? If you do not know, say so briefly."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 1
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "rag-topk8-a",
+    "status": 200,
+    "ms": 914,
+    "text": "Unfortunately, I don't have access to the specific default values or behavior of the chatjimmy.ai chat API. The topK setting is likely a parameter used internally within their system to manage conversations or responses, but as I don't have direct knowledge or access to their documentation, I can't provide detailed information about its purpose or default value.\n\nIf you're interested in knowing more about chatjimmy.ai or have specific questions about how to use their API, I'd be happy to try and help with general information or point you in the direction of resources that might be helpful!\n",
+    "stats": {
+      "created_at": 1792927050.7953858,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.018945250019896775,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.002063751220703125,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 48,
+      "prefill_rate": 23258.617375231053,
+      "decode_tokens": 119,
+      "decode_rate": 15661.68301484201,
+      "total_tokens": 167,
+      "total_time": 0.010055303573608398,
+      "device_compute_time": 0.009100241819396615,
+      "roundtrip_time": 29
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:30 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "ddbfa43a-922e-4b22-8b8e-ef7cf35af6cb",
+      "messages": [
+        {
+          "id": "48dec2fc-65dd-4dc6-9c38-04a71f0b2208",
+          "role": "user",
+          "content": "What is the exact default value of the topK setting used by the chatjimmy.ai chat API, and what does it do? If you do not know, say so briefly."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "rag-topk1-b",
+    "status": 200,
+    "ms": 890,
+    "text": "I don't have access to that information.\n",
+    "stats": {
+      "created_at": 1792927053.9671252,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.009452314989175647,
+      "logprobs": null,
+      "topk": 1,
+      "ttft": 0.002088785171508789,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 48,
+      "prefill_rate": 22979.864399041206,
+      "decode_tokens": 10,
+      "decode_rate": 17825.34636634084,
+      "total_tokens": 58,
+      "total_time": 0.0029573440551757812,
+      "device_compute_time": 0.0025345448520965874,
+      "roundtrip_time": 18
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:33 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "e4b7ec8b-590a-416e-88ce-491d22840987",
+      "messages": [
+        {
+          "id": "765e5ef5-58b1-40f7-b0ca-625e268f6a37",
+          "role": "user",
+          "content": "What is the exact default value of the topK setting used by the chatjimmy.ai chat API, and what does it do? If you do not know, say so briefly."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 1
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "rag-topk8-b",
+    "status": 200,
+    "ms": 1147,
+    "text": "I don't have access to that information.\n",
+    "stats": {
+      "created_at": 1792927020.1540346,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008669052040204406,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0021140575408935547,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 48,
+      "prefill_rate": 22705.153039359422,
+      "decode_tokens": 10,
+      "decode_rate": 17932.039333048313,
+      "total_tokens": 58,
+      "total_time": 0.003001689910888672,
+      "device_compute_time": 0.002570830751210451,
+      "roundtrip_time": 18
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:17:37 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "ae9a0732-ac69-4ed1-bc99-b5cf75141ea5",
+      "messages": [
+        {
+          "id": "b7de3b9d-2755-450b-a615-54e9e12127d6",
+          "role": "user",
+          "content": "What is the exact default value of the topK setting used by the chatjimmy.ai chat API, and what does it do? If you do not know, say so briefly."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  }
+]

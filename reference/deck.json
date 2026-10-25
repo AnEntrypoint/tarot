@@ -1,0 +1,2050 @@
+{
+ "deck": "Rider-Waite-Smith",
+ "note": "All 78 Rider-Waite-Smith cards; every keyword is Waite's or Liber LXXVIII's own word, none invented. Waite's upright/reversed keywords are the 22 Majors from PKT Section 3 and the 56 Minors from PKT Section 4 (each entry a short phrase plus a reversed phrase). Section 4 records only one phrase for many cards, so where a field would hold fewer than two phrases, terse phrases from that card's own PKT page (pkt-cards) are appended; Section 4's additional meanings sometimes oppose the card's design meaning and both are then recorded. Two cards keep a one-phrase reversal because no source gives more: the Two of Cups (Waite prints no Reversed for it) and The Sun ('the same in a lesser sense'). Golden Dawn titles and astrological attributions are Liber LXXVIII's; Book 78's transcription drops 'Power' from The Magician (restored from Book T), prints 'Oppresion' for the Ten of Wands and 'Lighting' for the Knight of Wands (normalised), and gives court cards a zodiacal rulership span rather than a decan (Pages: a celestial quadrant, with Book 78's element-of-element formula in parentheses). element is the suit's element for Minors and is null for Majors except the four whose Book 78 attribution is an element (The Fool, The Hanged Man, Judgement, The World).",
+ "sources": [
+  {
+   "id": "pkt-majors",
+   "title": "A. E. Waite, The Pictorial Key to the Tarot (1911), Part II, Section 3: The Greater Arcana and their Divinatory Meanings",
+   "url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-3-the-greater-arcana-and-their-divinatory-meanings",
+   "quote": "§ 3 THE GREATER ARCANA AND THEIR DIVINATORY MEANINGS"
+  },
+  {
+   "id": "pkt-minors",
+   "title": "A. E. Waite, The Pictorial Key to the Tarot (1911), Part III, Section 4: Some Additional Meanings of the Lesser Arcana",
+   "url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-4-some-additional-meanings-of-the-lesser-arcana",
+   "quote": "§ 4 SOME ADDITIONAL MEANINGS OF THE LESSER ARCANA"
+  },
+  {
+   "id": "pkt-cards",
+   "title": "A. E. Waite, The Pictorial Key to the Tarot (1911), Part III, Section 2: The Lesser Arcana (per-card pages, 'Divinatory Meanings')",
+   "url": "https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/two-of-wands",
+   "quote": "Two of Wands"
+  },
+  {
+   "id": "book78",
+   "title": "Liber LXXVIII (Book 78), 'A Description of the Cards of the Tarot', A.'.A.'. Publication in Class B",
+   "url": "https://archive.sacred-texts.com/oto/lib78.htm",
+   "quote": "LIBER LXXVIII — A DESCRIPTION OF THE CARDS OF THE TAROT"
+  }
+ ],
+ "cards": [
+  {
+   "id": "the-fool",
+   "name": "The Fool",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 0,
+   "element": "Air",
+   "gd_title": "The Spirit of Aether",
+   "gd_attribution": "Air",
+   "waite_upright": [
+    "folly",
+    "mania",
+    "extravagance",
+    "intoxication",
+    "delirium"
+   ],
+   "waite_reversed": [
+    "negligence",
+    "absence",
+    "distribution",
+    "carelessness",
+    "apathy"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-magician",
+   "name": "The Magician",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 1,
+   "element": null,
+   "gd_title": "The Magus of Power",
+   "gd_attribution": "Mercury",
+   "waite_upright": [
+    "skill",
+    "diplomacy",
+    "address",
+    "subtlety",
+    "self-confidence, will"
+   ],
+   "waite_reversed": [
+    "physician",
+    "magus",
+    "mental disease",
+    "disgrace",
+    "disquiet"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-high-priestess",
+   "name": "The High Priestess",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 2,
+   "element": null,
+   "gd_title": "The Priestess of the Silver Star",
+   "gd_attribution": "Moon",
+   "waite_upright": [
+    "secrets",
+    "mystery",
+    "the future as yet unrevealed",
+    "silence",
+    "tenacity"
+   ],
+   "waite_reversed": [
+    "passion",
+    "moral or physical ardour",
+    "conceit",
+    "surface knowledge"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-empress",
+   "name": "The Empress",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 3,
+   "element": null,
+   "gd_title": "The Daughter of the Mighty Ones",
+   "gd_attribution": "Venus",
+   "waite_upright": [
+    "fruitfulness",
+    "action",
+    "initiative",
+    "length of days",
+    "the unknown, clandestine"
+   ],
+   "waite_reversed": [
+    "light",
+    "truth",
+    "the unravelling of involved matters",
+    "public rejoicings",
+    "vacillation"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-emperor",
+   "name": "The Emperor",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 4,
+   "element": null,
+   "gd_title": "Sun of the Morning, chief among the Mighty",
+   "gd_attribution": "Aries",
+   "waite_upright": [
+    "stability",
+    "power",
+    "protection",
+    "realization",
+    "a great person"
+   ],
+   "waite_reversed": [
+    "benevolence",
+    "compassion",
+    "credit",
+    "confusion to enemies",
+    "obstruction"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-hierophant",
+   "name": "The Hierophant",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 5,
+   "element": null,
+   "gd_title": "The Magus of the Eternal",
+   "gd_attribution": "Taurus",
+   "waite_upright": [
+    "marriage",
+    "alliance",
+    "captivity",
+    "servitude",
+    "inspiration"
+   ],
+   "waite_reversed": [
+    "society",
+    "good understanding",
+    "concord",
+    "overkindness",
+    "weakness"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-lovers",
+   "name": "The Lovers",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 6,
+   "element": null,
+   "gd_title": "The Children of the Voice; the Oracles of the Mighty Gods",
+   "gd_attribution": "Gemini",
+   "waite_upright": [
+    "attraction",
+    "love",
+    "beauty",
+    "trials overcome"
+   ],
+   "waite_reversed": [
+    "failure",
+    "foolish designs",
+    "marriage frustrated",
+    "contrarieties of all kinds"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-chariot",
+   "name": "The Chariot",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 7,
+   "element": null,
+   "gd_title": "The Child of the Powers of the Waters; the Lord of the Triumph of Light",
+   "gd_attribution": "Cancer",
+   "waite_upright": [
+    "succour",
+    "providence",
+    "war",
+    "triumph",
+    "presumption"
+   ],
+   "waite_reversed": [
+    "riot",
+    "quarrel",
+    "dispute",
+    "litigation",
+    "defeat"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "strength",
+   "name": "Strength",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 8,
+   "element": null,
+   "gd_title": "The Daughter of the Flaming Sword",
+   "gd_attribution": "Leo",
+   "waite_upright": [
+    "power",
+    "energy",
+    "action",
+    "courage",
+    "magnanimity"
+   ],
+   "waite_reversed": [
+    "despotism",
+    "abuse of power",
+    "weakness",
+    "discord",
+    "disgrace"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-hermit",
+   "name": "The Hermit",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 9,
+   "element": null,
+   "gd_title": "The Magus of the Voice of Power, the Prophet of the Eternal",
+   "gd_attribution": "Virgo",
+   "waite_upright": [
+    "prudence",
+    "circumspection",
+    "treason",
+    "dissimulation",
+    "roguery",
+    "corruption"
+   ],
+   "waite_reversed": [
+    "concealment",
+    "disguise",
+    "policy",
+    "fear",
+    "unreasoned caution"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "wheel-of-fortune",
+   "name": "Wheel of Fortune",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 10,
+   "element": null,
+   "gd_title": "The Lord of the Forces of Life",
+   "gd_attribution": "Jupiter",
+   "waite_upright": [
+    "destiny",
+    "fortune",
+    "success",
+    "elevation",
+    "luck"
+   ],
+   "waite_reversed": [
+    "increase",
+    "abundance",
+    "superfluity"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "justice",
+   "name": "Justice",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 11,
+   "element": null,
+   "gd_title": "The Daughter of the Lords of Truth: the Ruler of the Balance",
+   "gd_attribution": "Libra",
+   "waite_upright": [
+    "equity",
+    "rightness",
+    "probity",
+    "executive",
+    "triumph of the deserving side in law"
+   ],
+   "waite_reversed": [
+    "law in all its departments",
+    "legal complications",
+    "bigotry",
+    "bias",
+    "excessive severity"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-hanged-man",
+   "name": "The Hanged Man",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 12,
+   "element": "Water",
+   "gd_title": "The Spirit of the Mighty Waters",
+   "gd_attribution": "Water",
+   "waite_upright": [
+    "wisdom",
+    "circumspection",
+    "discernment",
+    "trials",
+    "sacrifice"
+   ],
+   "waite_reversed": [
+    "selfishness",
+    "the crowd",
+    "body politic"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "death",
+   "name": "Death",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 13,
+   "element": null,
+   "gd_title": "The Child of the Great Transformers: the Lord of the Gates of Death",
+   "gd_attribution": "Scorpio",
+   "waite_upright": [
+    "end",
+    "mortality",
+    "destruction",
+    "corruption",
+    "the loss of a benefactor"
+   ],
+   "waite_reversed": [
+    "inertia",
+    "sleep",
+    "lethargy",
+    "petrifaction",
+    "somnambulism"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "temperance",
+   "name": "Temperance",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 14,
+   "element": null,
+   "gd_title": "The Daughter of the Reconcilers: the Bringer-Forth of Life",
+   "gd_attribution": "Sagittarius",
+   "waite_upright": [
+    "economy",
+    "moderation",
+    "frugality",
+    "management",
+    "accommodation"
+   ],
+   "waite_reversed": [
+    "things connected with churches, religions, sects, the priesthood",
+    "disunion",
+    "unfortunate combinations",
+    "competing interests"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-devil",
+   "name": "The Devil",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 15,
+   "element": null,
+   "gd_title": "The Lord of the Gates of Matter: the Child of the Forces of Time",
+   "gd_attribution": "Capricorn",
+   "waite_upright": [
+    "ravage",
+    "violence",
+    "vehemence",
+    "extraordinary efforts",
+    "force"
+   ],
+   "waite_reversed": [
+    "evil fatality",
+    "weakness",
+    "pettiness",
+    "blindness"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-tower",
+   "name": "The Tower",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 16,
+   "element": null,
+   "gd_title": "The Lord of the Hosts of the Mighty",
+   "gd_attribution": "Mars",
+   "waite_upright": [
+    "misery",
+    "distress",
+    "indigence",
+    "adversity",
+    "calamity"
+   ],
+   "waite_reversed": [
+    "the same in a lesser degree",
+    "oppression",
+    "imprisonment",
+    "tyranny"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-star",
+   "name": "The Star",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 17,
+   "element": null,
+   "gd_title": "The Daughter of the Firmament, the dweller between the Waters",
+   "gd_attribution": "Aquarius",
+   "waite_upright": [
+    "loss",
+    "theft",
+    "privation",
+    "abandonment",
+    "hope and bright prospects"
+   ],
+   "waite_reversed": [
+    "arrogance",
+    "haughtiness",
+    "impotence"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-moon",
+   "name": "The Moon",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 18,
+   "element": null,
+   "gd_title": "The Ruler of Flux and Reflux: the Child of the Sons of the Mighty",
+   "gd_attribution": "Pisces",
+   "waite_upright": [
+    "hidden enemies",
+    "danger",
+    "calumny",
+    "darkness",
+    "terror"
+   ],
+   "waite_reversed": [
+    "instability",
+    "inconstancy",
+    "silence",
+    "lesser degrees of deception and error"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-sun",
+   "name": "The Sun",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 19,
+   "element": null,
+   "gd_title": "The Lord of the Fire of the World",
+   "gd_attribution": "Sun",
+   "waite_upright": [
+    "material happiness",
+    "fortunate marriage",
+    "contentment"
+   ],
+   "waite_reversed": [
+    "the same in a lesser sense"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "judgement",
+   "name": "Judgement",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 20,
+   "element": "Fire",
+   "gd_title": "The Spirit of the Primal Fire",
+   "gd_attribution": "Spirit and Fire",
+   "waite_upright": [
+    "change of position",
+    "renewal",
+    "outcome",
+    "total loss through lawsuit"
+   ],
+   "waite_reversed": [
+    "weakness",
+    "pusillanimity",
+    "simplicity",
+    "deliberation",
+    "decision"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "the-world",
+   "name": "The World",
+   "arcana": "major",
+   "suit": null,
+   "rank": null,
+   "major_number": 21,
+   "element": "Earth",
+   "gd_title": "The Great One of the Night of Time",
+   "gd_attribution": "Earth and Saturn",
+   "waite_upright": [
+    "assured success",
+    "recompense",
+    "voyage",
+    "route",
+    "emigration"
+   ],
+   "waite_reversed": [
+    "inertia",
+    "fixity",
+    "stagnation",
+    "permanence"
+   ],
+   "sources": [
+    "pkt-majors",
+    "book78"
+   ]
+  },
+  {
+   "id": "ace-of-wands",
+   "name": "Ace of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 1,
+   "element": "Fire",
+   "gd_title": "The Root of the Powers of Fire",
+   "gd_attribution": "Fire",
+   "waite_upright": [
+    "calamities of all kinds",
+    "creation",
+    "invention",
+    "enterprise"
+   ],
+   "waite_reversed": [
+    "a sign of birth",
+    "fall",
+    "decadence",
+    "ruin",
+    "perdition"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "two-of-wands",
+   "name": "Two of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 2,
+   "element": "Fire",
+   "gd_title": "Dominion",
+   "gd_attribution": "Mars in Aries",
+   "waite_upright": [
+    "a young lady may expect trivial disappointments",
+    "riches, fortune, magnificence",
+    "physical suffering, disease, chagrin"
+   ],
+   "waite_reversed": [
+    "surprise",
+    "wonder",
+    "enchantment",
+    "emotion",
+    "trouble"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "three-of-wands",
+   "name": "Three of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 3,
+   "element": "Fire",
+   "gd_title": "Established Strength",
+   "gd_attribution": "Sun in Aries",
+   "waite_upright": [
+    "a very good card",
+    "collaboration will favour enterprise"
+   ],
+   "waite_reversed": [
+    "the end of troubles",
+    "suspension or cessation of adversity",
+    "toil and disappointment"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "four-of-wands",
+   "name": "Four of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 4,
+   "element": "Fire",
+   "gd_title": "Perfected Work",
+   "gd_attribution": "Venus in Aries",
+   "waite_upright": [
+    "unexpected good fortune",
+    "country life",
+    "haven of refuge",
+    "repose, concord, harmony"
+   ],
+   "waite_reversed": [
+    "a married woman will have beautiful children",
+    "prosperity, increase, felicity",
+    "beauty, embellishment"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "five-of-wands",
+   "name": "Five of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 5,
+   "element": "Fire",
+   "gd_title": "Strife",
+   "gd_attribution": "Saturn in Leo",
+   "waite_upright": [
+    "success in financial speculation",
+    "imitation, as sham fight",
+    "strenuous competition and struggle"
+   ],
+   "waite_reversed": [
+    "quarrels may be turned to advantage",
+    "litigation, disputes",
+    "trickery, contradiction"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "six-of-wands",
+   "name": "Six of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 6,
+   "element": "Fire",
+   "gd_title": "Victory",
+   "gd_attribution": "Jupiter in Leo",
+   "waite_upright": [
+    "servants may lose the confidence of their masters",
+    "a young lady may be betrayed by a friend"
+   ],
+   "waite_reversed": [
+    "fulfilment of deferred hope",
+    "apprehension, fear",
+    "treachery, disloyalty",
+    "indefinite delay"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "seven-of-wands",
+   "name": "Seven of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 7,
+   "element": "Fire",
+   "gd_title": "Valour",
+   "gd_attribution": "Mars in Leo",
+   "waite_upright": [
+    "a dark child",
+    "a card of valour",
+    "discussion, wordy strife",
+    "success"
+   ],
+   "waite_reversed": [
+    "perplexity",
+    "embarrassments",
+    "anxiety",
+    "a caution against indecision"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "eight-of-wands",
+   "name": "Eight of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 8,
+   "element": "Fire",
+   "gd_title": "Swiftness",
+   "gd_attribution": "Mercury in Sagittarius",
+   "waite_upright": [
+    "domestic disputes for a married person",
+    "activity in undertakings",
+    "swiftness, as of an express messenger",
+    "great haste, great hope",
+    "the arrows of love"
+   ],
+   "waite_reversed": [
+    "arrows of jealousy",
+    "internal dispute",
+    "stingings of conscience",
+    "quarrels"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "nine-of-wands",
+   "name": "Nine of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 9,
+   "element": "Fire",
+   "gd_title": "Great Strength",
+   "gd_attribution": "Moon in Sagittarius",
+   "waite_upright": [
+    "generally speaking, a bad card",
+    "strength in opposition",
+    "delay, suspension, adjournment"
+   ],
+   "waite_reversed": [
+    "obstacles",
+    "adversity",
+    "calamity"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ten-of-wands",
+   "name": "Ten of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": 10,
+   "element": "Fire",
+   "gd_title": "Oppression",
+   "gd_attribution": "Saturn in Sagittarius",
+   "waite_upright": [
+    "difficulties and contradictions",
+    "if near a good card"
+   ],
+   "waite_reversed": [
+    "contrarieties",
+    "difficulties",
+    "intrigues"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "page-of-wands",
+   "name": "Page of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": "Page",
+   "element": "Fire",
+   "gd_title": "The Princess of the Shining Flame: the Rose of the Palace of Fire",
+   "gd_attribution": "Quadrant of the heavens around the North Pole (Earth of Fire)",
+   "waite_upright": [
+    "young man of family in search of young lady",
+    "dark young man, faithful, a lover",
+    "an envoy, a postman",
+    "family intelligence"
+   ],
+   "waite_reversed": [
+    "bad news",
+    "anecdotes, announcements",
+    "indecision and instability"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "knight-of-wands",
+   "name": "Knight of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": "Knight",
+   "element": "Fire",
+   "gd_title": "The Lord of the Flame and Lightning: the King of the Spirits of Fire",
+   "gd_attribution": "20° Scorpio to 20° Sagittarius (Fire of Fire)",
+   "waite_upright": [
+    "a bad card",
+    "alienation"
+   ],
+   "waite_reversed": [
+    "for a woman, marriage, but probably frustrated",
+    "rupture, division",
+    "interruption, discord"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "queen-of-wands",
+   "name": "Queen of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": "Queen",
+   "element": "Fire",
+   "gd_title": "The Queen of the Thrones of Flame",
+   "gd_attribution": "20° Pisces to 20° Aries (Water of Fire)",
+   "waite_upright": [
+    "a good harvest",
+    "a dark woman, countrywoman, friendly, chaste",
+    "love of money, or a certain success in business"
+   ],
+   "waite_reversed": [
+    "goodwill towards the Querent, but without the opportunity to exercise it",
+    "good, economical, obliging, serviceable",
+    "opposition, jealousy, deceit and infidelity"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "king-of-wands",
+   "name": "King of Wands",
+   "arcana": "minor",
+   "suit": "Wands",
+   "rank": "King",
+   "element": "Fire",
+   "gd_title": "The Prince of the Chariot of Fire",
+   "gd_attribution": "20° Cancer to 20° Leo (Air of Fire)",
+   "waite_upright": [
+    "generally favourable",
+    "a good marriage"
+   ],
+   "waite_reversed": [
+    "advice that should be followed",
+    "good, but severe",
+    "austere, yet tolerant"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ace-of-cups",
+   "name": "Ace of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 1,
+   "element": "Water",
+   "gd_title": "The Root of the Powers of Water",
+   "gd_attribution": "Water",
+   "waite_upright": [
+    "inflexible will",
+    "unalterable law"
+   ],
+   "waite_reversed": [
+    "unexpected change of position",
+    "house of the false heart",
+    "mutation, instability, revolution"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "two-of-cups",
+   "name": "Two of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 2,
+   "element": "Water",
+   "gd_title": "Love",
+   "gd_attribution": "Venus in Cancer",
+   "waite_upright": [
+    "favourable in things of pleasure and business, as well as love",
+    "wealth and honour"
+   ],
+   "waite_reversed": [
+    "passion"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78"
+   ]
+  },
+  {
+   "id": "three-of-cups",
+   "name": "Three of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 3,
+   "element": "Water",
+   "gd_title": "Abundance",
+   "gd_attribution": "Mercury in Cancer",
+   "waite_upright": [
+    "unexpected advancement for a military man",
+    "conclusion of any matter in plenty",
+    "perfection and merriment",
+    "happy issue, victory, fulfilment",
+    "solace, healing"
+   ],
+   "waite_reversed": [
+    "consolation",
+    "cure",
+    "end of the business"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "four-of-cups",
+   "name": "Four of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 4,
+   "element": "Water",
+   "gd_title": "Blended Pleasure",
+   "gd_attribution": "Moon in Cancer",
+   "waite_upright": [
+    "contrarieties",
+    "weariness, disgust, aversion",
+    "imaginary vexations",
+    "blended pleasure"
+   ],
+   "waite_reversed": [
+    "presentiment",
+    "novelty, presage",
+    "new instruction, new relations"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "five-of-cups",
+   "name": "Five of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 5,
+   "element": "Water",
+   "gd_title": "Loss in Pleasure",
+   "gd_attribution": "Mars in Scorpio",
+   "waite_upright": [
+    "generally favourable",
+    "a happy marriage",
+    "patrimony, legacies, gifts",
+    "success in enterprise"
+   ],
+   "waite_reversed": [
+    "return of some relative who has not been seen for long",
+    "news, alliances, affinity",
+    "consanguinity, ancestry, return",
+    "false projects"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "six-of-cups",
+   "name": "Six of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 6,
+   "element": "Water",
+   "gd_title": "Pleasure",
+   "gd_attribution": "Sun in Scorpio",
+   "waite_upright": [
+    "pleasant memories",
+    "the past and memories, looking back",
+    "happiness, enjoyment, but coming rather from the past",
+    "things that have vanished"
+   ],
+   "waite_reversed": [
+    "inheritance to fall in quickly",
+    "the future, renewal",
+    "that which will come to pass presently"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "seven-of-cups",
+   "name": "Seven of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 7,
+   "element": "Water",
+   "gd_title": "Illusionary Success",
+   "gd_attribution": "Venus in Scorpio",
+   "waite_upright": [
+    "fair child",
+    "idea, design, resolve, movement"
+   ],
+   "waite_reversed": [
+    "success, if accompanied by the Three of Cups",
+    "desire, will",
+    "determination, project"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "eight-of-cups",
+   "name": "Eight of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 8,
+   "element": "Water",
+   "gd_title": "Abandoned Success",
+   "gd_attribution": "Saturn in Pisces",
+   "waite_upright": [
+    "marriage with a fair woman",
+    "decline of a matter",
+    "a matter thought important proves of slight consequence"
+   ],
+   "waite_reversed": [
+    "perfect satisfaction",
+    "great joy, happiness",
+    "feasting"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "nine-of-cups",
+   "name": "Nine of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 9,
+   "element": "Water",
+   "gd_title": "Material Happiness",
+   "gd_attribution": "Jupiter in Pisces",
+   "waite_upright": [
+    "of good augury for military men",
+    "concord, contentment",
+    "victory, success, advantage"
+   ],
+   "waite_reversed": [
+    "good business",
+    "truth, loyalty, liberty",
+    "the readings vary and include mistakes"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ten-of-cups",
+   "name": "Ten of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": 10,
+   "element": "Water",
+   "gd_title": "Perfected Success",
+   "gd_attribution": "Mars in Pisces",
+   "waite_upright": [
+    "for a male Querent, a good marriage and one beyond his expectations",
+    "contentment, repose of the entire heart",
+    "perfection of human love and friendship"
+   ],
+   "waite_reversed": [
+    "sorrow",
+    "a serious quarrel"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "page-of-cups",
+   "name": "Page of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": "Page",
+   "element": "Water",
+   "gd_title": "The Princess of the Waters: the Lotus of the Palace of the Floods",
+   "gd_attribution": "Quadrant of the heavens around Kether (Earth of Water)",
+   "waite_upright": [
+    "good augury",
+    "a young man who is unfortunate in love"
+   ],
+   "waite_reversed": [
+    "obstacles of all kinds",
+    "taste, inclination, attachment",
+    "seduction, deception, artifice"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "knight-of-cups",
+   "name": "Knight of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": "Knight",
+   "element": "Water",
+   "gd_title": "The Lord of the Waves and the Waters: the King of the Hosts of the Sea",
+   "gd_attribution": "20° Aquarius to 20° Pisces (Fire of Water)",
+   "waite_upright": [
+    "a visit from a friend",
+    "unexpected money to the Querent"
+   ],
+   "waite_reversed": [
+    "irregularity",
+    "trickery, artifice, subtlety",
+    "swindling, duplicity, fraud"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "queen-of-cups",
+   "name": "Queen of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": "Queen",
+   "element": "Water",
+   "gd_title": "The Queen of the Thrones of the Waters",
+   "gd_attribution": "20° Gemini to 20° Cancer (Water of Water)",
+   "waite_upright": [
+    "a woman of equivocal character",
+    "good, fair woman, honest, devoted",
+    "loving intelligence, the gift of vision",
+    "wisdom, virtue"
+   ],
+   "waite_reversed": [
+    "a rich marriage for a man and a distinguished one for a woman",
+    "good woman; otherwise one not to be trusted",
+    "perverse woman; vice, dishonour, depravity"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "king-of-cups",
+   "name": "King of Cups",
+   "arcana": "minor",
+   "suit": "Cups",
+   "rank": "King",
+   "element": "Water",
+   "gd_title": "The Prince of the Chariot of the Waters",
+   "gd_attribution": "20° Libra to 20° Scorpio (Air of Water)",
+   "waite_upright": [
+    "beware of ill-will on the part of a man of position",
+    "hypocrisy pretending to help"
+   ],
+   "waite_reversed": [
+    "loss",
+    "dishonest, double-dealing man",
+    "roguery, exaction, injustice",
+    "vice, scandal, pillage"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ace-of-swords",
+   "name": "Ace of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 1,
+   "element": "Air",
+   "gd_title": "The Root of the Powers of Air",
+   "gd_attribution": "Air",
+   "waite_upright": [
+    "great prosperity or great misery",
+    "triumph, conquest",
+    "triumph of force",
+    "great force, in love as well as in hatred"
+   ],
+   "waite_reversed": [
+    "marriage broken off, for a woman, through her own imprudence",
+    "the same, but the results are disastrous",
+    "conception, childbirth, multiplicity"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "two-of-swords",
+   "name": "Two of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 2,
+   "element": "Air",
+   "gd_title": "Peace restored",
+   "gd_attribution": "Moon in Libra",
+   "waite_upright": [
+    "gifts for a lady",
+    "influential protection for a man in search of help"
+   ],
+   "waite_reversed": [
+    "dealings with rogues",
+    "imposture, falsehood",
+    "duplicity, disloyalty"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "three-of-swords",
+   "name": "Three of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 3,
+   "element": "Air",
+   "gd_title": "Sorrow",
+   "gd_attribution": "Saturn in Libra",
+   "waite_upright": [
+    "for a woman, the flight of her lover",
+    "removal, absence, delay",
+    "division, rupture, dispersion"
+   ],
+   "waite_reversed": [
+    "a meeting with one whom the Querent has compromised",
+    "a nun"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "four-of-swords",
+   "name": "Four of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 4,
+   "element": "Air",
+   "gd_title": "Rest from Strife",
+   "gd_attribution": "Jupiter in Libra",
+   "waite_upright": [
+    "a bad card, but a qualified success may be expected",
+    "wise administration of affairs"
+   ],
+   "waite_reversed": [
+    "a certain success following wise administration",
+    "wise administration, circumspection",
+    "economy, precaution, testament"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "five-of-swords",
+   "name": "Five of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 5,
+   "element": "Air",
+   "gd_title": "Defeat",
+   "gd_attribution": "Venus in Aquarius",
+   "waite_upright": [
+    "an attack on the fortune of the Querent",
+    "degradation, destruction, revocation",
+    "infamy, dishonour, loss"
+   ],
+   "waite_reversed": [
+    "a sign of sorrow and mourning",
+    "the same",
+    "burial and obsequies"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "six-of-swords",
+   "name": "Six of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 6,
+   "element": "Air",
+   "gd_title": "Earned Success",
+   "gd_attribution": "Mercury in Aquarius",
+   "waite_upright": [
+    "the voyage will be pleasant",
+    "journey by water",
+    "route, way",
+    "envoy, commissionary"
+   ],
+   "waite_reversed": [
+    "unfavourable issue of lawsuit",
+    "declaration, confession, publicity",
+    "a proposal of love"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "seven-of-swords",
+   "name": "Seven of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 7,
+   "element": "Air",
+   "gd_title": "Unstable Effort",
+   "gd_attribution": "Moon in Aquarius",
+   "waite_upright": [
+    "dark girl",
+    "a good card",
+    "a country life after a competence has been secured"
+   ],
+   "waite_reversed": [
+    "good advice, probably neglected",
+    "good advice, counsel, instruction",
+    "slander, babbling"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "eight-of-swords",
+   "name": "Eight of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 8,
+   "element": "Air",
+   "gd_title": "Shortened Force",
+   "gd_attribution": "Jupiter in Gemini",
+   "waite_upright": [
+    "for a woman, scandal spread in her respect",
+    "bad news, violent chagrin",
+    "crisis, censure",
+    "conflict, calumny; also sickness"
+   ],
+   "waite_reversed": [
+    "departure of a relative",
+    "disquiet, difficulty, opposition",
+    "accident, treachery",
+    "what is unforeseen; fatality"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "nine-of-swords",
+   "name": "Nine of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 9,
+   "element": "Air",
+   "gd_title": "Despair and Cruelty",
+   "gd_attribution": "Mars in Gemini",
+   "waite_upright": [
+    "an ecclesiastic, a priest",
+    "generally, a card of bad omen"
+   ],
+   "waite_reversed": [
+    "good ground for suspicion against a doubtful person",
+    "imprisonment, suspicion, doubt",
+    "reasonable fear, shame"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ten-of-swords",
+   "name": "Ten of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": 10,
+   "element": "Air",
+   "gd_title": "Ruin",
+   "gd_attribution": "Sun in Gemini",
+   "waite_upright": [
+    "followed by Ace and King, imprisonment",
+    "for girl or wife, treason on the part of friends"
+   ],
+   "waite_reversed": [
+    "victory and consequent fortune for a soldier in war",
+    "advantage, profit, success, favour",
+    "power and authority"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "page-of-swords",
+   "name": "Page of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": "Page",
+   "element": "Air",
+   "gd_title": "The Princess of the Rushing Winds: the Lotus of the Palace of Air",
+   "gd_attribution": "Quadrant of the heavens around Kether (Earth of Air)",
+   "waite_upright": [
+    "an indiscreet person will pry into the Querent's secrets",
+    "authority, overseeing",
+    "secret service, vigilance, spying, examination"
+   ],
+   "waite_reversed": [
+    "astonishing news",
+    "what is unforeseen, unprepared state",
+    "sickness"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "knight-of-swords",
+   "name": "Knight of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": "Knight",
+   "element": "Air",
+   "gd_title": "The Lord of the Wind and the Breezes: the King of the Spirits of Air",
+   "gd_attribution": "20° Taurus to 20° Gemini (Fire of Air)",
+   "waite_upright": [
+    "a soldier, man of arms, satellite, stipendiary",
+    "heroic action predicted for soldier"
+   ],
+   "waite_reversed": [
+    "dispute with an imbecile person",
+    "for a woman, struggle with a rival, who will be conquered"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78"
+   ]
+  },
+  {
+   "id": "queen-of-swords",
+   "name": "Queen of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": "Queen",
+   "element": "Air",
+   "gd_title": "The Queen of the Thrones of Air",
+   "gd_attribution": "20° Virgo to 20° Libra (Water of Air)",
+   "waite_upright": [
+    "a widow",
+    "widowhood, female sadness and embarrassment",
+    "absence, sterility, mourning, privation, separation"
+   ],
+   "waite_reversed": [
+    "a bad woman, with ill-will towards the Querent",
+    "malice, bigotry, artifice",
+    "prudery, bale, deceit"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "king-of-swords",
+   "name": "King of Swords",
+   "arcana": "minor",
+   "suit": "Swords",
+   "rank": "King",
+   "element": "Air",
+   "gd_title": "The Prince of the Chariot of the Winds",
+   "gd_attribution": "20° Capricorn to 20° Aquarius (Air of Air)",
+   "waite_upright": [
+    "a lawyer, senator, doctor",
+    "judgment, power, command, authority",
+    "militant intelligence, law"
+   ],
+   "waite_reversed": [
+    "a bad man",
+    "a caution to put an end to a ruinous lawsuit"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ace-of-pentacles",
+   "name": "Ace of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 1,
+   "element": "Earth",
+   "gd_title": "The Root of the Powers of Earth",
+   "gd_attribution": "Earth",
+   "waite_upright": [
+    "the most favourable of all cards",
+    "perfect contentment, felicity, ecstasy",
+    "speedy intelligence; gold"
+   ],
+   "waite_reversed": [
+    "a share in the finding of treasure",
+    "the evil side of wealth, bad intelligence",
+    "great riches; prosperity, comfortable material conditions"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "two-of-pentacles",
+   "name": "Two of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 2,
+   "element": "Earth",
+   "gd_title": "Harmonious Change",
+   "gd_attribution": "Jupiter in Capricorn",
+   "waite_upright": [
+    "troubles are more imaginary than real",
+    "gaiety, recreation",
+    "news and messages in writing",
+    "obstacles, agitation, trouble, embroilment"
+   ],
+   "waite_reversed": [
+    "bad omen",
+    "ignorance",
+    "injustice",
+    "enforced gaiety, simulated enjoyment",
+    "handwriting, composition, letters of exchange"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "three-of-pentacles",
+   "name": "Three of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 3,
+   "element": "Earth",
+   "gd_title": "Material Works",
+   "gd_attribution": "Mars in Capricorn",
+   "waite_upright": [
+    "if for a man, celebrity for his eldest son",
+    "métier, trade, skilled labour",
+    "nobility, aristocracy, renown, glory"
+   ],
+   "waite_reversed": [
+    "depends on neighbouring cards",
+    "mediocrity, puerility, pettiness, weakness"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "four-of-pentacles",
+   "name": "Four of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 4,
+   "element": "Earth",
+   "gd_title": "Earthly Power",
+   "gd_attribution": "Sun in Capricorn",
+   "waite_upright": [
+    "for a bachelor, pleasant news from a lady",
+    "surety of possessions",
+    "gift, legacy, inheritance"
+   ],
+   "waite_reversed": [
+    "observation",
+    "hindrances",
+    "suspense, delay, opposition"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "five-of-pentacles",
+   "name": "Five of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 5,
+   "element": "Earth",
+   "gd_title": "Material Trouble",
+   "gd_attribution": "Mercury in Taurus",
+   "waite_upright": [
+    "conquest of fortune by reason",
+    "material trouble, destitution",
+    "love and lovers; concordance, affinities"
+   ],
+   "waite_reversed": [
+    "troubles in love",
+    "disorder, chaos, ruin",
+    "discord, profligacy"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "six-of-pentacles",
+   "name": "Six of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 6,
+   "element": "Earth",
+   "gd_title": "Material Success",
+   "gd_attribution": "Moon in Taurus",
+   "waite_upright": [
+    "the present must not be relied on",
+    "presents, gifts, gratification",
+    "attention, vigilance; present prosperity"
+   ],
+   "waite_reversed": [
+    "a check on the Querent's ambition",
+    "desire, cupidity, envy, jealousy",
+    "illusion"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "seven-of-pentacles",
+   "name": "Seven of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 7,
+   "element": "Earth",
+   "gd_title": "Success unfulfilled",
+   "gd_attribution": "Saturn in Taurus",
+   "waite_upright": [
+    "improved position for a lady's future husband",
+    "money, business, barter",
+    "altercation, quarrels; innocence, ingenuity, purgation"
+   ],
+   "waite_reversed": [
+    "impatience",
+    "apprehension",
+    "suspicion"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "eight-of-pentacles",
+   "name": "Eight of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 8,
+   "element": "Earth",
+   "gd_title": "Prudence",
+   "gd_attribution": "Sun in Virgo",
+   "waite_upright": [
+    "a young man in business who has relations with the Querent",
+    "a dark girl"
+   ],
+   "waite_reversed": [
+    "the Querent will be compromised in a matter of money-lending",
+    "voided ambition, vanity, cupidity",
+    "exaction, usury",
+    "skill turned to cunning and intrigue"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "nine-of-pentacles",
+   "name": "Nine of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 9,
+   "element": "Earth",
+   "gd_title": "Material Gain",
+   "gd_attribution": "Venus in Virgo",
+   "waite_upright": [
+    "prompt fulfilment of what is presaged by neighbouring cards",
+    "prudence, safety, success, accomplishment",
+    "certitude, discernment"
+   ],
+   "waite_reversed": [
+    "vain hopes",
+    "roguery, deception",
+    "voided project, bad faith"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "ten-of-pentacles",
+   "name": "Ten of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": 10,
+   "element": "Earth",
+   "gd_title": "Wealth",
+   "gd_attribution": "Mercury in Virgo",
+   "waite_upright": [
+    "represents house or dwelling",
+    "derives its value from other cards"
+   ],
+   "waite_reversed": [
+    "an occasion which may be fortunate or otherwise",
+    "chance, fatality, loss, robbery",
+    "games of hazard; gift, dowry, pension"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "page-of-pentacles",
+   "name": "Page of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": "Page",
+   "element": "Earth",
+   "gd_title": "The Princess of the Echoing Hills: the Rose of the Palace of Earth",
+   "gd_attribution": "Quadrant of the heavens around the North Pole of the Ecliptic (Earth of Earth)",
+   "waite_upright": [
+    "a dark youth",
+    "a young officer or soldier",
+    "a child"
+   ],
+   "waite_reversed": [
+    "sometimes degradation and sometimes pillage",
+    "prodigality, dissipation, liberality, luxury",
+    "unfavourable news"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "knight-of-pentacles",
+   "name": "Knight of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": "Knight",
+   "element": "Earth",
+   "gd_title": "The Lord of the Wide and Fertile Land: the King of the Spirits of Earth",
+   "gd_attribution": "20° Leo to 20° Virgo (Fire of Earth)",
+   "waite_upright": [
+    "an useful man",
+    "useful discoveries"
+   ],
+   "waite_reversed": [
+    "a brave man out of employment",
+    "inertia, idleness, stagnation",
+    "placidity, discouragement, carelessness"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "queen-of-pentacles",
+   "name": "Queen of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": "Queen",
+   "element": "Earth",
+   "gd_title": "The Queen of the Thrones of Earth",
+   "gd_attribution": "20° Sagittarius to 20° Capricorn (Water of Earth)",
+   "waite_upright": [
+    "dark woman",
+    "presents from a rich relative",
+    "rich and happy marriage for a young man"
+   ],
+   "waite_reversed": [
+    "an illness",
+    "evil, suspicion, suspense",
+    "fear, mistrust"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  },
+  {
+   "id": "king-of-pentacles",
+   "name": "King of Pentacles",
+   "arcana": "minor",
+   "suit": "Pentacles",
+   "rank": "King",
+   "element": "Earth",
+   "gd_title": "The Prince of the Chariot of Earth",
+   "gd_attribution": "20° Aries to 20° Taurus (Air of Earth)",
+   "waite_upright": [
+    "a rather dark man",
+    "a merchant, master, professor"
+   ],
+   "waite_reversed": [
+    "an old and vicious man",
+    "vice, weakness, ugliness",
+    "perversity, corruption, peril"
+   ],
+   "sources": [
+    "pkt-minors",
+    "book78",
+    "pkt-cards"
+   ]
+  }
+ ]
+}

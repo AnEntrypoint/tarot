@@ -1,0 +1,93 @@
+[
+  {
+    "id": "v01",
+    "hypothesis": "no instruction at all: the endpoint's default reading is the baseline for verbosity and grounding",
+    "prompt": "Explain this 3-card tarot draw.\nSituation: Eight of Cups. Action: The Hermit. Outcome: Six of Cups."
+  },
+  {
+    "id": "v02",
+    "hypothesis": "a brevity bound alone cuts verbosity without losing content",
+    "prompt": "Explain this 3-card Rider-Waite draw in under 120 words.\nSituation: Eight of Cups. Action: The Hermit. Outcome: Six of Cups."
+  },
+  {
+    "id": "v03",
+    "hypothesis": "brevity plus an explicit correlation demand yields cross-card links the baseline omits",
+    "prompt": "Explain this 3-card Rider-Waite draw in under 120 words: Situation Eight of Cups, Action The Hermit, Outcome Six of Cups. Name the suit that repeats and its element, the rank movement 8-9-6, and how the Major changes the two Cups."
+  },
+  {
+    "id": "v04",
+    "hypothesis": "naming primary sources (Waite, Golden Dawn) raises grounding and lowers invented attributions",
+    "prompt": "Explain this 3-card Rider-Waite draw in under 120 words: Situation Eight of Cups, Action The Hermit, Outcome Six of Cups. Per card give the Waite (Pictorial Key) meaning, then name the repeated suit and its element, the rank movement, and the Golden Dawn attribution of each card."
+  },
+  {
+    "id": "v05",
+    "hypothesis": "terse imperative phrasing packs the same instruction into fewer prompt tokens",
+    "prompt": "Tarot, Rider-Waite, 3-card Situation/Action/Outcome = Eight of Cups, The Hermit, Six of Cups. <=110 words. Per card: Waite meaning + element/planet or sign. Then: repeated suit, rank movement, how the Major mediates, narrative arc."
+  },
+  {
+    "id": "v06",
+    "hypothesis": "a JSON shape stated in the prompt forces structure without any JSON mode",
+    "prompt": "Tarot 3-card reading, Rider-Waite. Situation Eight of Cups, Action The Hermit, Outcome Six of Cups. Reply with only this JSON: {\"cards\":[{\"position\":\"\",\"card\":\"\",\"waite\":\"\",\"element\":\"\",\"attribution\":\"\"}],\"correlations\":[{\"kind\":\"\",\"detail\":\"\"}],\"narrative\":\"\"}"
+  },
+  {
+    "id": "v07",
+    "hypothesis": "short single-word JSON keys cut both prompt and reply tokens",
+    "prompt": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. JSON only, keys: cards[{pos,name,waite,attr}], links[{kind,detail}], read. No text outside JSON."
+  },
+  {
+    "id": "v08",
+    "hypothesis": "an explicit null-for-unsure rule reduces invented attributions",
+    "prompt": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. JSON only: cards[{pos,name,waite,attr}], links[{kind,detail}], read. attr = Golden Dawn attribution or null if unsure; links = suit/rank/element relations between the cards."
+  },
+  {
+    "id": "v09",
+    "hypothesis": "framing the reply as a tool call produces a cleaner argument shape than prose",
+    "prompt": "Call emit_reading with {\"cards\":[{\"pos\",\"name\",\"waite\",\"attr\"}],\"links\":[{\"kind\",\"detail\"}],\"read\":\"...\"} for this draw: S=Eight of Cups, A=The Hermit, O=Six of Cups."
+  },
+  {
+    "id": "v10",
+    "hypothesis": "one worked JSON example of a different draw teaches shape and citation style better than instructions",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Tarot 3-card RWS. S=Two of Swords A=The Tower O=Ace of Pentacles. JSON only: cards[{pos,name,waite,attr}], links[{kind,detail}], read."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"waite\":\"blocked decision, a blindfolded truce\",\"attr\":\"Moon in Libra\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"waite\":\"sudden upheaval, a false structure falls\",\"attr\":\"Mars\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"waite\":\"a new material beginning offered\",\"attr\":\"root of Earth\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"The Tower as Mars action between Moon and Earth\"}],\"read\":\"A truce held by force meets a structure that cannot stand; what is left is a single seed.\"}"
+      },
+      {
+        "role": "user",
+        "content": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. JSON only: cards[{pos,name,waite,attr}], links[{kind,detail}], read."
+      }
+    ]
+  },
+  {
+    "id": "v11",
+    "hypothesis": "the shortest prose prompt that still demands grounding and links",
+    "prompt": "3-card RWS: 8 of Cups (S), The Hermit (A), 6 of Cups (O). Waite meaning + element/attribution per card, then suit/rank links. <=70 words."
+  },
+  {
+    "id": "v12",
+    "hypothesis": "asking for the source of each fact increases factual specificity",
+    "prompt": "Tarot 3-card RWS. S=Eight of Cups A=The Hermit O=Six of Cups. Give each card's A.E. Waite Pictorial Key meaning and its Golden Dawn attribution, then the cross-card correlations. Cite the work each fact comes from."
+  },
+  {
+    "id": "v13",
+    "hypothesis": "moving the format into the system prompt lets the user message shrink to just the draw",
+    "systemPrompt": "Tarot analyst. Output only JSON: {\"cards\":[{\"pos\":\"\",\"name\":\"\",\"waite\":\"\",\"attr\":\"\"}],\"links\":[{\"kind\":\"\",\"detail\":\"\"}],\"read\":\"\"}. attr is the Golden Dawn attribution or null. Never add text outside the JSON.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "v14",
+    "hypothesis": "rules in the system prompt plus the draw alone in the user turn is the leanest grounded prose form",
+    "systemPrompt": "Tarot analyst. Rider-Waite only. Per card: Waite meaning, element and Golden Dawn attribution. Then suit, rank and element correlations across the three. Max 90 words. If unsure of an attribution, omit it.",
+    "prompt": "Situation Eight of Cups / Action The Hermit / Outcome Six of Cups"
+  },
+  {
+    "id": "v15",
+    "hypothesis": "the best prose variant at topK 1 shows whether retrieval breadth changes grounding",
+    "topK": 1,
+    "prompt": "Tarot, Rider-Waite, 3-card Situation/Action/Outcome = Eight of Cups, The Hermit, Six of Cups. <=110 words. Per card: Waite meaning + element/planet or sign. Then: repeated suit, rank movement, how the Major mediates, narrative arc."
+  }
+]

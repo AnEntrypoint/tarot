@@ -1,0 +1,57 @@
+{
+  "label": "env-tools-sys",
+  "status": 200,
+  "ms": 913,
+  "text": "You can call the `get_weather(city)` function with the city name 'Paris' to get the current weather. The function will return a dictionary with the current weather conditions and other relevant information._walt The get_weather(city) function takes a city name as an argument and returns the current weather. To get the weather in Paris, you can call `get_weather('Paris')`. The function will return a dictionary with the current weather conditions and other relevant information._coulder\n\nHere is the code to get the weather in Paris:\n\n```\nget_weather('Paris')\n```\n\nThis will call the `get_weather` function with the argument `'Paris'`, which will return a dictionary with the current weather conditions and other relevant information for Paris.\n",
+  "stats": {
+    "created_at": 1792927031.5923097,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.02020961605012417,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0022106170654296875,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 50,
+    "prefill_rate": 22618.11906816221,
+    "decode_tokens": 153,
+    "decode_rate": 15784.349468713104,
+    "total_tokens": 203,
+    "total_time": 0.012243509292602539,
+    "device_compute_time": 0.010888942517340183,
+    "roundtrip_time": 29
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:11 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "535591ff-3bd3-4ec3-8060-76d7b0929e9f",
+    "messages": [
+      {
+        "id": "3aff409b-049b-4738-ad93-ebc36fbca54a",
+        "role": "user",
+        "content": "What is the weather in Paris right now?"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "Environment: ipython\nTools: get_weather(city: str) -> dict\nYou are a helpful assistant with tool calling capabilities.",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

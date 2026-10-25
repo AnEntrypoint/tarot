@@ -1,0 +1,19 @@
+{
+  "deck": "synthetic-test-deck",
+  "note": "hand-made deck for exercising read.mjs offline; contains no sourced content",
+  "sources": [],
+  "cards": [
+    {"id":"eight-of-cups","name":"Eight of Cups","arcana":"minor","suit":"Cups","rank":8,"element":"Water","gd_title":"Abandoned Success","gd_attribution":"Saturn in Pisces","waite_upright":["decline of a matter","deserting the cups of one's felicity"],"waite_reversed":["great joy","happiness"]},
+    {"id":"the-hermit","name":"The Hermit","arcana":"major","suit":null,"rank":null,"major_number":9,"element":null,"gd_title":"The Prophet of the Eternal","gd_attribution":"Virgo","waite_upright":["prudence","circumspection"],"waite_reversed":["concealment","disguise"]},
+    {"id":"six-of-cups","name":"Six of Cups","arcana":"minor","suit":"Cups","rank":6,"element":"Water","gd_title":"Pleasure","gd_attribution":"Sun in Scorpio","waite_upright":["the past","memories"],"waite_reversed":["the future","renewal"]},
+    {"id":"ace-of-wands","name":"Ace of Wands","arcana":"minor","suit":"Wands","rank":"Ace","element":"Fire","gd_title":"Root of the Powers of Fire","gd_attribution":"Fire","waite_upright":["creation","invention"],"waite_reversed":["falling away"]},
+    {"id":"page-of-cups","name":"Page of Cups","arcana":"minor","suit":"Cups","rank":"Page","element":"Water","gd_title":"Princess of Cups","gd_attribution":"Water","waite_upright":["a messenger of love","a fair youth"],"waite_reversed":["temptation"]},
+    {"id":"five-of-wands","name":"Five of Wands","arcana":"minor","suit":"Wands","rank":5,"element":"Fire","gd_title":"Strife","gd_attribution":"Saturn in Leo","waite_upright":["imitation","a mock battle"],"waite_reversed":["litigation"]},
+    {"id":"five-of-pentacles","name":"Five of Pentacles","arcana":"minor","suit":"Pentacles","rank":5,"element":"Earth","gd_title":"Material Trouble","gd_attribution":"Mercury in Taurus","waite_upright":["loss of money","destitution"],"waite_reversed":["new employment"]},
+    {"id":"the-fool","name":"The Fool","arcana":"major","suit":null,"rank":null,"major_number":0,"element":null,"gd_title":"The Spirit of the Air","gd_attribution":"Air","waite_upright":["folly","intoxication"],"waite_reversed":["negligence","apathy"]},
+    {"id":"three-of-swords","name":"Three of Swords","arcana":"minor","suit":"Swords","rank":3,"element":"Air","gd_title":"Sorrow","gd_attribution":"Saturn in Libra","waite_upright":["heartbreak","sorrow"],"waite_reversed":["mental alienation"]},
+    {"id":"four-of-swords","name":"Four of Swords","arcana":"minor","suit":"Swords","rank":4,"element":"Air","gd_title":"Rest from Strife","gd_attribution":"Jupiter in Libra","waite_upright":["rest","recuperation"],"waite_reversed":["renewed activity"]},
+    {"id":"king-of-pentacles","name":"King of Pentacles","arcana":"minor","suit":"Pentacles","rank":"King","element":"Earth","gd_title":"Lord of the Wild and Fertile Land","gd_attribution":"Earth","waite_upright":["valor","intelligence"],"waite_reversed":["vice","weakness"]},
+    {"id":"the-moon","name":"The Moon","arcana":"major","suit":null,"rank":null,"major_number":18,"element":null,"gd_title":"The Ruler of Flux and Reflux","gd_attribution":"Pisces","waite_upright":["hidden enemies","terror"],"waite_reversed":["instability","silence"]}
+  ]
+}

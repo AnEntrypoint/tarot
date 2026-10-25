@@ -1,0 +1,60 @@
+{
+  "label": "rf-json_object-nopro",
+  "status": 200,
+  "ms": 902,
+  "text": "The color of the sky is typically blue on a sunny day, but can also be gray, white, or dark depending on the weather conditions and time of day, such as during sunrise and sunset when it can appear red or orange.\n",
+  "stats": {
+    "created_at": 1792927202.5696256,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.009702843148261309,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0010364055633544922,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 21,
+    "prefill_rate": 20262.338164251207,
+    "decode_tokens": 48,
+    "decode_rate": 16031.740086000955,
+    "total_tokens": 69,
+    "total_time": 0.004335165023803711,
+    "device_compute_time": 0.003794875694438815,
+    "roundtrip_time": 18
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:20:02 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "383577ff-bfca-40d8-8744-eb4f46629ea4",
+    "messages": [
+      {
+        "id": "764660dc-186a-41d3-9377-7b791eb86c3f",
+        "role": "user",
+        "content": "What color is the sky? Answer in a sentence."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

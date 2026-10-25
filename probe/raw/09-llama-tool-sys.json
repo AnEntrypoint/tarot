@@ -1,0 +1,57 @@
+{
+  "label": "llama-tool-sys",
+  "status": 200,
+  "ms": 899,
+  "text": "<function=get_weather>{\"city\":\"Paris\"}</function>\n",
+  "stats": {
+    "created_at": 1792926991.171774,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.010170303052291274,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.004148244857788086,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 108,
+    "prefill_rate": 26035.10730501753,
+    "decode_tokens": 13,
+    "decode_rate": 17216.909377960215,
+    "total_tokens": 121,
+    "total_time": 0.005105733871459961,
+    "device_compute_time": 0.004847331205382943,
+    "roundtrip_time": 20
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:08 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "3004fbb4-97f4-4e8f-9ef7-5c99b47e6728",
+    "messages": [
+      {
+        "id": "98b85b88-b797-4f54-aa94-3661e7cb2a0f",
+        "role": "user",
+        "content": "What is the weather in Paris right now?"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "You have access to the following functions:\n<function=get_weather>{\"name\":\"get_weather\",\"description\":\"Get current weather for a city\",\"parameters\":{\"type\":\"object\",\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}}</function>\nIf you choose to call ...(407)",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

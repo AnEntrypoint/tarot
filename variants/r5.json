@@ -1,0 +1,38 @@
+[
+  {
+    "id": "t01",
+    "hypothesis": "control: the round-4 winner reproduced for a stability measurement",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished\n\nRules:\nR1 suit-repeat: Situation and Outcome are both Cups, and Cups is the suit of Water.\nR2 major-outranks-minor: The Hermit is a Major, the other two are Minors, and Waite holds Trumps are more powerful forces than the small cards.\nR4 upright-only: no card is inverted, so Waite's upright meanings apply.",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "t02",
+    "hypothesis": "dropping the rules that carry no actionable content (the absent-rank rule, the trivial upright rule) is leaner and loses nothing",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished\n\nRules:\nR1 suit-repeat: Situation and Outcome are both Cups, and Cups is the suit of Water.\nR2 major-outranks-minor: The Hermit is a Major, the other two are Minors, and Waite holds Trumps are more powerful forces than the small cards.",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "t03",
+    "hypothesis": "trimming the given facts to suit, rank and element still grounds the answer, at the lowest prompt cost",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | 8 | Water\nA The Hermit | Major IX | Virgo | Earth\nO Six of Cups | Cups | 6 | Water\n\nRules:\nR1 suit-repeat: Situation and Outcome are both Cups, and Cups is the suit of Water.\nR2 major-outranks-minor: The Hermit is a Major, the other two are Minors, and Waite holds Trumps are more powerful forces than the small cards.",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "t04",
+    "hypothesis": "asking the reading to name both Cups explicitly raises the suit correlation without extra prompt cost",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished\n\nRules:\nR1 suit-repeat: Situation and Outcome are both Cups, and Cups is the suit of Water.\nR2 major-outranks-minor: The Hermit is a Major, the other two are Minors, and Waite holds Trumps are more powerful forces than the small cards.",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words.\nThe READ must name both Cups cards."
+  },
+  {
+    "id": "t05",
+    "hypothesis": "stability sample 2 of the lean two-rule shape",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished\n\nRules:\nR1 suit-repeat: Situation and Outcome are both Cups, and Cups is the suit of Water.\nR2 major-outranks-minor: The Hermit is a Major, the other two are Minors, and Waite holds Trumps are more powerful forces than the small cards.",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "t06",
+    "hypothesis": "stability sample 3 of the lean two-rule shape",
+    "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Abandoned Success, Saturn in Pisces | Waite: decline of a matter; deserting the cups of one's felicity\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | Waite: prudence, circumspection\nO Six of Cups | Cups | rank 6 | Water | GD: Pleasure, Sun in Scorpio | Waite: the past, memories, looking back, things that have vanished\n\nRules:\nR1 suit-repeat: Situation and Outcome are both Cups, and Cups is the suit of Water.\nR2 major-outranks-minor: The Hermit is a Major, the other two are Minors, and Waite holds Trumps are more powerful forces than the small cards.",
+    "prompt": "Draw: Eight of Cups (S), The Hermit (A), Six of Cups (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  }
+]

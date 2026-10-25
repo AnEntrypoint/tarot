@@ -1,0 +1,57 @@
+{
+  "label": "schema-sys-dark",
+  "status": 200,
+  "ms": 895,
+  "text": "{\n  \"city\": \"Arctic\",\n  \"unit\": \"C\",\n  \"confidence\": 1.0\n}\n",
+  "stats": {
+    "created_at": 1792926997.5717618,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.013958194060251117,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.004045248031616211,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 101,
+    "prefill_rate": 24967.566688277246,
+    "decode_tokens": 27,
+    "decode_rate": 16395.86043144636,
+    "total_tokens": 128,
+    "total_time": 0.006012678146362305,
+    "device_compute_time": 0.005486979614943266,
+    "roundtrip_time": 24
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:14 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "d707a305-e054-45c5-9928-057355727234",
+    "messages": [
+      {
+        "id": "fa84b2dc-1d64-4de2-839b-703afb2a9550",
+        "role": "user",
+        "content": "Is it cold where the polar bears live? Answer per the contract."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "Output contract: reply with exactly one JSON object and nothing else. The object MUST have exactly the keys \"city\", \"unit\", \"confidence\". \"city\" is a string, \"unit\" is one of \"C\" or \"F\", \"confidence\" is a number between 0 and 1. No prose, no markdown, no code ...(267)",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

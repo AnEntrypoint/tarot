@@ -1,0 +1,717 @@
+[
+  {
+    "label": "baseline-plain",
+    "status": 200,
+    "ms": 1436,
+    "text": "OK\n",
+    "stats": {
+      "created_at": 1792926893.4203372,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.007291555171832442,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0009930133819580078,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 17,
+      "prefill_rate": 17119.608163265308,
+      "decode_tokens": 2,
+      "decode_rate": 26973.016077170418,
+      "total_tokens": 19,
+      "total_time": 0.0013828277587890625,
+      "device_compute_time": 0.0010299200657755136,
+      "roundtrip_time": 17
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:14:53 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "deee7a93-b3dc-41bd-8737-38b05ec2b2c8",
+      "messages": [
+        {
+          "id": "73d29bec-57a7-4c9b-b15e-61ef8ea7d573",
+          "role": "user",
+          "content": "Reply with exactly one word: OK"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null
+    }
+  },
+  {
+    "label": "response_format-json_object",
+    "status": 200,
+    "ms": 894,
+    "text": "{\n  \"colors\": [\"Blue\", \"Red\"]\n}\n",
+    "stats": {
+      "created_at": 1792926858.8626842,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.008652483113110065,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001466989517211914,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 35,
+      "prefill_rate": 23858.384527872582,
+      "decode_tokens": 13,
+      "decode_rate": 17184.352978254017,
+      "total_tokens": 48,
+      "total_time": 0.0024394989013671875,
+      "device_compute_time": 0.0021720712538808584,
+      "roundtrip_time": 17
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:14:56 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "78beece1-260d-43b7-9bca-0484a7d08deb",
+      "messages": [
+        {
+          "id": "2ca01888-2a74-4411-83b9-1c99ee3984ff",
+          "role": "user",
+          "content": "List two colors. Reply with ONLY a JSON object of the form {\"colors\":[\"...\",\"...\"]} and no other text."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "response_format": {
+        "type": "json_object"
+      }
+    }
+  },
+  {
+    "label": "response_format-json_schema",
+    "status": 200,
+    "ms": 1019,
+    "text": "{\"colors\":[\"Red\",\"Blue\"]}\n",
+    "stats": {
+      "created_at": 1792926862.208339,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.009336063172668219,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0016396045684814453,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 35,
+      "prefill_rate": 21346.6104405991,
+      "decode_tokens": 8,
+      "decode_rate": 18487.29035812672,
+      "total_tokens": 43,
+      "total_time": 0.0024542808532714844,
+      "device_compute_time": 0.0019843110349029303,
+      "roundtrip_time": 19
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:14:59 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "ef721f89-c1b0-4429-8166-dc19d342810a",
+      "messages": [
+        {
+          "id": "6b4ca9ef-06f4-459a-b3af-43bb755434ba",
+          "role": "user",
+          "content": "List two colors. Reply with ONLY a JSON object of the form {\"colors\":[\"...\",\"...\"]} and no other text."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "colors",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "colors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "colors"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "label": "tools",
+    "status": 200,
+    "ms": 898,
+    "text": "I don't have direct access to real-time weather data, but I can suggest a few options to help you find the current weather in Paris:\n\n1. **Google Weather**: Type \"weather Paris\" in Google, and it will show you the current weather conditions and forecast.\n2. **Weather APIs**: You can use a weather API (Application Programming Interface) like OpenWeatherMap or WeatherAPI to get real-time weather data. However, I'm a large language model, I don't have a built-in API to provide this information.\n3. **Online Weather Tools**: Websites like AccuWeather, Weather Underground, or BBC Weather also provide current weather conditions and forecasts for Paris and other locations around the world.\n\nAs of my last update (which was a while ago), I don't have a specific tool or data source to provide the current weather in Paris. But you can try the options above to find the information you're looking for!\n\nWould you like me to help you with anything else?\n",
+    "stats": {
+      "created_at": 1792926902.4864504,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.02065673196921125,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001238107681274414,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 27,
+      "prefill_rate": 21807.47313691508,
+      "decode_tokens": 201,
+      "decode_rate": 15587.595525561615,
+      "total_tokens": 228,
+      "total_time": 0.014385223388671875,
+      "device_compute_time": 0.013207274314481765,
+      "roundtrip_time": 29
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:02 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "d21e4596-96ea-4714-b47b-914e5a7d20a6",
+      "messages": [
+        {
+          "id": "99368b71-7764-49ee-90fe-10a94f08a1e1",
+          "role": "user",
+          "content": "What is the weather in Paris right now? Use the tool if you have one."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "description": "Get current weather for a city",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "tool_choice-required",
+    "status": 200,
+    "ms": 1568,
+    "text": "I'm a large language model, I don't have have access to real-time weather information for specific locations. However, I can suggest a few options for you to find out the current weather in Paris:\n\n1. **Check online weather websites**: You can visit websites like AccuWeather (accuweather.com), Weather Underground (wunderground.com), or OpenWeatherMap (openweathermap.org) to get the current weather conditions in Paris.\n2. **Use a weather app**: If you have a smartphone, you can download a weather app like Dark Sky (now part of Apple), Weather Underground, or The Weather Channel to get real-time weather updates.\n3. **Check Google Search**: You can type \"weather in Paris\" in Google Search to get the current weather conditions in Paris. The results will likely include information from various weather sources, including current temperature, humidity, and forecasts.\n\nPlease note that the weather can change quickly, and the information might not be entirely up-to-date by the time you check. However, these sources usually provide a good estimate of the current weather conditions.\n\nFor the sake of providing some general information, as I don't have real-time access to Parisian weather, I can tell you that Paris is in the Northern Hemisphere, which means it experiences a continental climate with four distinct seasons. The city's temperature can vary greatly between summer (average high of around 22°C/72°F in July) and winter (average low of around 5°C/41°F in January).\n\nIf you need more information or have specific questions, feel free to ask, and I'll do my best to provide general information!\n",
+    "stats": {
+      "created_at": 1792926906.362808,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.031310505932196975,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0011255741119384766,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 19,
+      "prefill_rate": 16880.27451811057,
+      "decode_tokens": 331,
+      "decode_rate": 15559.704387783693,
+      "total_tokens": 350,
+      "total_time": 0.022724390029907227,
+      "device_compute_time": 0.02024215250276029,
+      "roundtrip_time": 41
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:06 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "9138dae2-aa14-4cd7-b782-8a7b671f110e",
+      "messages": [
+        {
+          "id": "2aeeaa73-5998-4ebe-a15d-f418562f958a",
+          "role": "user",
+          "content": "What is the weather in Paris right now?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "description": "Get current weather for a city",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ]
+            }
+          }
+        }
+      ],
+      "tool_choice": "required"
+    }
+  },
+  {
+    "label": "functions-legacy",
+    "status": 200,
+    "ms": 1466,
+    "text": "Unfortunately, I'm a large language model, I don't have real-time access to current weather conditions. However, I can suggest some ways for you to find out the current weather in Paris:\n\n1. **Check a weather website or app**: You can check websites like AccuWeather, Weather.com, or OpenWeatherMap, or download a weather app on your phone, such as Dark Sky or Weather Underground.\n2. **Google search**: Simply type \"Paris weather\" or \"weather in Paris\" and Google will show you the current weather conditions, along with a 5-day forecast.\n3. **Check a local Parisian website or news source**: You can check the official website of the French National Meteorological Service (Météo France) or a local Parisian news source, such as Le Figaro or Liberation, for the latest weather updates.\n\nPlease note that the weather can change rapidly, so it's always a good idea to check multiple sources for the most up-to-date information.\n\nWhat's the weather like in Paris right now, according to your knowledge or intuition?\n",
+    "stats": {
+      "created_at": 1792926909.4589043,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.022185251989867538,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0010745525360107422,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 19,
+      "prefill_rate": 17681.778566674064,
+      "decode_tokens": 219,
+      "decode_rate": 15599.8875038212,
+      "total_tokens": 238,
+      "total_time": 0.015435218811035156,
+      "device_compute_time": 0.013674397254362702,
+      "roundtrip_time": 30
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:09 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "bb44b5b2-cba1-40f8-83d3-e7a15db261d1",
+      "messages": [
+        {
+          "id": "ef868210-f09e-4946-895c-667485a4918c",
+          "role": "user",
+          "content": "What is the weather in Paris right now?"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "functions": [
+        {
+          "name": "get_weather",
+          "description": "Get current weather for a city",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "city"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "temperature-0",
+    "status": 200,
+    "ms": 1013,
+    "text": "OK\n",
+    "stats": {
+      "created_at": 1792926912.200966,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.0054857219802215695,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0008800029754638672,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 17,
+      "prefill_rate": 19318.116499593605,
+      "decode_tokens": 2,
+      "decode_rate": 30393.507246376812,
+      "total_tokens": 19,
+      "total_time": 0.0011942386627197266,
+      "device_compute_time": 0.000917552039027214,
+      "roundtrip_time": 13
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:12 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "3ee7038d-05cd-4379-aecc-1ea9cd474fcb",
+      "messages": [
+        {
+          "id": "3e502b7b-2317-40d1-a656-de522c5d9507",
+          "role": "user",
+          "content": "Reply with exactly one word: OK"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "temperature": 0
+    }
+  },
+  {
+    "label": "seed-1",
+    "status": 200,
+    "ms": 994,
+    "text": "OK\n",
+    "stats": {
+      "created_at": 1792926915.2930124,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.007154603023082018,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0009853839874267578,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 17,
+      "prefill_rate": 17252.157754657634,
+      "decode_tokens": 2,
+      "decode_rate": 26214.4,
+      "total_tokens": 19,
+      "total_time": 0.0014374256134033203,
+      "device_compute_time": 0.0010233419016003609,
+      "roundtrip_time": 16
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:15 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "f5abc429-cbfb-4ac3-8343-eb9decc0f48b",
+      "messages": [
+        {
+          "id": "0d39dabf-a111-4796-9d67-089d2b465d32",
+          "role": "user",
+          "content": "Reply with exactly one word: OK"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "seed": 1
+    }
+  },
+  {
+    "label": "max_tokens-10",
+    "status": 200,
+    "ms": 1453,
+    "text": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50\n",
+    "stats": {
+      "created_at": 1792926918.9368186,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.017795857973396778,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.001142740249633789,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 25,
+      "prefill_rate": 21877.237638222407,
+      "decode_tokens": 149,
+      "decode_rate": 15612.853402618168,
+      "total_tokens": 174,
+      "total_time": 0.011001348495483398,
+      "device_compute_time": 0.010270543862134218,
+      "roundtrip_time": 27
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:18 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "44aa2e00-e4ad-485c-96c1-16f455d70193",
+      "messages": [
+        {
+          "id": "fa6e66b3-1337-4ed1-af3d-daea216aebe5",
+          "role": "user",
+          "content": "Count from 1 to 50, comma separated, no other text."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "max_tokens": 10
+    }
+  },
+  {
+    "label": "stop-F",
+    "status": 200,
+    "ms": 1192,
+    "text": "A B C D E F G H I J K L M N O P\n",
+    "stats": {
+      "created_at": 1792926921.9876006,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.009427580051124096,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0017254352569580078,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 38,
+      "prefill_rate": 22023.428492469255,
+      "decode_tokens": 17,
+      "decode_rate": 16683.006083294338,
+      "total_tokens": 55,
+      "total_time": 0.0031180381774902344,
+      "device_compute_time": 0.0025880506727844477,
+      "roundtrip_time": 18
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:21 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "2880d0ac-a8ea-4f71-8f03-751f6dda052d",
+      "messages": [
+        {
+          "id": "172e0aed-9fe8-4e1b-be6b-83d61de122b7",
+          "role": "user",
+          "content": "Write the alphabet letters A B C D E F G H I J K L M N O P, space separated, no other text."
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "stop": [
+        "F"
+      ]
+    }
+  },
+  {
+    "label": "stream-true",
+    "status": 200,
+    "ms": 887,
+    "text": "OK\n",
+    "stats": {
+      "created_at": 1792926924.8873518,
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 0.006807029014453292,
+      "logprobs": null,
+      "topk": 8,
+      "ttft": 0.0009856224060058594,
+      "reason": "termination token 128009/<|eot_id|> detected",
+      "status": 0,
+      "prefill_tokens": 17,
+      "prefill_rate": 17247.984518626028,
+      "decode_tokens": 2,
+      "decode_rate": 25811.10153846154,
+      "total_tokens": 19,
+      "total_time": 0.0013935565948486328,
+      "device_compute_time": 0.0010256640380248427,
+      "roundtrip_time": 16
+    },
+    "failBody": "",
+    "http": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "date": "Sun, 25 Oct 2026 11:15:24 GMT",
+        "content-type": "text/event-stream; charset=utf-8",
+        "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+        "cache-control": "no-cache, no-transform",
+        "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "x-frame-options": "DENY",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "request": {
+      "id": "d0151c3c-96e6-41a6-b14b-e09b072ead57",
+      "messages": [
+        {
+          "id": "e2e7ceef-695e-4430-8616-d645aae77937",
+          "role": "user",
+          "content": "Reply with exactly one word: OK"
+        }
+      ],
+      "chatOptions": {
+        "selectedModel": "llama3.1-8B",
+        "systemPrompt": "",
+        "topK": 8
+      },
+      "attachment": null,
+      "stream": true
+    }
+  }
+]

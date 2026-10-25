@@ -1,0 +1,77 @@
+{
+  "label": "response_format-json_schema",
+  "status": 200,
+  "ms": 1019,
+  "text": "{\"colors\":[\"Red\",\"Blue\"]}\n",
+  "stats": {
+    "created_at": 1792926862.208339,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.009336063172668219,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0016396045684814453,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 35,
+    "prefill_rate": 21346.6104405991,
+    "decode_tokens": 8,
+    "decode_rate": 18487.29035812672,
+    "total_tokens": 43,
+    "total_time": 0.0024542808532714844,
+    "device_compute_time": 0.0019843110349029303,
+    "roundtrip_time": 19
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:14:59 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.233.75.0",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "ef721f89-c1b0-4429-8166-dc19d342810a",
+    "messages": [
+      {
+        "id": "6b4ca9ef-06f4-459a-b3af-43bb755434ba",
+        "role": "user",
+        "content": "List two colors. Reply with ONLY a JSON object of the form {\"colors\":[\"...\",\"...\"]} and no other text."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "colors",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "colors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "colors"
+          ]
+        }
+      }
+    }
+  }
+}

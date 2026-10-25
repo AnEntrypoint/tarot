@@ -1,0 +1,86 @@
+[
+  {
+    "id": "x01",
+    "hypothesis": "a filled example plus a null-guard removes the fabricated attributions that v08 and v10 produced",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\",\"attr\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. attr = Golden Dawn attribution or null. Omit any link you cannot support.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"the Tower sits between a truce and a beginning\"}],\"read\":\"A truce held by force meets a structure that cannot stand, leaving one seed.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "x02",
+    "hypothesis": "dropping the attribution field entirely is the leanest useful shape, but an empty template may still be copied verbatim as v13 was",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key = core meaning, <=8 words. read <= 40 words.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "x03",
+    "hypothesis": "same request as x02: measures run-to-run stability of the shape",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key = core meaning, <=8 words. read <= 40 words.",
+    "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups"
+  },
+  {
+    "id": "x04",
+    "hypothesis": "enumerated link kinds force correlation diversity that free-form links miss",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\":\"suit|rank|element|major|arc\",\"detail\"}],\"read\"}. key <=8 words. read <= 40 words.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"the Tower sits between a truce and a beginning\"}],\"read\":\"A truce held by force meets a structure that cannot stand, leaving one seed.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  },
+  {
+    "id": "x05",
+    "hypothesis": "an explicit line structure beats a word count for terse prose",
+    "prompt": "3-card RWS, Situation/Action/Outcome: Eight of Cups, The Hermit, Six of Cups. Output exactly 3 lines 'card - meaning', then 3 lines 'link: ...' naming the suit, the rank movement and the element relation. <=90 words."
+  },
+  {
+    "id": "x06",
+    "hypothesis": "the same line structure with a tighter bound",
+    "prompt": "3-card RWS S/A/O: Eight of Cups, The Hermit, Six of Cups. Exactly 3 lines 'card - meaning', then 3 'link: ...' lines (suit, rank movement, element). <=60 words."
+  },
+  {
+    "id": "x07",
+    "hypothesis": "repeating the round-1 prose winner measures prose determinism",
+    "prompt": "3-card RWS: 8 of Cups (S), The Hermit (A), 6 of Cups (O). Waite meaning + element/attribution per card, then suit/rank links. <=70 words."
+  },
+  {
+    "id": "x08",
+    "hypothesis": "the filled-example JSON shape with no attribution field is the leanest structured form",
+    "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\":\"suit|rank|element|major|arc\",\"detail\"}],\"read\"}. key <=8 words. read <= 25 words.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"},{\"kind\":\"major\",\"detail\":\"the Tower sits between a truce and a beginning\"}],\"read\":\"A truce held by force meets a structure that cannot stand, leaving one seed.\"}"
+      },
+      {
+        "role": "user",
+        "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "label": "det-2",
+  "status": 200,
+  "ms": 907,
+  "text": "Red, Blue, Yellow\n",
+  "stats": {
+    "created_at": 1792927063.599848,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.006563356029801071,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0012028217315673828,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 22,
+    "prefill_rate": 18290.32467789891,
+    "decode_tokens": 6,
+    "decode_rate": 20712.612345679012,
+    "total_tokens": 28,
+    "total_time": 0.0018148422241210938,
+    "device_compute_time": 0.0014186091138981283,
+    "roundtrip_time": 15
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:43 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "ba74c07a-9f56-484e-8214-4dc32bde8de1",
+    "messages": [
+      {
+        "id": "26ce53e9-047e-4124-8bf2-f0045851b50f",
+        "role": "user",
+        "content": "Name three primary colors, comma separated, no other text."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

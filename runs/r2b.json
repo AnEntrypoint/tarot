@@ -1,0 +1,329 @@
+{
+  "ranAt": "2026-10-25T11:30:39.657Z",
+  "notices": [],
+  "results": [
+    {
+      "id": "y01",
+      "hypothesis": "an explicit completeness guard stops the silent third-card drop that made x08 short",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 25 words. cards must contain exactly one entry for every position, all three always present.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"}],\"read\":\"A truce held by force meets a structure that cannot stand.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 1032,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"a final goodbye, the journey continues\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"key\":\"a wise one, a guide in the dark\"},{\"pos\":\"O\",\"name\":\"Six of Cups\",\"key\":\"a joyful childhood treasure box\"}],\"links\":[{\"kind\":\"suggestion\",\"detail\":\"let go of the past to move forward, guided by wisdom\"}],\"read\":\"a final goodbye, the journey continues, guided in the dark by a wise and joyful heart.\"}\n",
+      "chars": 431,
+      "tokens": 306,
+      "decodeRate": 15814.541715225887,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "key": "a final goodbye, the journey continues"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "key": "a wise one, a guide in the dark"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups",
+            "key": "a joyful childhood treasure box"
+          }
+        ],
+        "links": [
+          {
+            "kind": "suggestion",
+            "detail": "let go of the past to move forward, guided by wisdom"
+          }
+        ],
+        "read": "a final goodbye, the journey continues, guided in the dark by a wise and joyful heart."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "y02",
+      "hypothesis": "a Wands example (no suit or rank overlap) stops the positional vocabulary bleed that gave Eight of Cups the example key's truce",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 25 words. cards must contain exactly one entry for every position, all three always present.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Three of Wands A=Eight of Wands O=Ten of Wands"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Three of Wands\",\"key\":\"waiting for the ships\"},{\"pos\":\"A\",\"name\":\"Eight of Wands\",\"key\":\"many messages at once\"},{\"pos\":\"O\",\"name\":\"Ten of Wands\",\"key\":\"a load carried to the end\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Wands three to ten: a spark becomes a burden\"}],\"read\":\"A wait, a rush of news, and a load taken up.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 3446,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"a journey ends in a place that used to be home\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"key\":\"a wise man who is not in this place now\"},{\"pos\":\"O\",\"name\":\"Six of Cups\",\"key\":\"a box full of memories\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Cups three to ten: emotions and memories\"}],\"read\":\"A home left, a wise man not in view, and a memory box full of tears and laughter too.\"}\n",
+      "chars": 419,
+      "tokens": 319,
+      "decodeRate": 15805.065811655042,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "key": "a journey ends in a place that used to be home"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "key": "a wise man who is not in this place now"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups",
+            "key": "a box full of memories"
+          }
+        ],
+        "links": [
+          {
+            "kind": "suit",
+            "detail": "Cups three to ten: emotions and memories"
+          }
+        ],
+        "read": "A home left, a wise man not in view, and a memory box full of tears and laughter too."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "y03",
+      "hypothesis": "dropping the generated key field entirely removes the corruptible field and leaves only the synthesis work",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. read <= 30 words. cards must contain exactly one entry for every position, all three always present. kind is one of suit, rank, element, major, arc.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Three of Wands A=Eight of Wands O=Ten of Wands"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Three of Wands\"},{\"pos\":\"A\",\"name\":\"Eight of Wands\"},{\"pos\":\"O\",\"name\":\"Ten of Wands\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Wands throughout: one fire from start to finish\"}],\"read\":\"A wait, a rush of news, and a load taken up.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 3899,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\"},{\"pos\":\"A\",\"name\":\"The Hermit\"},{\"pos\":\"O\",\"name\":\"Six of Cups\"}],\"links\":[{\"kind\":\"major\",\"detail\":\"Transitioning from a place of melancholy to contemplation, from nostalgia to introspection.\"}],\"read\":\"A melancholic escape, an introspective pause, a nostalgic reflection.\"}\n",
+      "chars": 321,
+      "tokens": 268,
+      "decodeRate": 15870.232228160621,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups"
+          }
+        ],
+        "links": [
+          {
+            "kind": "major",
+            "detail": "Transitioning from a place of melancholy to contemplation, from nostalgia to introspection."
+          }
+        ],
+        "read": "A melancholic escape, an introspective pause, a nostalgic reflection."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "y04",
+      "hypothesis": "requiring each link to name the cards it joins raises correlation specificity",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. Each detail must name the two cards it relates. read <= 30 words. cards must contain exactly one entry for every position, all three always present. kind is one of suit, rank, element, major, arc.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Three of Wands A=Eight of Wands O=Ten of Wands"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Three of Wands\"},{\"pos\":\"A\",\"name\":\"Eight of Wands\"},{\"pos\":\"O\",\"name\":\"Ten of Wands\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Wands throughout: one fire from start to finish\"},{\"kind\":\"rank\",\"detail\":\"Three to Eight to Ten climbs from a spark to a load\"}],\"read\":\"A wait, a rush of news, and a load taken up.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 2536,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\"},{\"pos\":\"A\",\"name\":\"The Hermit\"},{\"pos\":\"O\",\"name\":\"Six of Cups\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Cups of sorrow, cups of contemplation, cups of childhood\"},{\"kind\":\"rank\",\"detail\":\"Eight to Hermit to Six falls from loss to reflection\"},{\"kind\":\"element\",\"detail\":\"Water, earth, and air, a watery depth, a hermit's air\"}],\"read\":\"Six of Cups brings back a memory of sorrow.\"}\n",
+      "chars": 423,
+      "tokens": 330,
+      "decodeRate": 15674.71481959189,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups"
+          }
+        ],
+        "links": [
+          {
+            "kind": "suit",
+            "detail": "Cups of sorrow, cups of contemplation, cups of childhood"
+          },
+          {
+            "kind": "rank",
+            "detail": "Eight to Hermit to Six falls from loss to reflection"
+          },
+          {
+            "kind": "element",
+            "detail": "Water, earth, and air, a watery depth, a hermit's air"
+          }
+        ],
+        "read": "Six of Cups brings back a memory of sorrow."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    },
+    {
+      "id": "y05",
+      "hypothesis": "the round-2a structured winner tightened: completeness plus a minimum of three links",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 40 words. cards must contain exactly one entry for every position, all three always present. Give at least 3 links. kind is one of suit, rank, element, major, arc.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"}],\"read\":\"A truce held by force meets a structure that cannot stand.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 3700,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"a search for what is left\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Cups: the heart's desire turns to love\"}},{\"kind\":\"rank\",\"detail\":\"Eight of Cups: the journey is long and hard, but one must move on\"}],\"read\":\"a search for what is left is not always easy, but one must keep going.\"}\n",
+      "chars": 341,
+      "tokens": 307,
+      "decodeRate": 15860.147052644847,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "y06",
+      "hypothesis": "same request as y05: run-to-run stability of the current best structured shape",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"key\"}],\"links\":[{\"kind\",\"detail\"}],\"read\"}. key <=8 words. read <= 40 words. cards must contain exactly one entry for every position, all three always present. Give at least 3 links. kind is one of suit, rank, element, major, arc.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "S=Two of Swords A=The Tower O=Ace of Pentacles"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Two of Swords\",\"key\":\"a truce held by force\"},{\"pos\":\"A\",\"name\":\"The Tower\",\"key\":\"the false structure falls\"},{\"pos\":\"O\",\"name\":\"Ace of Pentacles\",\"key\":\"a single seed offered\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Pentacles: air becomes matter\"}],\"read\":\"A truce held by force meets a structure that cannot stand.\"}"
+        },
+        {
+          "role": "user",
+          "content": "S=Eight of Cups A=The Hermit O=Six of Cups"
+        }
+      ],
+      "latencyMs": 4177,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\",\"key\":\"the last goodbye\"},{\"pos\":\"A\",\"name\":\"The Hermit\",\"key\":\"the quiet guardian seeks\"},{\"pos\":\"O\",\"name\":\"Six of Cups\",\"key\":\"a surprise awaits you\"}],\"links\":[{\"kind\":\"suit\",\"detail\":\"Swords to Cups: emotions flow from heart to heart\"},{\"kind\":\"suit\",\"detail\":\"Pentacles to Cups: matter becomes form\"},{\"kind\":\"suit\",\"detail\":\"Wands to Cups: flame becomes water\"}],\"read\":\"The last goodbye meets the quiet guardian who seeks the truth.\"}\n",
+      "chars": 487,
+      "tokens": 342,
+      "decodeRate": 15774.22751752565,
+      "json": {
+        "cards": [
+          {
+            "pos": "S",
+            "name": "Eight of Cups",
+            "key": "the last goodbye"
+          },
+          {
+            "pos": "A",
+            "name": "The Hermit",
+            "key": "the quiet guardian seeks"
+          },
+          {
+            "pos": "O",
+            "name": "Six of Cups",
+            "key": "a surprise awaits you"
+          }
+        ],
+        "links": [
+          {
+            "kind": "suit",
+            "detail": "Swords to Cups: emotions flow from heart to heart"
+          },
+          {
+            "kind": "suit",
+            "detail": "Pentacles to Cups: matter becomes form"
+          },
+          {
+            "kind": "suit",
+            "detail": "Wands to Cups: flame becomes water"
+          }
+        ],
+        "read": "The last goodbye meets the quiet guardian who seeks the truth."
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards",
+        "links",
+        "read"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "b1",
+    "hypothesis": "draw b (all Majors, so neither rule applies): the template must answer 'not supported' when the rule does not apply",
+    "systemPrompt": "Facts:\nS The Fool | Major 0\nA The Tower | Major XVI\nO The Star | Major XVII\n\nRules:\nR1 suit-repeat: applies only if two cards share a suit.\nR2 major-outranks-minor: applies only if a Major sits with Minors.",
+    "prompt": "Draw: The Fool (S), The Tower (A), The Star (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "b2",
+    "hypothesis": "draw b (all Majors, so neither rule applies): the template must answer 'not supported' when the rule does not apply",
+    "systemPrompt": "Facts:\nS The Fool | Major 0\nA The Tower | Major XVI\nO The Star | Major XVII\n\nRules:\nR1 suit-repeat: applies only if two cards share a suit.\nR2 major-outranks-minor: applies only if a Major sits with Minors.",
+    "prompt": "Draw: The Fool (S), The Tower (A), The Star (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "c1",
+    "hypothesis": "draw c (three different suits, no Major, so neither rule applies): the template must answer 'not supported' when the rule does not apply",
+    "systemPrompt": "Facts:\nS Five of Wands | Wands | rank 5 | Fire\nA Three of Swords | Swords | rank 3 | Air\nO Seven of Pentacles | Pentacles | rank 7 | Earth\n\nRules:\nR1 suit-repeat: applies only if two cards share a suit.\nR2 major-outranks-minor: applies only if a Major sits with Minors.",
+    "prompt": "Draw: Five of Wands (S), Three of Swords (A), Seven of Pentacles (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "c2",
+    "hypothesis": "draw c (three different suits, no Major, so neither rule applies): the template must answer 'not supported' when the rule does not apply",
+    "systemPrompt": "Facts:\nS Five of Wands | Wands | rank 5 | Fire\nA Three of Swords | Swords | rank 3 | Air\nO Seven of Pentacles | Pentacles | rank 7 | Earth\n\nRules:\nR1 suit-repeat: applies only if two cards share a suit.\nR2 major-outranks-minor: applies only if a Major sits with Minors.",
+    "prompt": "Draw: Five of Wands (S), Three of Swords (A), Seven of Pentacles (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "d1",
+    "hypothesis": "draw d (two Pentacles with one Major, so both rules apply): the template must answer 'not supported' when the rule does not apply",
+    "systemPrompt": "Facts:\nS Queen of Pentacles | Pentacles | court | Earth\nA King of Pentacles | Pentacles | court | Earth\nO The Moon | Major XVIII\n\nRules:\nR1 suit-repeat: applies only if two cards share a suit.\nR2 major-outranks-minor: applies only if a Major sits with Minors.",
+    "prompt": "Draw: Queen of Pentacles (S), King of Pentacles (A), The Moon (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  },
+  {
+    "id": "d2",
+    "hypothesis": "draw d (two Pentacles with one Major, so both rules apply): the template must answer 'not supported' when the rule does not apply",
+    "systemPrompt": "Facts:\nS Queen of Pentacles | Pentacles | court | Earth\nA King of Pentacles | Pentacles | court | Earth\nO The Moon | Major XVIII\n\nRules:\nR1 suit-repeat: applies only if two cards share a suit.\nR2 major-outranks-minor: applies only if a Major sits with Minors.",
+    "prompt": "Draw: Queen of Pentacles (S), King of Pentacles (A), The Moon (O).\nFor each rule write one line exactly 'R<n>: supported|not supported - <reason in <=12 words>'. Then 'READ: ' plus one sentence of at most 25 words."
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "deck": "Rider-Waite-Smith",
+  "spread": ["Situation", "Action", "Outcome"],
+  "question": "What should I understand about my current situation, what should I do, and where does it lead?",
+  "cards": [
+    { "position": "Situation", "card": "Eight of Cups", "orientation": "upright" },
+    { "position": "Action", "card": "The Hermit", "orientation": "upright" },
+    { "position": "Outcome", "card": "Six of Cups", "orientation": "upright" }
+  ],
+  "why_this_draw": "Two Cups (Water) bracketing a Major (Hermit IX, Virgo/earth) gives real correlation surface: suit repetition, an 8-9-6 rank movement, an element sandwich, and a nostalgia/leaving/inward theme that literature can be checked against."
+}

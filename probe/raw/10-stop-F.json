@@ -1,0 +1,60 @@
+{
+  "label": "stop-F",
+  "status": 200,
+  "ms": 1192,
+  "text": "A B C D E F G H I J K L M N O P\n",
+  "stats": {
+    "created_at": 1792926921.9876006,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.009427580051124096,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0017254352569580078,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 38,
+    "prefill_rate": 22023.428492469255,
+    "decode_tokens": 17,
+    "decode_rate": 16683.006083294338,
+    "total_tokens": 55,
+    "total_time": 0.0031180381774902344,
+    "device_compute_time": 0.0025880506727844477,
+    "roundtrip_time": 18
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:15:21 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "2880d0ac-a8ea-4f71-8f03-751f6dda052d",
+    "messages": [
+      {
+        "id": "172e0aed-9fe8-4e1b-be6b-83d61de122b7",
+        "role": "user",
+        "content": "Write the alphabet letters A B C D E F G H I J K L M N O P, space separated, no other text."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null,
+    "stop": [
+      "F"
+    ]
+  }
+}

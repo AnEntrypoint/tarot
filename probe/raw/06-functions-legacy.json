@@ -1,0 +1,74 @@
+{
+  "label": "functions-legacy",
+  "status": 200,
+  "ms": 1466,
+  "text": "Unfortunately, I'm a large language model, I don't have real-time access to current weather conditions. However, I can suggest some ways for you to find out the current weather in Paris:\n\n1. **Check a weather website or app**: You can check websites like AccuWeather, Weather.com, or OpenWeatherMap, or download a weather app on your phone, such as Dark Sky or Weather Underground.\n2. **Google search**: Simply type \"Paris weather\" or \"weather in Paris\" and Google will show you the current weather conditions, along with a 5-day forecast.\n3. **Check a local Parisian website or news source**: You can check the official website of the French National Meteorological Service (Météo France) or a local Parisian news source, such as Le Figaro or Liberation, for the latest weather updates.\n\nPlease note that the weather can change rapidly, so it's always a good idea to check multiple sources for the most up-to-date information.\n\nWhat's the weather like in Paris right now, according to your knowledge or intuition?\n",
+  "stats": {
+    "created_at": 1792926909.4589043,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.022185251989867538,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0010745525360107422,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 19,
+    "prefill_rate": 17681.778566674064,
+    "decode_tokens": 219,
+    "decode_rate": 15599.8875038212,
+    "total_tokens": 238,
+    "total_time": 0.015435218811035156,
+    "device_compute_time": 0.013674397254362702,
+    "roundtrip_time": 30
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:15:09 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "bb44b5b2-cba1-40f8-83d3-e7a15db261d1",
+    "messages": [
+      {
+        "id": "ef868210-f09e-4946-895c-667485a4918c",
+        "role": "user",
+        "content": "What is the weather in Paris right now?"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null,
+    "functions": [
+      {
+        "name": "get_weather",
+        "description": "Get current weather for a city",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "city"
+          ]
+        }
+      }
+    ]
+  }
+}

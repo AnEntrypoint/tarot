@@ -1,0 +1,74 @@
+{
+  "label": "rf-json_schema-nopro",
+  "status": 200,
+  "ms": 1080,
+  "text": "The sky appears as a brilliant blue on a clear day, but its color can change to gray, white, or other hues depending on the time of day, weather conditions, and atmospheric phenomena such as sunrise, sunset, or pollution.\n",
+  "stats": {
+    "created_at": 1792927168.7519028,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.010739642893895507,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0010945796966552734,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 21,
+    "prefill_rate": 19185.4463079939,
+    "decode_tokens": 48,
+    "decode_rate": 16022.80875447672,
+    "total_tokens": 69,
+    "total_time": 0.004453420639038086,
+    "device_compute_time": 0.0037521400954574347,
+    "roundtrip_time": 19
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:20:05 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "fb019aad-59a7-496a-9ae5-fc5dc9385f8d",
+    "messages": [
+      {
+        "id": "eaca7be1-c42a-466b-be2a-c51a29a3da2b",
+        "role": "user",
+        "content": "What color is the sky? Answer in a sentence."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "sky",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "color"
+          ]
+        }
+      }
+    }
+  }
+}

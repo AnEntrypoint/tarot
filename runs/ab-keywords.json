@@ -1,0 +1,119 @@
+[
+ {
+  "caps": 2,
+  "draw": "The Magician|The Emperor|The Empress",
+  "sysChars": 303,
+  "replyChars": 689,
+  "tokens": 351,
+  "ms": 2394,
+  "usable": false,
+  "echo": [
+   "Situation",
+   "Action",
+   "Outcome"
+  ],
+  "invented": [
+   "Strength"
+  ],
+  "sentences": {
+   "Situation": "The Magician | Major 1 | GD: The Magus of Power, Mercury | Waite: skill, diplomacy",
+   "Action": "The Emperor | Major 4 | Fire | GD: Sun of the Morning, chief among the Mighty, Aries | Waite: stability, power",
+   "Outcome": "The Empress | Major 3 | GD: The Daughter of the Mighty Ones, Venus | Waite: fruitfulness, action"
+  },
+  "reading": "The draw suggests a harmonious balance of skill, power, and nurturing energy."
+ },
+ {
+  "caps": null,
+  "draw": "The Magician|The Emperor|The Empress",
+  "sysChars": 440,
+  "replyChars": 413,
+  "tokens": 307,
+  "ms": 2110,
+  "usable": false,
+  "echo": [
+   "Action",
+   "Outcome"
+  ],
+  "invented": [],
+  "sentences": {
+   "Situation": "Skill, diplomacy, address, subtlety, self-confidence, will are qualities of the Magician.",
+   "Action": "The Emperor represents stability, power, protection, realization, a great person in context.",
+   "Outcome": "The Empress signifies fruitfulness, action, initiative, length of days, the unknown, clandestine."
+  },
+  "reading": "A balance of skill, power, and fruitfulness may be at play in the situation."
+ },
+ {
+  "caps": 2,
+  "draw": "Queen of Cups|Ten of Swords|The Hanged Man",
+  "sysChars": 508,
+  "replyChars": 312,
+  "tokens": 308,
+  "ms": 4272,
+  "usable": false,
+  "echo": [
+   "Situation"
+  ],
+  "invented": [],
+  "sentences": {
+   "Situation": "The Queen of Cups embodies a woman of equivocal character, good and fair.",
+   "Action": "The Ten of Swords reversed indicates victory and profit for a soldier.",
+   "Outcome": "The Hanged Man reversed symbolizes selfishness, being detached from the crowd."
+  },
+  "reading": "The draw suggests a woman's emotional turmoil and a need to break free."
+ },
+ {
+  "caps": null,
+  "draw": "Queen of Cups|Ten of Swords|The Hanged Man",
+  "sysChars": 600,
+  "replyChars": 351,
+  "tokens": 333,
+  "ms": 2779,
+  "usable": true,
+  "echo": [],
+  "invented": [],
+  "sentences": {
+   "Situation": "S Queen of Cups is a woman with good, fair, honest, and loving character traits.",
+   "Action": "A Ten of Swords reversed indicates victory and consequent fortune for a soldier.",
+   "Outcome": "O The Hanged Man reversed represents selfishness in the crowd's body politic."
+  },
+  "reading": "The draw combines a nurturing figure with a victorious soldier and a self-centered individual."
+ },
+ {
+  "caps": 2,
+  "draw": "Eight of Swords|Judgement|Page of Cups",
+  "sysChars": 529,
+  "replyChars": 944,
+  "tokens": 465,
+  "ms": 3518,
+  "usable": false,
+  "echo": [
+   "Situation",
+   "Action",
+   "Outcome"
+  ],
+  "invented": [],
+  "sentences": {
+   "Situation": "Eight of Swords | Swords rank 8 | Air | GD: Shortened Force, Jupiter in Gemini | Waite: for a woman, scandal spread in her respect, bad news, violent chagrin",
+   "Action": "Judgement | Major 20 | Fire | GD: The Spirit of the Primal Fire, Spirit and Fire | Waite: change of position, renewal",
+   "Outcome": "Page of Cups (reversed) | Cups rank Page | Water | GD: The Princess of the Waters: the Lotus of the Palace of the Floods, Quadrant of the heavens around Kether (Earth of Water) | Waite: obstacles of all kinds, taste, inclination, attachment"
+  },
+  "reading": "With these cards, she's navigating a scandal, change, and obstacles, requiring resilience and self-reflection."
+ },
+ {
+  "caps": null,
+  "draw": "Eight of Swords|Judgement|Page of Cups",
+  "sysChars": 649,
+  "replyChars": 396,
+  "tokens": 344,
+  "ms": 4673,
+  "usable": true,
+  "echo": [],
+  "invented": [],
+  "sentences": {
+   "Situation": "Sense of being trapped or limited by one's circumstances feels oppressive and suffocating always.",
+   "Action": "Major change of position in life brings renewal and a new outcome soon.",
+   "Outcome": "Obstacles and obstacles seem to multiply, hindering progress and causing great anxiety always."
+  },
+  "reading": "The draw suggests a complex interplay of feelings: trapped, renewed, and hindered, with uncertainty looming large."
+ }
+]

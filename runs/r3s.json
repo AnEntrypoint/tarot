@@ -1,0 +1,135 @@
+{
+  "ranAt": "2026-10-25T11:34:26.277Z",
+  "notices": [],
+  "results": [
+    {
+      "id": "z01",
+      "hypothesis": "facts injected in the system prompt with links as card pairs stops the fabricated suit correlations seen in y06",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. detail <= 15 words. read <= 30 words.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 2498,
+      "reply": "{\"cards\":[{\"pos\":\"Eight of Cups\",\"name\":\"Eight of Cups\",\"given\":\"abandonment\",\"element\":\"water\",\"suit\":\"cups\",\"rank\":\"8\",\"major\":\"VII\",\"arc\":\"abandoned success\",\"detail\":null,\"keywords\":\"abandonment, departure, sorrow\"},{\"pos\":\"The Hermit\",\"name\":\"The Hermit\",\"given\":\"guidance\",\"element\":\"earth\",\"major\":\"IX\",\"rank\":\"9\",\"suit\":\"major\",\"keywords\":\"solitude, guidance, search\"},{\"pos\":\"Six of Cups\",\"name\":\"Six of Cups\",\"given\":\"pleasure\",\"element\":\"water\",\"suit\":\"cups\",\"rank\":\"6\",\"major\":\"III\",\"arc\":\"memory\",\"detail\":null,\"keywords\":\"memory, childhood, gift\"}]}\n",
+      "chars": 564,
+      "tokens": 370,
+      "decodeRate": 15756.05863144197,
+      "json": {
+        "cards": [
+          {
+            "pos": "Eight of Cups",
+            "name": "Eight of Cups",
+            "given": "abandonment",
+            "element": "water",
+            "suit": "cups",
+            "rank": "8",
+            "major": "VII",
+            "arc": "abandoned success",
+            "detail": null,
+            "keywords": "abandonment, departure, sorrow"
+          },
+          {
+            "pos": "The Hermit",
+            "name": "The Hermit",
+            "given": "guidance",
+            "element": "earth",
+            "major": "IX",
+            "rank": "9",
+            "suit": "major",
+            "keywords": "solitude, guidance, search"
+          },
+          {
+            "pos": "Six of Cups",
+            "name": "Six of Cups",
+            "given": "pleasure",
+            "element": "water",
+            "suit": "cups",
+            "rank": "6",
+            "major": "III",
+            "arc": "memory",
+            "detail": null,
+            "keywords": "memory, childhood, gift"
+          }
+        ]
+      },
+      "jsonValid": true,
+      "topLevelKeys": [
+        "cards"
+      ]
+    },
+    {
+      "id": "z02",
+      "hypothesis": "requiring exactly three links, one per kind, raises correlation count without inviting fabrication",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. Give exactly 3 links, each a different kind. detail <= 15 words. read <= 30 words.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 2074,
+      "reply": "{\"cards\":[{\"pos\":\"S\",\"name\":\"Eight of Cups\"},{\"pos\":\"A\",\"name\":\"The Hermit\"},{\"pos\":\"O\",\"name\":\"Six of Cups\"}],\"links\":[{\"kind\":\"suit\",\"from\":\"S\",\"to\":\"A\",\"detail\":\"abandoned success and search for guidance\"}],\"links\":[{\"kind\":\"rank\",\"from\":\"S\",\"to\":\"O\",\"detail\":\"higher rank to same suit\"}],\"links\":[{\"kind\":\"element\",\"from\":\"O\",\"to\":\"S\",\"detail\":\"same element and opposite direction\"}]}.\n",
+      "chars": 390,
+      "tokens": 335,
+      "decodeRate": 15815.848886382859,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "z03",
+      "hypothesis": "facts in the user turn beside the draw work as well as facts in the system prompt",
+      "topK": 8,
+      "systemPrompt": "JSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. detail <= 15 words. read <= 30 words.",
+      "prompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nDraw: S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 3300,
+      "reply": "The cards drawn are the 8 of Cups, The Hermit, and the 6 of Cups.\n",
+      "chars": 66,
+      "tokens": 241,
+      "decodeRate": 16650.070010826417,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "z04",
+      "hypothesis": "an explicit ban on naming anything not given is what actually suppresses fabrication",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. NEVER name a suit, card, planet, sign or number that is not in the facts above. detail <= 15 words. read <= 30 words.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 3090,
+      "reply": "Here are the requested connections and descriptions:\n\n**Connections**\n\n* Eight of Cups (S) to The Hermit (A): \"A melancholy departure from pleasure to solitude\" ($12)\n* Eight of Cups (S) to Six of Cups (O): \"A sorrowful departure from memory and pleasure\" ($13)\n* Six of Cups (O) to The Hermit (A): \"A nostalgic search for guidance from solitude\" ($10)\n\n**Details**\n\n* S (Eight of Cups): A card of abandonment, departure, and sorrow, with Saturn in Pisces as the Lord of Abandoned Success.\n* A (The Hermit): A card of solitude, guidance, and search, with The Prophet of the Eternal as the Lord of Guidance.\n* O (Six of Cups): A card of memory, childhood, and gift, with Sun in Scorpio as the Lord of Pleasure.\n\n**Read**\n\n* The Eight of Cups suggests a departure from a situation that brings pleasure, into one that may be less enjoyable or more serious. This could be a metaphor for leaving a relationship, a job, or a hobby that no longer serves us. (25)\n* The Hermit is a card of introspection and wisdom, often indicating a need for solitude or guidance. This card can also suggest a search for answers or direction in life. (28)\n* The Six of Cups is a nostalgic and sentimental card, associated with memories of childhood and times past. It can represent a gift or a legacy from one's past, or a longing for a bygone era. (20)\n",
+      "chars": 1331,
+      "tokens": 539,
+      "decodeRate": 15681.82585372084,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "z05",
+      "hypothesis": "with the facts given, terse prose works as well as JSON",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nUse only the facts given above. Do not name any other suit, card, planet or sign.",
+      "prompt": "Draw: S=Eight of Cups A=The Hermit O=Six of Cups\nExplain in <=80 words. Name the suit relation, the rank relation and the element relation explicitly.",
+      "latencyMs": 3142,
+      "reply": "The Eight of Cups (S) relates to the Six of Cups (O) through a rank difference of 2, indicating an evolutionary connection between two cups cards. The Hermit (A) is the Major Arcana card that relates most closely with the Eight of Cups, sharing a Water element with it and influencing its theme of emotional change and separation.\n",
+      "chars": 331,
+      "tokens": 245,
+      "decodeRate": 15851.65545115742,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    },
+    {
+      "id": "z06",
+      "hypothesis": "same request as z01: determinism of the facts-injected shape",
+      "topK": 8,
+      "systemPrompt": "Facts:\nS Eight of Cups | Cups | rank 8 | Water | GD: Saturn in Pisces, Lord of Abandoned Success | keywords: abandonment, departure, sorrow\nA The Hermit | Major IX | Virgo | Earth | GD: The Prophet of the Eternal | keywords: solitude, guidance, search\nO Six of Cups | Cups | rank 6 | Water | GD: Sun in Scorpio, Lord of Pleasure | keywords: memory, childhood, gift\n\nJSON only: {\"cards\":[{\"pos\",\"name\",\"given\"}],\"links\":[{\"kind\",\"from\",\"to\",\"detail\"}],\"read\"}. kind is one of suit, rank, element, major, arc. from and to are the pos letters of the two cards the link joins. Use only the facts given above. Do not name any other suit, card, planet or sign. detail <= 15 words. read <= 30 words.",
+      "prompt": "S=Eight of Cups A=The Hermit O=Six of Cups",
+      "latencyMs": 4048,
+      "reply": "Here are the links according to the given facts:\n\n{\"links\":[{\"kind\": \"suit\", \"from\": \"S\", \"to\": \"A\"}, {\"kind\": \"element\", \"from\": \"S\", \"to\": \"O\"}]}\n",
+      "chars": 148,
+      "tokens": 267,
+      "decodeRate": 16044.311835360722,
+      "json": null,
+      "jsonValid": false,
+      "topLevelKeys": []
+    }
+  ]
+}

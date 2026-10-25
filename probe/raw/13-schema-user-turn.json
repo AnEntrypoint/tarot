@@ -1,0 +1,57 @@
+{
+  "label": "schema-user-turn",
+  "status": 200,
+  "ms": 901,
+  "text": "{\n  \"city\": \"London\",\n  \"unit\": \"C\",\n  \"confidence\": 0.7\n}\n",
+  "stats": {
+    "created_at": 1792927041.1904116,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.010939783998765051,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.002500772476196289,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 59,
+    "prefill_rate": 23592.710077223757,
+    "decode_tokens": 26,
+    "decode_rate": 16278.833258695327,
+    "total_tokens": 85,
+    "total_time": 0.004416465759277344,
+    "device_compute_time": 0.0038951231399551034,
+    "roundtrip_time": 20
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:21 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "d4d30e77-1652-437c-9eed-439a447b6c70",
+    "messages": [
+      {
+        "id": "e5665225-ba56-4f61-aa19-83c4b7896e7c",
+        "role": "user",
+        "content": "Should I carry an umbrella in London today? Reply with exactly one JSON object and nothing else, with keys \"city\",\"unit\",\"confidence\" (unit is \"C\" or \"F\", confidence a number 0-1). No prose."
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

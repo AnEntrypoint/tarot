@@ -1,0 +1,62 @@
+{
+  "label": "system-role-in-messages",
+  "status": 200,
+  "ms": 892,
+  "text": "BANANA\n",
+  "stats": {
+    "created_at": 1792927009.1660645,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.008132155053317547,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0016489028930664062,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 35,
+    "prefill_rate": 21226.234817813765,
+    "decode_tokens": 4,
+    "decode_rate": 22310.127659574468,
+    "total_tokens": 39,
+    "total_time": 0.002143383026123047,
+    "device_compute_time": 0.0017709305975586176,
+    "roundtrip_time": 17
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:16:49 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "86acf86c-d9f7-405a-895a-4a69de7eca8b",
+    "messages": [
+      {
+        "id": "3627ca0a-edf7-401e-8640-ebdd6d7fe381",
+        "role": "system",
+        "content": "Answer only with the single word BANANA, no other text."
+      },
+      {
+        "id": "6c7c9da8-98d9-4094-b355-f5b90b7b6ae1",
+        "role": "user",
+        "content": "What color is the sky?"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}

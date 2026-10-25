@@ -1,0 +1,57 @@
+{
+  "label": "tool-emulation-sys",
+  "status": 200,
+  "ms": 1020,
+  "text": "{\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Paris\"}}\n",
+  "stats": {
+    "created_at": 1792927007.3066962,
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 0.012397363083437085,
+    "logprobs": null,
+    "topk": 8,
+    "ttft": 0.0033721923828125,
+    "reason": "termination token 128009/<|eot_id|> detected",
+    "status": 0,
+    "prefill_tokens": 82,
+    "prefill_rate": 24316.52488687783,
+    "decode_tokens": 13,
+    "decode_rate": 17331.834710743802,
+    "total_tokens": 95,
+    "total_time": 0.004441499710083008,
+    "device_compute_time": 0.004005751572549343,
+    "roundtrip_time": 22
+  },
+  "failBody": "",
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "headers": {
+      "date": "Sun, 25 Oct 2026 11:17:24 GMT",
+      "content-type": "text/event-stream; charset=utf-8",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch",
+      "cache-control": "no-cache, no-transform",
+      "x-forwarded-for": "168.210.68.237, 10.13.10.113",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "x-frame-options": "DENY",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block"
+    }
+  },
+  "request": {
+    "id": "1c85f1ef-fac4-4f08-aded-64b0bd8945c6",
+    "messages": [
+      {
+        "id": "7e0ec227-1680-43ff-994e-52d0d9abd6c7",
+        "role": "user",
+        "content": "What is the weather in Paris right now?"
+      }
+    ],
+    "chatOptions": {
+      "selectedModel": "llama3.1-8B",
+      "systemPrompt": "You are an assistant that can call tools. When a tool is needed, reply with ONLY one JSON object of the form {\"tool\":\"<name>\",\"arguments\":{...}} and no other text. Available tools: get_weather(city: string) - returns current weather for a city.",
+      "topK": 8
+    },
+    "attachment": null
+  }
+}
