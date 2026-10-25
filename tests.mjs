@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
-import { loadDeck, makeRandom, deal, promptFor, factLine, correlations, parseReply, isEcho, assess, fabrications, tarotVocabulary, elementFor, positions } from './reading.mjs'
+import { loadDeck, makeRandom, deal, promptFor, factLine, correlations, parseReply, isEcho, assess, fabrications, tarotVocabulary, elementFor, positions, enumerateDraws, totalDraws, variantsPerDraw, drawKey, orientationFor } from './reading.mjs'
 
 const DECK = new URL('./fixtures/test-deck.json', import.meta.url).pathname
 const deck = await loadDeck(DECK)
@@ -211,4 +211,120 @@ test('every card in the deck renders a fact line and survives a draw', () => {
     const line = factLine({ ...card, orientation: 'upright', letter: 'S', position: 'Situation' })
     assert.ok(line.length > 10 && !/null|undefined/.test(line), card.name + ' rendered badly: ' + line)
   }
+})
+
+const collect = (options) => [...enumerateDraws(deck, options)]
+const order = new Map(deck.deck.cards.map((card, i) => [card.id, i]))
+
+test('the deck enumerates exactly C(n,3) unordered triples, each once', () => {
+  const n = deck.deck.cards.length
+  const all = collect({})
+  assert.equal(all.length, (n * (n - 1) * (n - 2)) / 6)
+  assert.equal(all.length, totalDraws(deck))
+  const keys = new Set(all.map((item) => item.key))
+  assert.equal(keys.size, all.length)
+  for (const item of all) {
+    const ids = item.draw.map((c) => c.id)
+    assert.deepEqual(ids, [...ids].sort((a, b) => order.get(a) - order.get(b)), 'a triple must follow deck order')
+    assert.equal(new Set(ids).size, 3, 'a card cannot appear twice in one draw')
+    assert.deepEqual(item.draw.map((c) => c.position), positions)
+    assert.ok(item.draw.every((c) => c.orientation === 'upright'), 'upright mode deals no reversals')
+  }
+})
+
+test('shards partition the draws exactly, with no overlap and no gap', () => {
+  const whole = new Set(collect({}).map((item) => item.key))
+  const shards = 7
+  const seen = new Set()
+  let counted = 0
+  for (let shard = 0; shard < shards; shard += 1) {
+    for (const item of collect({ shard, shards })) {
+      counted += 1
+      assert.ok(!seen.has(item.key), item.key + ' appeared in two shards')
+      seen.add(item.key)
+      assert.equal(item.index % shards, shard, 'a shard must own the indices congruent to it')
+    }
+  }
+  assert.equal(counted, whole.size)
+  assert.equal(seen.size, whole.size)
+  for (const key of whole) assert.ok(seen.has(key), key + ' was in no shard')
+})
+
+test('a shard is an exact slice of the whole enumeration, at the same indices', () => {
+  const whole = collect({})
+  const byIndex = new Map(whole.map((item) => [item.index, item]))
+  const slice = collect({ shard: 2, shards: 5 })
+  assert.deepEqual(slice.map((item) => item.key), whole.filter((item) => item.index % 5 === 2).map((item) => item.key))
+  for (const item of slice) assert.equal(byIndex.get(item.index).key, item.key)
+})
+
+test('all-orientations mode multiplies each triple by eight distinct variants', () => {
+  const n = deck.deck.cards.length
+  const all = collect({ mode: 'all' })
+  assert.equal(variantsPerDraw('all'), 8)
+  assert.equal(all.length, ((n * (n - 1) * (n - 2)) / 6) * 8)
+  assert.equal(all.length, totalDraws(deck, { mode: 'all' }))
+  const groups = new Map()
+  for (const item of all) {
+    const ids = item.draw.map((c) => c.id).join('|')
+    groups.set(ids, [...(groups.get(ids) ?? []), item])
+  }
+  assert.equal(groups.size, (n * (n - 1) * (n - 2)) / 6)
+  for (const items of groups.values()) {
+    assert.equal(items.length, 8)
+    const orientations = new Set(items.map((item) => item.draw.map((c) => c.orientation).join('')))
+    assert.equal(orientations.size, 8, 'the eight variants must be distinct')
+  }
+})
+
+test('orientation is a pure function of the triple and slot, so sharding cannot change it', () => {
+  for (const ordinal of [0, 1, 7, 219, 1759]) {
+    for (const slot of [0, 1, 2]) {
+      const expected = orientationFor(ordinal, slot, { mode: 'sampled', seed: 3, reversedChance: 0.5 })
+      assert.equal(orientationFor(ordinal, slot, { mode: 'sampled', seed: 3, reversedChance: 0.5 }), expected)
+      assert.ok(['upright', 'reversed'].includes(expected))
+    }
+  }
+  assert.equal(orientationFor(0, 0, { mode: 'all', variant: 5 }), 'reversed')
+  assert.equal(orientationFor(0, 1, { mode: 'all', variant: 5 }), 'upright')
+  assert.equal(orientationFor(0, 2, { mode: 'all', variant: 5 }), 'reversed')
+  assert.equal(orientationFor(99999, 2, { mode: 'all', variant: 5 }), 'reversed')
+  const whole = collect({ mode: 'all' })
+  for (const shard of [0, 1, 3]) {
+    for (const item of collect({ mode: 'all', shard, shards: 4 })) {
+      assert.equal(item.key, whole[item.index].key)
+    }
+  }
+})
+
+test('sampled mode honors the reversed chance at its extremes, and upright never reverses', () => {
+  const never = collect({ mode: 'sampled', seed: 9, reversedChance: 0 })
+  assert.ok(never.every((item) => item.draw.every((c) => c.orientation === 'upright')))
+  const always = collect({ mode: 'sampled', seed: 9, reversedChance: 1 })
+  assert.ok(always.every((item) => item.draw.every((c) => c.orientation === 'reversed')))
+  assert.ok(collect({ mode: 'upright' }).every((item) => item.draw.every((c) => c.orientation === 'upright')))
+})
+
+test('the same seed reproduces the same sampled enumeration', () => {
+  const a = collect({ mode: 'sampled', seed: 42, reversedChance: 0.5 }).map((item) => item.key)
+  const b = collect({ mode: 'sampled', seed: 42, reversedChance: 0.5 }).map((item) => item.key)
+  const c = collect({ mode: 'sampled', seed: 43, reversedChance: 0.5 }).map((item) => item.key)
+  assert.deepEqual(a, b)
+  assert.notDeepEqual(a, c)
+})
+
+test('a limit bounds the emitted draws after sharding, not before', () => {
+  const limited = collect({ limit: 5 })
+  assert.equal(limited.length, 5)
+  const sharded = collect({ shard: 1, shards: 4, limit: 3 })
+  assert.equal(sharded.length, 3)
+  const whole = collect({})
+  assert.deepEqual(sharded.map((item) => item.key), whole.filter((item) => item.index % 4 === 1).slice(0, 3).map((item) => item.key))
+})
+
+test('drawKey names each card by id and marks a reversal with r', () => {
+  const [item] = collect({ mode: 'sampled', seed: 1, reversedChance: 1 })
+  assert.equal(item.key, item.draw.map((c) => c.id + 'r').join('|'))
+  const [upright] = collect({})
+  assert.equal(upright.key, upright.draw.map((c) => c.id).join('|'))
 })

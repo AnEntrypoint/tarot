@@ -69,3 +69,7 @@ crates/**/.gm/
 # <<< plugkit managed
 /.gm/
 /.agentplug*/
+
+# batch output: one JSONL record per draw, ~76k records for a full upright pass and
+# hundreds of MB, all of it regenerable by re-running batch.mjs, so it never enters history
+runs/batch/

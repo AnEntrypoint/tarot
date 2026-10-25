@@ -159,6 +159,56 @@ export const correlations = (draw) => {
   ]
 }
 
+export const orientationModes = ['upright', 'all', 'sampled']
+
+const hash = (seed, index) => {
+  let state = (seed ^ Math.imul(index + 1, 2654435761)) >>> 0
+  state = (state ^ (state >>> 15)) >>> 0
+  state = Math.imul(state, 2246822519) >>> 0
+  return (state ^ (state >>> 13)) >>> 0
+}
+
+export const orientationFor = (ordinal, slot, { mode = 'upright', variant = 0, seed = 0, reversedChance = 0.5 } = {}) => {
+  if (mode === 'upright') return 'upright'
+  if (mode === 'all') return (variant >> slot) & 1 ? 'reversed' : 'upright'
+  return hash(seed, ordinal * 3 + slot) % 1000 < reversedChance * 1000 ? 'reversed' : 'upright'
+}
+
+export const variantsPerDraw = (mode) => (mode === 'all' ? 8 : 1)
+
+export const drawKey = (draw) => draw.map((card) => `${card.id}${card.orientation === 'reversed' ? 'r' : ''}`).join('|')
+
+export const totalDraws = (deck, { mode = 'upright' } = {}) => {
+  const n = deck.deck.cards.length
+  return Math.floor((n * (n - 1) * (n - 2)) / 6) * variantsPerDraw(mode)
+}
+
+export function* enumerateDraws(deck, { shard = 0, shards = 1, mode = 'upright', seed = 0, reversedChance = 0.5, limit = null } = {}) {
+  const cards = deck.deck.cards
+  const variants = variantsPerDraw(mode)
+  let index = 0
+  let emitted = 0
+  for (let i = 0; i < cards.length; i += 1) {
+    for (let j = i + 1; j < cards.length; j += 1) {
+      for (let k = j + 1; k < cards.length; k += 1) {
+        for (let bit = 0; bit < variants; bit += 1, index += 1) {
+          if (index % shards !== shard) continue
+          const ordinal = Math.floor(index / variants)
+          const draw = [cards[i], cards[j], cards[k]].map((card, slot) => ({
+            ...card,
+            letter: letters[slot],
+            position: positions[slot],
+            orientation: orientationFor(ordinal, slot, { mode, variant: bit, seed, reversedChance }),
+          }))
+          emitted += 1
+          yield { index, key: drawKey(draw), draw }
+          if (limit !== null && emitted >= limit) return
+        }
+      }
+    }
+  }
+}
+
 export const suits = ['Wands', 'Cups', 'Swords', 'Pentacles']
 export const elements = ['Fire', 'Water', 'Air', 'Earth']
 export const planets = ['Sun', 'Moon', 'Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto']

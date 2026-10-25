@@ -46,8 +46,13 @@ without assuming any of them.
   attach the correlations the *caller* computed. `node read.mjs` deals a random draw;
   `--cards "X|Y|Z"` fixes one, `--seed N` reproduces one, `--reversed P` allows reversals,
   `--dry` prints the prompt and the rules without spending a request, `--n K` deals K draws.
-- `tests.mjs` — `node --test tests.mjs` (25 tests) locks the rule engine, the prompt shape
-  and the fabrication check, so the behaviour is verified without touching the endpoint.
+- `batch.mjs` — the win set instead of a random draw: enumerate all 76,076 upright 3-card
+  draws (608,608 with every inversion combination), ask each one with the same winning
+  setup, and append one JSONL record per draw. Shardable by IP, resumable by key, refuses
+  to send anything without `--yes`. See `batch.md`.
+- `tests.mjs` — `node --test tests.mjs` (36 tests) locks the rule engine, the prompt shape,
+  the fabrication check and the draw enumeration, so the behaviour is verified without
+  touching the endpoint.
 - `fixtures/test-deck.json` — hand-made deck for those tests, covering the cases a random
   draw produces: all majors, all minors, court cards, an Ace, a repeated rank, consecutive
   ranks, reversals.

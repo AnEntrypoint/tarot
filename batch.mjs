@@ -1,0 +1,238 @@
+import { appendFile, mkdir, writeFile } from 'node:fs/promises'
+import { createReadStream } from 'node:fs'
+import { createInterface } from 'node:readline'
+import { createChatClient, defaultTopK } from '/workspace/cj/src/client.mjs'
+import { loadDeck, enumerateDraws, totalDraws, variantsPerDraw, promptFor, correlations, assess } from './reading.mjs'
+
+const args = process.argv.slice(2)
+const flag = (name, fallback) => {
+  const i = args.indexOf('--' + name)
+  return i < 0 ? fallback : args[i + 1]
+}
+const has = (name) => args.includes('--' + name)
+
+const deckPath = flag('deck', new URL('./reference/deck.json', import.meta.url).pathname)
+const outDir = flag('out', new URL('./runs/batch', import.meta.url).pathname)
+const shard = Number(flag('shard', 0))
+const shards = Number(flag('shards', 1))
+const mode = flag('orientations', 'upright')
+const seed = Number(flag('seed', 0))
+const reversedChance = Number(flag('reversed', 0.5))
+const limit = flag('limit', null) === null ? null : Number(flag('limit'))
+const topK = Number(flag('topk', defaultTopK))
+const model = flag('model', 'llama3.1-8B')
+const keywords = flag('keywords', null) === null ? Infinity : Number(flag('keywords'))
+const retryEcho = Number(flag('retry-echo', 1))
+const minIntervalMs = Number(flag('min-interval-ms', 3400))
+const dry = has('dry')
+const report = has('report')
+const confirmed = has('yes')
+
+if (!['upright', 'all', 'sampled'].includes(mode)) throw new Error('--orientations takes upright, all or sampled')
+if (shard < 0 || shard >= shards) throw new Error(`--shard must be 0..${shards - 1}`)
+
+const deck = await loadDeck(deckPath)
+const total = totalDraws(deck, { mode })
+const mine = Math.ceil((total - shard) / shards)
+const planned = limit === null ? mine : Math.min(mine, limit)
+const drawsFile = `${outDir}/draws-${shard}-of-${shards}.jsonl`
+const stateFile = `${outDir}/state-${shard}-of-${shards}.json`
+
+const wallClock = (draws) => {
+  const seconds = Math.round((draws * minIntervalMs) / 1000)
+  const [h, m] = [Math.floor(seconds / 3600), Math.round((seconds % 3600) / 60)]
+  return `${h}h ${String(m).padStart(2, '0')}m`
+}
+
+const readCompleted = async (path) => {
+  const done = new Map()
+  try {
+    const lines = createInterface({ input: createReadStream(path), crlfDelay: Infinity })
+    for await (const line of lines) {
+      if (!line.trim()) continue
+      try {
+        const record = JSON.parse(line)
+        if (record?.key) done.set(record.key, record)
+      } catch {
+        // a torn final line from an interrupted run is not a record
+      }
+    }
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error
+  }
+  return done
+}
+
+const summarize = (records) => {
+  const total_ = records.length
+  const usable = records.filter((r) => r.usable).length
+  const echoes = records.filter((r) => r.echoes?.length).length
+  const invented = records.filter((r) => r.invented?.length).length
+  const tokens = records.reduce((sum, r) => sum + (r.tokens ?? 0), 0)
+  const ms = records.reduce((sum, r) => sum + (r.latencyMs ?? 0), 0)
+  return {
+    records: total_,
+    usable,
+    usableRate: total_ ? usable / total_ : 0,
+    echoing: echoes,
+    invented,
+    avgTokens: total_ ? Math.round(tokens / total_) : 0,
+    avgMs: total_ ? Math.round(ms / total_) : 0,
+  }
+}
+
+if (report) {
+  const done = await readCompleted(drawsFile)
+  console.log(JSON.stringify({ file: drawsFile, completed: done.size, ...summarize([...done.values()]) }, null, 1))
+  process.exit(0)
+}
+
+if (dry || !confirmed) {
+  const first = []
+  for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit: 3 })) {
+    first.push(`${item.index} ${item.key} (${item.draw.map((c) => c.name).join(', ')})`)
+  }
+  const plan = {
+    deck: deck.deck.deck,
+    cards: deck.deck.cards.length,
+    orientations: mode,
+    variantsPerDraw: variantsPerDraw(mode),
+    totalDraws: total,
+    shards,
+    shard,
+    drawsInThisShard: mine,
+    plannedThisRun: planned,
+    outFile: drawsFile,
+    model,
+    topK,
+    keywords: keywords === Infinity ? 'all sourced phrases' : keywords,
+    retryEcho,
+    minIntervalMs,
+    estimatedWallClock: wallClock(planned),
+    firstDraws: first,
+  }
+  console.log(JSON.stringify(plan, null, 1))
+  if (!confirmed && !dry) {
+    console.log(`\nNothing sent. Re-run with --yes to spend ${planned} request(s), or with --limit N first.`)
+  }
+  process.exit(0)
+}
+
+await mkdir(outDir, { recursive: true })
+const done = await readCompleted(drawsFile)
+const client = createChatClient({ minIntervalMs, retry: 5, onNotice: (notice) => process.stderr.write(`notice: ${notice}\n`) })
+
+let stopping = false
+const stop = () => {
+  stopping = true
+  process.stderr.write('\nstopping after the request in flight; state will be written\n')
+}
+process.on('SIGINT', stop)
+process.on('SIGTERM', stop)
+
+const askOnce = async (draw) => {
+  const { systemPrompt, prompt } = promptFor(draw, { keywords })
+  const started = Date.now()
+  const result = await client.chat({ model, messages: [{ role: 'user', content: prompt }], systemPrompt, topK })
+  const latencyMs = Date.now() - started
+  const verdict = assess(draw, result.text, { keywords })
+  return {
+    reply: result.text,
+    tokens: result.stats?.total_tokens ?? null,
+    stats: result.stats ?? null,
+    latencyMs,
+    usable: verdict.usable,
+    echoes: verdict.echoes,
+    missing: verdict.missing,
+    invented: verdict.invented.map((f) => f.term),
+  }
+}
+
+const counters = { written: 0, skipped: 0, failed: 0, tokens: 0, usable: 0, echoing: 0 }
+const startedAt = Date.now()
+let index = 0
+
+for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit })) {
+  if (stopping) break
+  index += 1
+  if (done.has(item.key)) {
+    counters.skipped += 1
+    continue
+  }
+  const { systemPrompt, prompt } = promptFor(item.draw, { keywords })
+  const record = {
+    key: item.key,
+    index: item.index,
+    draw: item.draw.map((c) => ({ letter: c.letter, position: c.position, name: c.name, orientation: c.orientation, suit: c.suit ?? null, rank: c.rank ?? null, element: c.element ?? null })),
+    factsInjected: systemPrompt,
+    prompt,
+    correlations: correlations(item.draw),
+    askedAt: new Date().toISOString(),
+  }
+  let attempts = 0
+  try {
+    let answer = await askOnce(item.draw)
+    attempts += 1
+    while (!answer.usable && attempts <= retryEcho && !stopping) {
+      process.stderr.write(`re-asking ${item.key} (attempt ${attempts + 1}, echo=${answer.echoes.join(',') || 'none'} missing=${answer.missing.join(',') || 'none'})\n`)
+      answer = await askOnce(item.draw)
+      attempts += 1
+    }
+    Object.assign(record, answer, { attempts })
+    counters.tokens += answer.tokens ?? 0
+    if (answer.usable) counters.usable += 1
+    if (answer.echoes.length) counters.echoing += 1
+  } catch (error) {
+    record.error = String(error.message).replace(/\s+/g, ' ').slice(0, 300)
+    record.attempts = attempts
+    counters.failed += 1
+  }
+  await appendFile(drawsFile, JSON.stringify(record) + '\n')
+  counters.written += 1
+  if (counters.written % 25 === 0 || counters.written === 1) {
+    const perDraw = (Date.now() - startedAt) / counters.written
+    const etaMinutes = Math.round(((planned - counters.written) * perDraw) / 60000)
+    process.stderr.write(
+      `[${counters.written}/${planned} ${((counters.written / planned) * 100).toFixed(1)}%] ` +
+        `usable ${(counters.usable / counters.written).toFixed(3)} ` +
+        `echo ${(counters.echoing / counters.written).toFixed(3)} failed ${counters.failed} ` +
+        `tok ~${Math.round(counters.tokens / counters.written)} eta ${etaMinutes}m\n`,
+    )
+  }
+}
+
+const final = await readCompleted(drawsFile)
+await writeFile(
+  stateFile,
+  JSON.stringify(
+    {
+      updatedAt: new Date().toISOString(),
+      deck: deck.deck.deck,
+      cards: deck.deck.cards.length,
+      orientations: mode,
+      seed,
+      reversedChance,
+      shards,
+      shard,
+      totalDraws: total,
+      drawsInThisShard: mine,
+      plannedThisRun: planned,
+      lastIndex: index,
+      recordsInShard: final.size,
+      remainingInShard: Math.max(0, mine - final.size),
+      thisRun: counters,
+      resumeWith: `node batch.mjs --shard ${shard} --shards ${shards} --orientations ${mode} --min-interval-ms ${minIntervalMs} --yes`,
+    },
+    null,
+    1,
+  ) + '\n',
+)
+
+console.log(
+  JSON.stringify(
+    { file: drawsFile, state: stateFile, thisRun: counters, fileTotals: summarize([...final.values()]), elapsedMs: Date.now() - startedAt },
+    null,
+    1,
+  ),
+)
+client.destroy()
