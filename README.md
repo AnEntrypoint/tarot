@@ -55,8 +55,13 @@ without assuming any of them.
   `r7.json`, `r8.json` — every candidate prompt, each carrying the hypothesis it tests.
 - `reference/three-cards.json` — the fixture draw's verified facts, with sources and quotes.
 - `reference/deck.json` — the same facts for all 78 cards, which is what a random draw needs.
-- `runs/` — raw results, kept so any claim here can be re-checked.
-- `.dump.py <run> <ids...>` — print selected replies.
+- `runs/` — raw results, kept so any claim here can be re-checked. `runs/random-99.json`
+  and `runs/ab-keywords.json` are the generalized reader's own evidence: three random draws
+  from the CLI, and the keyword-count A/B (both include the raw replies, so either can be
+  re-graded without spending a request).
+- `probe/` — the endpoint capability probes from the first round, with their raw responses.
+- `.dump.py <run> <ids...>`, `.ref-show.py`, `inspect.py` — inspection helpers over the
+  recorded runs and the reference.
 
 ## Protocol
 
