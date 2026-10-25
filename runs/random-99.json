@@ -1,0 +1,275 @@
+{
+  "ranAt": "2026-10-25T12:45:27.519Z",
+  "deck": "Rider-Waite-Smith",
+  "readings": [
+    {
+      "draw": [
+        {
+          "letter": "S",
+          "position": "Situation",
+          "name": "The World",
+          "orientation": "upright",
+          "suit": null,
+          "rank": null,
+          "element": "Earth"
+        },
+        {
+          "letter": "A",
+          "position": "Action",
+          "name": "The Sun",
+          "orientation": "upright",
+          "suit": null,
+          "rank": null,
+          "element": null
+        },
+        {
+          "letter": "O",
+          "position": "Outcome",
+          "name": "Queen of Cups",
+          "orientation": "upright",
+          "suit": "Cups",
+          "rank": "Queen",
+          "element": "Water"
+        }
+      ],
+      "factsInjected": "Facts:\nS The World | Major 21 | Earth | GD: The Great One of the Night of Time, Earth and Saturn | Waite: assured success, recompense, voyage, route, emigration\nA The Sun | Major 19 | GD: The Lord of the Fire of the World, Sun | Waite: material happiness, fortunate marriage, contentment\nO Queen of Cups | Cups rank Queen | Water | GD: The Queen of the Thrones of the Waters, 20° Gemini to 20° Cancer (Water of Water) | Waite: a woman of equivocal character, good, fair woman, honest, devoted, loving intelligence, the gift of vision, wisdom, virtue",
+      "prompt": "Draw: The World (S), The Sun (A), Queen of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "correlations": [
+        {
+          "rule": "suit-repeat",
+          "applies": false,
+          "detail": "no two cards share a suit",
+          "sourced": "Ace of Cups is the Root of the Powers of Water (Book 78)"
+        },
+        {
+          "rule": "rank-recurrence",
+          "applies": false,
+          "detail": "no rank appears twice",
+          "sourced": "Waite's only rank device: Recurrence of Cards in Dealing (PKT section 5)"
+        },
+        {
+          "rule": "major-weighting",
+          "applies": true,
+          "detail": "The World and The Sun outrank Queen of Cups",
+          "sourced": "Trumps represent more powerful and compelling forces than the small cards (PKT section 8)"
+        },
+        {
+          "rule": "element-sequence",
+          "applies": true,
+          "detail": "Situation Earth - Action no element attributed - Outcome Water",
+          "sourced": "attributions from Book 78; the sequence-as-device is not Waite"
+        },
+        {
+          "rule": "reversals",
+          "applies": false,
+          "detail": "no card reversed, so the upright meanings apply",
+          "sourced": "Waite documents inversion as a reader option (PKT section 8); an unresolved disagreement"
+        },
+        {
+          "rule": "rank-sequence-claim",
+          "applies": false,
+          "detail": "no consecutive minor ranks",
+          "sourced": "no numeric-progression rule exists in Waite (PKT section 5)"
+        }
+      ],
+      "latencyMs": 1108,
+      "reply": "S: Success, recompense, and voyage are assured by The World, a journey.\nA: The Lord of the Fire of the World, Sun, brings material happiness, fortunate marriage.\nO: The Queen of Cups is a woman of equivocal character, good, fair, devoted.\n\nREAD: The draw suggests a journey of love, growth, and material fortune and satisfaction.\n",
+      "tokens": 316,
+      "parsed": {
+        "sentences": {
+          "Situation": "Success, recompense, and voyage are assured by The World, a journey.",
+          "Action": "The Lord of the Fire of the World, Sun, brings material happiness, fortunate marriage.",
+          "Outcome": "The Queen of Cups is a woman of equivocal character, good, fair, devoted."
+        },
+        "reading": "The draw suggests a journey of love, growth, and material fortune and satisfaction.",
+        "raw": "S: Success, recompense, and voyage are assured by The World, a journey.\nA: The Lord of the Fire of the World, Sun, brings material happiness, fortunate marriage.\nO: The Queen of Cups is a woman of equivocal character, good, fair, devoted.\n\nREAD: The draw suggests a journey of love, growth, and material fortune and satisfaction.\n"
+      },
+      "echoes": [
+        "Situation",
+        "Outcome"
+      ],
+      "invented": [],
+      "missing": [],
+      "usable": false
+    },
+    {
+      "draw": [
+        {
+          "letter": "S",
+          "position": "Situation",
+          "name": "The Magician",
+          "orientation": "reversed",
+          "suit": null,
+          "rank": null,
+          "element": null
+        },
+        {
+          "letter": "A",
+          "position": "Action",
+          "name": "Six of Wands",
+          "orientation": "upright",
+          "suit": "Wands",
+          "rank": 6,
+          "element": "Fire"
+        },
+        {
+          "letter": "O",
+          "position": "Outcome",
+          "name": "Five of Pentacles",
+          "orientation": "upright",
+          "suit": "Pentacles",
+          "rank": 5,
+          "element": "Earth"
+        }
+      ],
+      "factsInjected": "Facts:\nS The Magician (reversed) | Major 1 | GD: The Magus of Power, Mercury | Waite: physician, magus, mental disease, disgrace, disquiet\nA Six of Wands | Wands rank 6 | Fire | GD: Victory, Jupiter in Leo | Waite: servants may lose the confidence of their masters, a young lady may be betrayed by a friend\nO Five of Pentacles | Pentacles rank 5 | Earth | GD: Material Trouble, Mercury in Taurus | Waite: conquest of fortune by reason, material trouble, destitution, love and lovers; concordance, affinities",
+      "prompt": "Draw: The Magician reversed (S), Six of Wands (A), Five of Pentacles (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "correlations": [
+        {
+          "rule": "suit-repeat",
+          "applies": false,
+          "detail": "no two cards share a suit",
+          "sourced": "Ace of Cups is the Root of the Powers of Water (Book 78)"
+        },
+        {
+          "rule": "rank-recurrence",
+          "applies": false,
+          "detail": "no rank appears twice",
+          "sourced": "Waite's only rank device: Recurrence of Cards in Dealing (PKT section 5)"
+        },
+        {
+          "rule": "major-weighting",
+          "applies": true,
+          "detail": "The Magician outrank Six of Wands and Five of Pentacles",
+          "sourced": "Trumps represent more powerful and compelling forces than the small cards (PKT section 8)"
+        },
+        {
+          "rule": "element-sequence",
+          "applies": true,
+          "detail": "Situation no element attributed - Action Fire - Outcome Earth",
+          "sourced": "attributions from Book 78; the sequence-as-device is not Waite"
+        },
+        {
+          "rule": "reversals",
+          "applies": true,
+          "detail": "1 card(s) reversed, so the reversed keywords are in play",
+          "sourced": "Waite documents inversion as a reader option (PKT section 8); an unresolved disagreement"
+        },
+        {
+          "rule": "rank-sequence-claim",
+          "applies": false,
+          "detail": "no consecutive minor ranks",
+          "sourced": "no numeric-progression rule exists in Waite (PKT section 5)"
+        }
+      ],
+      "latencyMs": 4396,
+      "reply": "S: The Magician reversed suggests mental disease, disgrace, or disquiet of the physician or magus.\nA: A young lady may be betrayed by a friend, losing confidence and servants' trust.\nO: Material trouble, destitution, and loveless relationships may be marked by the Five of Pentacles.\n\nREAD: The draw suggests themes of betrayal, loss, and trouble, with a focus on emotional and material distress.\n",
+      "tokens": 321,
+      "parsed": {
+        "sentences": {
+          "Situation": "The Magician reversed suggests mental disease, disgrace, or disquiet of the physician or magus.",
+          "Action": "A young lady may be betrayed by a friend, losing confidence and servants' trust.",
+          "Outcome": "Material trouble, destitution, and loveless relationships may be marked by the Five of Pentacles."
+        },
+        "reading": "The draw suggests themes of betrayal, loss, and trouble, with a focus on emotional and material distress.",
+        "raw": "S: The Magician reversed suggests mental disease, disgrace, or disquiet of the physician or magus.\nA: A young lady may be betrayed by a friend, losing confidence and servants' trust.\nO: Material trouble, destitution, and loveless relationships may be marked by the Five of Pentacles.\n\nREAD: The draw suggests themes of betrayal, loss, and trouble, with a focus on emotional and material distress.\n"
+      },
+      "echoes": [
+        "Situation",
+        "Action"
+      ],
+      "invented": [],
+      "missing": [],
+      "usable": false
+    },
+    {
+      "draw": [
+        {
+          "letter": "S",
+          "position": "Situation",
+          "name": "Four of Wands",
+          "orientation": "upright",
+          "suit": "Wands",
+          "rank": 4,
+          "element": "Fire"
+        },
+        {
+          "letter": "A",
+          "position": "Action",
+          "name": "Strength",
+          "orientation": "upright",
+          "suit": null,
+          "rank": null,
+          "element": null
+        },
+        {
+          "letter": "O",
+          "position": "Outcome",
+          "name": "Queen of Cups",
+          "orientation": "upright",
+          "suit": "Cups",
+          "rank": "Queen",
+          "element": "Water"
+        }
+      ],
+      "factsInjected": "Facts:\nS Four of Wands | Wands rank 4 | Fire | GD: Perfected Work, Venus in Aries | Waite: unexpected good fortune, country life, haven of refuge, repose, concord, harmony\nA Strength | Major 8 | Fire | GD: The Daughter of the Flaming Sword, Leo | Waite: power, energy, action, courage, magnanimity\nO Queen of Cups | Cups rank Queen | Water | GD: The Queen of the Thrones of the Waters, 20° Gemini to 20° Cancer (Water of Water) | Waite: a woman of equivocal character, good, fair woman, honest, devoted, loving intelligence, the gift of vision, wisdom, virtue",
+      "prompt": "Draw: Four of Wands (S), Strength (A), Queen of Cups (O).\nWrite one sentence per card using only the facts above, at most 12 words each, each starting 'S:', 'A:', 'O:'.\nThen 'READ: ' plus one sentence of at most 25 words about the draw as a whole.\nDo not state any relation between the cards.",
+      "correlations": [
+        {
+          "rule": "suit-repeat",
+          "applies": false,
+          "detail": "no two cards share a suit",
+          "sourced": "Ace of Cups is the Root of the Powers of Water (Book 78)"
+        },
+        {
+          "rule": "rank-recurrence",
+          "applies": false,
+          "detail": "no rank appears twice",
+          "sourced": "Waite's only rank device: Recurrence of Cards in Dealing (PKT section 5)"
+        },
+        {
+          "rule": "major-weighting",
+          "applies": true,
+          "detail": "Strength outrank Four of Wands and Queen of Cups",
+          "sourced": "Trumps represent more powerful and compelling forces than the small cards (PKT section 8)"
+        },
+        {
+          "rule": "element-sequence",
+          "applies": true,
+          "detail": "Situation Fire - Action Fire - Outcome Water",
+          "sourced": "attributions from Book 78; the sequence-as-device is not Waite"
+        },
+        {
+          "rule": "reversals",
+          "applies": false,
+          "detail": "no card reversed, so the upright meanings apply",
+          "sourced": "Waite documents inversion as a reader option (PKT section 8); an unresolved disagreement"
+        },
+        {
+          "rule": "rank-sequence-claim",
+          "applies": false,
+          "detail": "no consecutive minor ranks",
+          "sourced": "no numeric-progression rule exists in Waite (PKT section 5)"
+        }
+      ],
+      "latencyMs": 6991,
+      "reply": "S: Four of Wands indicates unexpected good fortune, country life, haven of refuge.\nA: Strength signifies power, energy, action, courage, magnanimity of a heroic kind.\nO: Queen of Cups embodies a woman of equivocal character, good, fair woman, honest, devoted.\n\nREAD: These cards reveal a complex balance of forces and virtues amidst unexpected circumstances.\n",
+      "tokens": 324,
+      "parsed": {
+        "sentences": {
+          "Situation": "Four of Wands indicates unexpected good fortune, country life, haven of refuge.",
+          "Action": "Strength signifies power, energy, action, courage, magnanimity of a heroic kind.",
+          "Outcome": "Queen of Cups embodies a woman of equivocal character, good, fair woman, honest, devoted."
+        },
+        "reading": "These cards reveal a complex balance of forces and virtues amidst unexpected circumstances.",
+        "raw": "S: Four of Wands indicates unexpected good fortune, country life, haven of refuge.\nA: Strength signifies power, energy, action, courage, magnanimity of a heroic kind.\nO: Queen of Cups embodies a woman of equivocal character, good, fair woman, honest, devoted.\n\nREAD: These cards reveal a complex balance of forces and virtues amidst unexpected circumstances.\n"
+      },
+      "echoes": [
+        "Situation"
+      ],
+      "invented": [],
+      "missing": [],
+      "usable": false
+    }
+  ]
+}

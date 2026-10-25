@@ -140,10 +140,17 @@ Measured, not inferred:
   identical prompt degraded it — one run re-emitted each whole fact line and then a sentence
   for it (1070 chars / 538 tokens, garbled), where the clean fact line gave 333 chars of
   prose. But when the same field is merely given all of its sourced phrases (6 replies, 3
-  random draws, `runs/ab-keywords.json`), the full list beat a 2-phrase cap: 2 of 3 usable
-  against 0 of 3, 0 echoes against 3 of 3, 0 fabrications against 1, and 328 reply tokens
-  against 375. Short fact lines are easy to copy verbatim; long ones force prose. The cap is
+  random draws, `runs/ab-keywords.json`), the full list beat a 2-phrase cap: 3 of 3 usable
+  against 1 of 3, 0 of 9 sentences echoing the fact line against 6 of 9, 0 fabrications
+  either way, and 321 reply tokens against 314. Short fact lines are easy to copy verbatim;
+  the full list costs ~2% more tokens and buys a reading instead of a recitation. The cap is
   still available as `keywordsFor(card, limit)`.
+- **An echo is a format, not a vocabulary.** `isEcho`'s first version flagged a sentence
+  when 75% of its words came from the card's keywords or name, which flagged every *good*
+  sentence — a grounded sentence necessarily reuses the injected wording. It now tests for
+  the fact line's own markers (`|`, `GD:`, `Waite:`, `rank <n>`, `Major <n>`) with a 0.9
+  content-word overlap as a fallback. The first version made all three clean random draws
+  (seed 99) read as unusable; the fixed one reads all three as usable, which is correct.
 - **The failure mode of the winning prompt is echo, not invention.** One run in four
   restated the fact line as if it were the sentence ("S: Eight of Cups | Abandoned Success,
   Saturn in Pisces, decline of a matter"); the other three wrote real sentences. Parse for

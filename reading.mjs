@@ -218,16 +218,17 @@ export const parseReply = (text) => {
   return out
 }
 
+const factMarkers = /\||GD:|Waite:|rank \d|Major \d/
+
+const contentWords = (text) => [...new Set(text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 3))]
+
 export const isEcho = (sentence, card) => {
   if (!sentence) return false
-  if (sentence.includes('|')) return true
-  const sentenceWords = new Set(sentence.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 3))
-  if (sentenceWords.size === 0) return false
-  const pool = new Set([
-    ...(card ? keywordsFor(card).flatMap((k) => k.toLowerCase().split(/\s+/)) : []),
-    ...(card ? card.name.toLowerCase().split(/\s+/) : []),
-  ])
-  return [...sentenceWords].filter((w) => pool.has(w)).length / sentenceWords.size >= 0.75
+  if (factMarkers.test(sentence)) return true
+  const keywords = new Set(keywordsFor(card).flatMap((k) => k.toLowerCase().split(/\s+/)).filter((w) => w.length > 3))
+  const words = contentWords(sentence)
+  if (keywords.size === 0 || words.length === 0) return false
+  return words.filter((w) => keywords.has(w)).length / words.length >= 0.9
 }
 
 export const assess = (draw, replyText, options = {}) => {

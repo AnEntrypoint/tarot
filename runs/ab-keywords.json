@@ -1,119 +1,92 @@
-[
- {
-  "caps": 2,
-  "draw": "The Magician|The Emperor|The Empress",
-  "sysChars": 303,
-  "replyChars": 689,
-  "tokens": 351,
-  "ms": 2394,
-  "usable": false,
-  "echo": [
-   "Situation",
-   "Action",
-   "Outcome"
-  ],
-  "invented": [
-   "Strength"
-  ],
-  "sentences": {
-   "Situation": "The Magician | Major 1 | GD: The Magus of Power, Mercury | Waite: skill, diplomacy",
-   "Action": "The Emperor | Major 4 | Fire | GD: Sun of the Morning, chief among the Mighty, Aries | Waite: stability, power",
-   "Outcome": "The Empress | Major 3 | GD: The Daughter of the Mighty Ones, Venus | Waite: fruitfulness, action"
+{
+ "ranAt": "2026-10-25T12:47:04.303Z",
+ "note": "three random draws (seed 2026, reversedChance 0.3), identical prompt except the Waite keyword count",
+ "arms": [
+  {
+   "arm": "cap2",
+   "draw": "The Magician|The Emperor|The Empress",
+   "systemPrompt": "Facts:\nS The Magician | Major 1 | GD: The Magus of Power, Mercury | Waite: skill, diplomacy\nA The Emperor | Major 4 | Fire | GD: Sun of the Morning, chief among the Mighty, Aries | Waite: stability, power\nO The Empress | Major 3 | GD: The Daughter of the Mighty Ones, Venus | Waite: fruitfulness, action",
+   "reply": "S: The Magician wields skill and Mercury's swift energy for success.\nA: The Emperor is Aries, a mighty and powerful Sun.\nO: The Empress embodies Venus' fruitfulness and nurturing energy.\n\nREAD: These three cards suggest a powerful, productive, and nurturing cycle of creation.\n",
+   "sysChars": 303,
+   "replyChars": 277,
+   "tokens": 244,
+   "ms": 1229,
+   "usable": true,
+   "echo": [],
+   "invented": []
   },
-  "reading": "The draw suggests a harmonious balance of skill, power, and nurturing energy."
- },
- {
-  "caps": null,
-  "draw": "The Magician|The Emperor|The Empress",
-  "sysChars": 440,
-  "replyChars": 413,
-  "tokens": 307,
-  "ms": 2110,
-  "usable": false,
-  "echo": [
-   "Action",
-   "Outcome"
-  ],
-  "invented": [],
-  "sentences": {
-   "Situation": "Skill, diplomacy, address, subtlety, self-confidence, will are qualities of the Magician.",
-   "Action": "The Emperor represents stability, power, protection, realization, a great person in context.",
-   "Outcome": "The Empress signifies fruitfulness, action, initiative, length of days, the unknown, clandestine."
+  {
+   "arm": "full",
+   "draw": "The Magician|The Emperor|The Empress",
+   "systemPrompt": "Facts:\nS The Magician | Major 1 | GD: The Magus of Power, Mercury | Waite: skill, diplomacy, address, subtlety, self-confidence, will\nA The Emperor | Major 4 | Fire | GD: Sun of the Morning, chief among the Mighty, Aries | Waite: stability, power, protection, realization, a great person\nO The Empress | Major 3 | GD: The Daughter of the Mighty Ones, Venus | Waite: fruitfulness, action, initiative, length of days, the unknown, clandestine",
+   "reply": "S: The Magician is a skilled, diplomatic figure with great subtlety and will.\nA: The Emperor is a powerful, protective individual, a great person indeed.\nO: The Empress is a fruitful, secretive figure, mysterious and elusive.\n\nREAD: The draw presents three influential figures with contrasting qualities, a complex and dynamic combination.\n",
+   "sysChars": 440,
+   "replyChars": 340,
+   "tokens": 283,
+   "ms": 3893,
+   "usable": true,
+   "echo": [],
+   "invented": []
   },
-  "reading": "A balance of skill, power, and fruitfulness may be at play in the situation."
- },
- {
-  "caps": 2,
-  "draw": "Queen of Cups|Ten of Swords|The Hanged Man",
-  "sysChars": 508,
-  "replyChars": 312,
-  "tokens": 308,
-  "ms": 4272,
-  "usable": false,
-  "echo": [
-   "Situation"
-  ],
-  "invented": [],
-  "sentences": {
-   "Situation": "The Queen of Cups embodies a woman of equivocal character, good and fair.",
-   "Action": "The Ten of Swords reversed indicates victory and profit for a soldier.",
-   "Outcome": "The Hanged Man reversed symbolizes selfishness, being detached from the crowd."
+  {
+   "arm": "cap2",
+   "draw": "Queen of Cups|Ten of Swords|The Hanged Man",
+   "systemPrompt": "Facts:\nS Queen of Cups | Cups rank Queen | Water | GD: The Queen of the Thrones of the Waters, 20° Gemini to 20° Cancer (Water of Water) | Waite: a woman of equivocal character, good, fair woman, honest, devoted\nA Ten of Swords (reversed) | Swords rank 10 | Air | GD: Ruin, Sun in Gemini | Waite: victory and consequent fortune for a soldier in war, advantage, profit, success, favour\nO The Hanged Man (reversed) | Major 12 | Water | GD: The Spirit of the Mighty Waters, Water | Waite: selfishness, the crowd",
+   "reply": "S: S Queen of Cups | Cups rank Queen | Water | GD: The Queen of the Thrones of the Waters\nA: A Ten of Swords (reversed) | Swords rank 10 | Air | GD: Ruin, Sun in Gemini\nO: O The Hanged Man (reversed) | Major 12 | Water | GD: The Spirit of the Mighty Waters\n\nREAD: The Queen of Cups is seeking emotional balance amidst chaos and heartache, with a focus on inner peace.\n",
+   "sysChars": 508,
+   "replyChars": 368,
+   "tokens": 341,
+   "ms": 4259,
+   "usable": false,
+   "echo": [
+    "Situation",
+    "Action",
+    "Outcome"
+   ],
+   "invented": []
   },
-  "reading": "The draw suggests a woman's emotional turmoil and a need to break free."
- },
- {
-  "caps": null,
-  "draw": "Queen of Cups|Ten of Swords|The Hanged Man",
-  "sysChars": 600,
-  "replyChars": 351,
-  "tokens": 333,
-  "ms": 2779,
-  "usable": true,
-  "echo": [],
-  "invented": [],
-  "sentences": {
-   "Situation": "S Queen of Cups is a woman with good, fair, honest, and loving character traits.",
-   "Action": "A Ten of Swords reversed indicates victory and consequent fortune for a soldier.",
-   "Outcome": "O The Hanged Man reversed represents selfishness in the crowd's body politic."
+  {
+   "arm": "full",
+   "draw": "Queen of Cups|Ten of Swords|The Hanged Man",
+   "systemPrompt": "Facts:\nS Queen of Cups | Cups rank Queen | Water | GD: The Queen of the Thrones of the Waters, 20° Gemini to 20° Cancer (Water of Water) | Waite: a woman of equivocal character, good, fair woman, honest, devoted, loving intelligence, the gift of vision, wisdom, virtue\nA Ten of Swords (reversed) | Swords rank 10 | Air | GD: Ruin, Sun in Gemini | Waite: victory and consequent fortune for a soldier in war, advantage, profit, success, favour, power and authority\nO The Hanged Man (reversed) | Major 12 | Water | GD: The Spirit of the Mighty Waters, Water | Waite: selfishness, the crowd, body politic",
+   "reply": "S: She, the Queen of Cups, has a loving and honest heart, full of devotion and good character.\n\nA: A soldier in war experiences victory and profit, with power and authority now.\n\nO: A body politic is seen in the selfishness of The Hanged Man's crowd.\n\nREAD: This draw suggests a mix of emotional depth and practical success, with a hint of social manipulation.\n",
+   "sysChars": 600,
+   "replyChars": 361,
+   "tokens": 339,
+   "ms": 3414,
+   "usable": true,
+   "echo": [],
+   "invented": []
   },
-  "reading": "The draw combines a nurturing figure with a victorious soldier and a self-centered individual."
- },
- {
-  "caps": 2,
-  "draw": "Eight of Swords|Judgement|Page of Cups",
-  "sysChars": 529,
-  "replyChars": 944,
-  "tokens": 465,
-  "ms": 3518,
-  "usable": false,
-  "echo": [
-   "Situation",
-   "Action",
-   "Outcome"
-  ],
-  "invented": [],
-  "sentences": {
-   "Situation": "Eight of Swords | Swords rank 8 | Air | GD: Shortened Force, Jupiter in Gemini | Waite: for a woman, scandal spread in her respect, bad news, violent chagrin",
-   "Action": "Judgement | Major 20 | Fire | GD: The Spirit of the Primal Fire, Spirit and Fire | Waite: change of position, renewal",
-   "Outcome": "Page of Cups (reversed) | Cups rank Page | Water | GD: The Princess of the Waters: the Lotus of the Palace of the Floods, Quadrant of the heavens around Kether (Earth of Water) | Waite: obstacles of all kinds, taste, inclination, attachment"
+  {
+   "arm": "cap2",
+   "draw": "Eight of Swords|Judgement|Page of Cups",
+   "systemPrompt": "Facts:\nS Eight of Swords | Swords rank 8 | Air | GD: Shortened Force, Jupiter in Gemini | Waite: for a woman, scandal spread in her respect, bad news, violent chagrin\nA Judgement | Major 20 | Fire | GD: The Spirit of the Primal Fire, Spirit and Fire | Waite: change of position, renewal\nO Page of Cups (reversed) | Cups rank Page | Water | GD: The Princess of the Waters: the Lotus of the Palace of the Floods, Quadrant of the heavens around Kether (Earth of Water) | Waite: obstacles of all kinds, taste, inclination, attachment",
+   "reply": "S: Eight of Swords | S: Eight of Swords (S) | S: Eight of Swords (S) | S: Eight of Swords (S)\nA: Judgement | A: Judgement (A) | A: Judgement (A) | A: Judgement (A)\nO: Page of Cups (reversed) | O: Page of Cups (reversed) | O: Page of Cups (reversed) | O: Page of Cups (reversed)\n\nREAD:  The draw depicts a sense of feeling trapped and weighed down by emotional pain, longing for release and change.\n",
+   "sysChars": 529,
+   "replyChars": 398,
+   "tokens": 358,
+   "ms": 2510,
+   "usable": false,
+   "echo": [
+    "Situation",
+    "Action",
+    "Outcome"
+   ],
+   "invented": []
   },
-  "reading": "With these cards, she's navigating a scandal, change, and obstacles, requiring resilience and self-reflection."
- },
- {
-  "caps": null,
-  "draw": "Eight of Swords|Judgement|Page of Cups",
-  "sysChars": 649,
-  "replyChars": 396,
-  "tokens": 344,
-  "ms": 4673,
-  "usable": true,
-  "echo": [],
-  "invented": [],
-  "sentences": {
-   "Situation": "Sense of being trapped or limited by one's circumstances feels oppressive and suffocating always.",
-   "Action": "Major change of position in life brings renewal and a new outcome soon.",
-   "Outcome": "Obstacles and obstacles seem to multiply, hindering progress and causing great anxiety always."
-  },
-  "reading": "The draw suggests a complex interplay of feelings: trapped, renewed, and hindered, with uncertainty looming large."
- }
-]
+  {
+   "arm": "full",
+   "draw": "Eight of Swords|Judgement|Page of Cups",
+   "systemPrompt": "Facts:\nS Eight of Swords | Swords rank 8 | Air | GD: Shortened Force, Jupiter in Gemini | Waite: for a woman, scandal spread in her respect, bad news, violent chagrin, crisis, censure, conflict, calumny; also sickness\nA Judgement | Major 20 | Fire | GD: The Spirit of the Primal Fire, Spirit and Fire | Waite: change of position, renewal, outcome, total loss through lawsuit\nO Page of Cups (reversed) | Cups rank Page | Water | GD: The Princess of the Waters: the Lotus of the Palace of the Floods, Quadrant of the heavens around Kether (Earth of Water) | Waite: obstacles of all kinds, taste, inclination, attachment, seduction, deception, artifice",
+   "reply": "S: Scandal spreads in her respect, causing a woman much emotional pain and suffering.\nA: The Spirit of the Primal Fire brings change of position, renewal, and outcome soon.\nO: Obstacles of all kinds hindered by the Princess of the Waters' seduction and artifice.\n\nREAD: A woman is trapped in a painful situation, facing change and obstacles ahead.\n",
+   "sysChars": 649,
+   "replyChars": 348,
+   "tokens": 341,
+   "ms": 4918,
+   "usable": true,
+   "echo": [],
+   "invented": []
+  }
+ ]
+}

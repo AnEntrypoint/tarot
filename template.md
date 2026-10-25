@@ -63,7 +63,7 @@ Note the last line. It is not stylistic: with relations asked for, the model inv
 | fabrications | 0 (no suit, card, planet or sign outside the draw) |
 | grounding | sentences traceable to the wordings injected in the facts ("deserting the cups of one's felicity", "prudence, circumspection") |
 | correlations from the model | 0 by design — the caller supplies them |
-| usable | 2 of 3 fresh random draws read cleanly; the third echoed (see below) |
+| usable | 3 of 3 fresh random draws (seed 99) read cleanly: three sentences each, no echo, nothing invented (`runs/random-99.json`) |
 
 A sample reply (p2, 340 chars):
 
@@ -97,28 +97,37 @@ READ: This draw suggests an introspective and melancholic mood, looking back at 
   happy Scorpio's sunlit past"), where the clean fact line gave 333 chars of real prose. The
   Golden Dawn titles that *are* in the line now are sourced (Book T) and cost nothing
   measurable.
-- **More wording in the Waite field is better, not worse — measured.** The rule above is
-  about *fields*, not length. Six replies over three random draws, the deck's full sourced
-  phrases against a 2-phrase cap on the identical otherwise prompt:
+- **More wording in the Waite field is better, and free.** The rule above is about *fields*,
+  not length. Six replies over three random draws (seed 2026, `runs/ab-keywords.json`), the
+  deck's full sourced phrases against a 2-phrase cap on an otherwise identical prompt:
 
   | | full list | capped at 2 |
   | --- | --- | --- |
-  | usable replies | 2 of 3 | 0 of 3 |
-  | echoes | 0 of 3 | 3 of 3 |
-  | fabrications | 0 | 1 (invented "Strength") |
-  | reply tokens | 328 avg | 375 avg |
+  | usable replies | 3 of 3 | 1 of 3 |
+  | sentences echoing the fact line | 0 of 9 | 6 of 9 |
+  | fabrications | 0 | 0 |
+  | reply tokens | 321 avg | 314 avg |
 
-  The capped runs echoed the fact line verbatim as the sentence and, in the worst case,
-  returned 944 chars against the full list's 396 on the same draw. Short fact lines are
-  cheaper to copy; full ones force the model to write. `keywordsFor(card, limit)` keeps the
-  cap available, and Infinity is now the default.
+  Both capped failures were the same failure: all three sentences were the fact line with
+  its `|` separators, on draws where the full list wrote three real sentences (361 and 348
+  chars against 368 and 398). Short fact lines are cheaper to copy, so the model copies
+  them; the full list costs about 2% more tokens and buys the difference between a reading
+  and a recitation. `keywordsFor(card, limit)` keeps the cap available; Infinity is the
+  default.
 
 The failure mode to expect instead of prose is **echo** — the reply restates the fact line
 as if it were the sentence ("S: Eight of Cups | Abandoned Success, Saturn in Pisces, decline
-of a matter"). It hit 1 of 4 runs of the winning prompt, where the other 3 wrote real
-sentences, so parse for shape and re-ask on an echo. Two things raise its rate, both
-measured: short fact lines (3 of 3 with a 2-phrase cap) and all-major draws (the all-major
-draw echoed under *both* arms, 3 of 3 and 2 of 3 — the only arm to invent a card too).
+of a matter"). It hit 1 of 4 runs of the original search; over six later replies it never
+hit with the full keyword list and hit 6 of 9 sentences with a 2-phrase cap. Parse for
+shape and re-ask on an echo; the measured lever is fact-line length.
+
+Detecting it needs a **format** test, not a vocabulary test. A first version of `isEcho`
+flagged a sentence when 75% of its words appeared in the card's keywords or name — which
+flagged every *good* sentence, because a grounded sentence necessarily reuses the injected
+wording ("Four of Wands indicates unexpected good fortune, country life, haven of refuge"
+scored 0.9). What distinguishes an echo is the fact line's own formatting: `isEcho` now
+tests for a `|`, `GD:`, `Waite:`, `rank <n>` or `Major <n>` marker, plus a 0.9 content-word
+overlap as a fallback. Every observed echo carried a marker; no observed piece of prose did.
 
 ## The finding that shaped this: it is a rule-agreer, not a rule-checker
 
