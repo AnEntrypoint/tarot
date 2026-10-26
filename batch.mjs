@@ -92,10 +92,16 @@ if (report) {
 }
 
 if (dry || !confirmed) {
+  const already = await readCompleted(drawsFile)
   const first = []
-  for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit: 3 })) {
+  let resumesAtIndex = null
+  for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit })) {
+    if (already.has(item.key)) continue
+    if (resumesAtIndex === null) resumesAtIndex = item.index
     first.push(`${item.index} ${item.key} (${item.draw.map((c) => c.name).join(', ')})`)
+    if (first.length === 3) break
   }
+  const requestsThisRun = Math.max(0, planned - already.size)
   const plan = {
     deck: deck.deck.deck,
     cards: deck.deck.cards.length,
@@ -106,24 +112,28 @@ if (dry || !confirmed) {
     shard,
     drawsInThisShard: mine,
     plannedThisRun: planned,
+    recordedSoFar: already.size,
+    requestsThisRun,
+    resumesAtIndex,
     outFile: drawsFile,
     model,
     topK,
     keywords: keywords === Infinity ? 'all sourced phrases' : keywords,
     retryEcho,
     minIntervalMs,
-    estimatedWallClock: wallClock(planned),
-    firstDraws: first,
+    estimatedWallClock: wallClock(requestsThisRun),
+    firstUnsentDraws: first,
   }
   console.log(JSON.stringify(plan, null, 1))
   if (!confirmed && !dry) {
-    console.log(`\nNothing sent. Re-run with --yes to spend ${planned} request(s), or with --limit N first.`)
+    console.log(`\nNothing sent. Re-run with --yes to spend ${requestsThisRun} request(s), or with --limit N first.`)
   }
   process.exit(0)
 }
 
 await mkdir(outDir, { recursive: true })
 const done = await readCompleted(drawsFile)
+const resumedFrom = done.size
 const client = createChatClient({ minIntervalMs, retry: 5, onNotice: (notice) => process.stderr.write(`notice: ${notice}\n`) })
 
 let stopping = false
@@ -195,9 +205,11 @@ for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedCha
   counters.written += 1
   if (counters.written % 25 === 0 || counters.written === 1) {
     const perDraw = (Date.now() - startedAt) / counters.written
-    const etaMinutes = Math.round(((planned - counters.written) * perDraw) / 60000)
+    const remaining = Math.max(0, planned - counters.written)
+    const etaMinutes = Math.round((remaining * perDraw) / 60000)
+    const reached = Math.min(mine, resumedFrom + counters.written)
     process.stderr.write(
-      `[${counters.written}/${planned} ${((counters.written / planned) * 100).toFixed(1)}%] ` +
+      `[+${counters.written} this run | ${reached}/${mine} ${((reached / mine) * 100).toFixed(1)}% | ${remaining} left] ` +
         `usable ${(counters.usable / counters.written).toFixed(3)} ` +
         `echo ${(counters.echoing / counters.written).toFixed(3)} failed ${counters.failed} ` +
         `tok ~${Math.round(counters.tokens / counters.written)} eta ${etaMinutes}m\n`,
