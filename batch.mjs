@@ -205,9 +205,9 @@ for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedCha
   counters.written += 1
   if (counters.written % 25 === 0 || counters.written === 1) {
     const perDraw = (Date.now() - startedAt) / counters.written
-    const remaining = Math.max(0, planned - counters.written)
-    const etaMinutes = Math.round((remaining * perDraw) / 60000)
     const reached = Math.min(mine, resumedFrom + counters.written)
+    const remaining = Math.max(0, mine - reached)
+    const etaMinutes = Math.round((remaining * perDraw) / 60000)
     process.stderr.write(
       `[+${counters.written} this run | ${reached}/${mine} ${((reached / mine) * 100).toFixed(1)}% | ${remaining} left] ` +
         `usable ${(counters.usable / counters.written).toFixed(3)} ` +
