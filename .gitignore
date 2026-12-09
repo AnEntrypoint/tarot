@@ -71,3 +71,4 @@ crates/**/.gm/
 /.agentplug*/
 
 runs/batch/
+.playwriter/

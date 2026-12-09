@@ -23,6 +23,7 @@ const topK = Number(flag('topk', defaultTopK))
 const model = flag('model', 'llama3.1-8B')
 const keywords = flag('keywords', null) === null ? Infinity : Number(flag('keywords'))
 const retryEcho = Number(flag('retry-echo', 1))
+const concurrency = Number(flag('concurrency', 6))
 const minIntervalMs = Number(flag('min-interval-ms', 3400))
 const dry = has('dry')
 const report = has('report')
@@ -30,6 +31,7 @@ const confirmed = has('yes')
 
 if (!['upright', 'all', 'sampled'].includes(mode)) throw new Error('--orientations takes upright, all or sampled')
 if (shard < 0 || shard >= shards) throw new Error(`--shard must be 0..${shards - 1}`)
+if (!Number.isInteger(concurrency) || concurrency < 1) throw new Error('--concurrency must be a positive integer')
 
 const deck = await loadDeck(deckPath)
 const total = totalDraws(deck, { mode })
@@ -59,7 +61,7 @@ const readCompleted = async (path) => {
     const lines = createInterface({ input: createReadStream(path), crlfDelay: Infinity })
     for await (const line of lines) {
       const record = parseRecord(line)
-      if (record) done.set(record.key, record)
+      if (record?.reply) done.set(record.key, record)
     }
   } catch (error) {
     if (error.code !== 'ENOENT') throw error
@@ -93,15 +95,19 @@ if (report) {
 
 if (dry || !confirmed) {
   const already = await readCompleted(drawsFile)
+  const pending = new Set()
+  for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit })) {
+    if (!already.has(item.key)) pending.add(item.key)
+  }
+  const requestsThisRun = pending.size
   const first = []
   let resumesAtIndex = null
   for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit })) {
-    if (already.has(item.key)) continue
+    if (!pending.has(item.key)) continue
     if (resumesAtIndex === null) resumesAtIndex = item.index
     first.push(`${item.index} ${item.key} (${item.draw.map((c) => c.name).join(', ')})`)
     if (first.length === 3) break
   }
-  const requestsThisRun = Math.max(0, planned - already.size)
   const plan = {
     deck: deck.deck.deck,
     cards: deck.deck.cards.length,
@@ -120,6 +126,7 @@ if (dry || !confirmed) {
     topK,
     keywords: keywords === Infinity ? 'all sourced phrases' : keywords,
     retryEcho,
+    concurrency,
     minIntervalMs,
     estimatedWallClock: wallClock(requestsThisRun),
     firstUnsentDraws: first,
@@ -134,7 +141,7 @@ if (dry || !confirmed) {
 await mkdir(outDir, { recursive: true })
 const done = await readCompleted(drawsFile)
 const resumedFrom = done.size
-const client = createChatClient({ minIntervalMs, retry: 5, onNotice: (notice) => process.stderr.write(`notice: ${notice}\n`) })
+const client = createChatClient({ minIntervalMs: 0, retry: 5, onNotice: (notice) => process.stderr.write(`notice: ${notice}\n`) })
 
 let stopping = false
 const stop = () => {
@@ -144,7 +151,16 @@ const stop = () => {
 process.on('SIGINT', stop)
 process.on('SIGTERM', stop)
 
+let nextSlotAt = 0
+const acquireSlot = async () => {
+  const slotAt = Math.max(Date.now(), nextSlotAt)
+  nextSlotAt = slotAt + minIntervalMs
+  const waitMs = slotAt - Date.now()
+  if (waitMs > 0) await new Promise((resolve) => setTimeout(resolve, waitMs))
+}
+
 const askOnce = async (draw) => {
+  await acquireSlot()
   const { systemPrompt, prompt } = promptFor(draw, { keywords })
   const started = Date.now()
   const result = await client.chat({ model, messages: [{ role: 'user', content: prompt }], systemPrompt, topK })
@@ -162,17 +178,30 @@ const askOnce = async (draw) => {
   }
 }
 
+let remainingBeforeRun = 0
+let counted = 0
+for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit })) {
+  counted += 1
+  if (!done.has(item.key)) remainingBeforeRun += 1
+}
 const counters = { written: 0, skipped: 0, failed: 0, tokens: 0, usable: 0, echoing: 0 }
 const startedAt = Date.now()
 let index = 0
 
+const queue = []
 for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedChance, limit })) {
-  if (stopping) break
-  index += 1
-  if (done.has(item.key)) {
-    counters.skipped += 1
-    continue
-  }
+  index = item.index
+  if (done.has(item.key)) counters.skipped += 1
+  else queue.push(item)
+}
+
+let appendChain = Promise.resolve()
+const appendRecord = (record) => {
+  appendChain = appendChain.then(() => appendFile(drawsFile, JSON.stringify(record) + '\n'))
+  return appendChain
+}
+
+const processItem = async (item) => {
   const { systemPrompt, prompt } = promptFor(item.draw, { keywords })
   const record = {
     key: item.key,
@@ -201,12 +230,12 @@ for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedCha
     record.attempts = attempts
     counters.failed += 1
   }
-  await appendFile(drawsFile, JSON.stringify(record) + '\n')
+  await appendRecord(record)
   counters.written += 1
   if (counters.written % 25 === 0 || counters.written === 1) {
     const perDraw = (Date.now() - startedAt) / counters.written
-    const reached = Math.min(mine, resumedFrom + counters.written)
-    const remaining = Math.max(0, mine - reached)
+    const reached = Math.min(remainingBeforeRun, counters.written) + Math.max(0, counted - remainingBeforeRun)
+    const remaining = Math.max(0, remainingBeforeRun - counters.written)
     const etaMinutes = Math.round((remaining * perDraw) / 60000)
     process.stderr.write(
       `[+${counters.written} this run | ${reached}/${mine} ${((reached / mine) * 100).toFixed(1)}% | ${remaining} left] ` +
@@ -216,6 +245,17 @@ for (const item of enumerateDraws(deck, { shard, shards, mode, seed, reversedCha
     )
   }
 }
+
+let cursor = 0
+const workers = Array.from({ length: Math.min(concurrency, queue.length) }, async () => {
+  while (!stopping && cursor < queue.length) {
+    const item = queue[cursor]
+    cursor += 1
+    await processItem(item)
+  }
+})
+await Promise.all(workers)
+await appendChain
 
 const final = await readCompleted(drawsFile)
 await writeFile(
@@ -237,7 +277,7 @@ await writeFile(
       recordsInShard: final.size,
       remainingInShard: Math.max(0, mine - final.size),
       thisRun: counters,
-      resumeWith: `node batch.mjs --shard ${shard} --shards ${shards} --orientations ${mode} --min-interval-ms ${minIntervalMs} --yes`,
+      resumeWith: `node batch.mjs --shard ${shard} --shards ${shards} --orientations ${mode} --min-interval-ms ${minIntervalMs} --concurrency ${concurrency} --yes`,
     },
     null,
     1,

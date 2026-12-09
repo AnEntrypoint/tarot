@@ -49,6 +49,7 @@ output file and the first three keys, so the plan can be checked before any requ
 | `--topk K` | 8 | sampler breadth |
 | `--model ID` | `llama3.1-8B` | |
 | `--retry-echo N` | 1 | re-ask this many extra times when a reply echoes or misses |
+| `--concurrency K` | 6 | draws in flight at once; request starts stay paced by `--min-interval-ms` |
 | `--min-interval-ms MS` | 3400 | pacing between requests |
 | `--dry` | | plan only, no requests |
 | `--report` | | summarize an existing draws file, no requests |
