@@ -144,6 +144,8 @@ const resumedFrom = done.size
 const client = createChatClient({ minIntervalMs: 0, retry: 5, onNotice: (notice) => process.stderr.write(`notice: ${notice}\n`) })
 
 let stopping = false
+let consecutiveErrors = 0
+let errorStop = false
 const stop = () => {
   stopping = true
   process.stderr.write('\nstopping after the request in flight; state will be written\n')
@@ -221,6 +223,7 @@ const processItem = async (item) => {
       answer = await askOnce(item.draw)
       attempts += 1
     }
+    consecutiveErrors = 0
     Object.assign(record, answer, { attempts })
     counters.tokens += answer.tokens ?? 0
     if (answer.usable) counters.usable += 1
@@ -229,6 +232,12 @@ const processItem = async (item) => {
     record.error = String(error.message).replace(/\s+/g, ' ').slice(0, 300)
     record.attempts = attempts
     counters.failed += 1
+    consecutiveErrors += 1
+    if (consecutiveErrors >= 20 && !stopping) {
+      stopping = true
+      errorStop = true
+      process.stderr.write('\\nstopping after the requests in flight; 20 consecutive failures, state will be written\\n')
+    }
   }
   await appendRecord(record)
   counters.written += 1
@@ -277,6 +286,7 @@ await writeFile(
       recordsInShard: final.size,
       remainingInShard: Math.max(0, mine - final.size),
       thisRun: counters,
+      errorStop,
       resumeWith: `node batch.mjs --shard ${shard} --shards ${shards} --orientations ${mode} --min-interval-ms ${minIntervalMs} --concurrency ${concurrency} --yes`,
     },
     null,
@@ -286,7 +296,7 @@ await writeFile(
 
 console.log(
   JSON.stringify(
-    { file: drawsFile, state: stateFile, thisRun: counters, fileTotals: summarize([...final.values()]), elapsedMs: Date.now() - startedAt },
+    { file: drawsFile, state: stateFile, thisRun: counters, errorStop, fileTotals: summarize([...final.values()]), elapsedMs: Date.now() - startedAt },
     null,
     1,
   ),
